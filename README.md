@@ -10,7 +10,7 @@
 
 - [下载补丁包（试译版）](https://github.com/toastbunnie/Ablahshikar-/raw/main/release/Ablahshikar-ZH-Patch.zip)
 
-仓库里是源码：`translation.tsv` 为全部 6,733 条文本，`docs/` 有译名表和制作说明。
+仓库里是源码：补丁包在 `patch/`（`patch/translation.tsv` 为全部 6,733 条文本），`docs/` 有译名表和制作说明，`tools/` 是打包与构建脚本。
 
 ## 适用平台
 

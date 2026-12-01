@@ -5,11 +5,11 @@
 const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
-const { FONT_FILES, readTranslations, patchHtml, patchFontCss } = require('../install');
+const { FONT_FILES, readTranslations, patchHtml, patchFontCss } = require('../patch/install');
 
 // ===== 配置（如有需要改这里）=====
 const APP_DIR = 'D:\\ablahshikar-unpacked'; // 解包出来的 app 根目录（里面有 game 文件夹的那一层）
-const KIT_DIR = path.dirname(__dirname);
+const KIT_DIR = path.join(path.dirname(__dirname), 'patch');
 const TSV = path.join(KIT_DIR, 'translation.tsv');
 const FONTS_DIR = path.join(KIT_DIR, 'fonts');
 const OUT_DIR = path.join(KIT_DIR, 'dist');
@@ -20,7 +20,7 @@ const FONTS_REL = path.join('game', 'builds', 'fonts');
 
 function fail(msg) { console.error('' + msg); process.exit(1); }
 if (!fs.existsSync(APP_DIR)) fail('找不到解包目录：' + APP_DIR + '（请在 tools/build.js 顶部修改 APP_DIR）');
-if (!fs.existsSync(TSV)) fail('找不到 translation.tsv（应位于制作包根目录）');
+if (!fs.existsSync(TSV)) fail('找不到 translation.tsv（应位于 patch 文件夹）');
 
 // 1) 复制一份 app 出来，在副本上改
 console.log('1/5 复制游戏文件到 dist\\app...');

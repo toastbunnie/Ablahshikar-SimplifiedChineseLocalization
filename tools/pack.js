@@ -3,9 +3,10 @@
 const fs = require('fs');
 const path = require('path');
 const zlib = require('zlib');
-const { FONT_FILES } = require('../install');
+const { FONT_FILES } = require('../patch/install');
 
 const DIR = path.dirname(__dirname);
+const PKG = path.join(DIR, 'patch'); // 补丁包文件所在目录；README.md 在仓库根目录，单独处理
 const OUT = path.join(DIR, 'release', 'Ablahshikar-ZH-Patch.zip');
 const FILES = [
   '安装汉化.bat', '卸载汉化.bat', 'install.js', 'translation.tsv', 'text-locations.json', 'README.md',
@@ -37,7 +38,7 @@ function dosTime(d) {
 function main() {
   const entries = [];
   for (const f of FILES) {
-    const full = path.join(DIR, f);
+    const full = f === 'README.md' ? path.join(DIR, f) : path.join(PKG, f);
     if (!fs.existsSync(full)) { console.error('缺文件：' + f); process.exit(1); }
     entries.push({ full, rel: f });
   }
