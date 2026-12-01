@@ -2,13 +2,13 @@ id	kind	count	en	zh
 1	LITERAL	2	,.49),edge:g.mix(g.P.shell,g.P.bone,.14),ridge:ridge,highlight:g.P.rim});function viscera(g,x,y,rx,ry,a=0,o={}){g.sac(x,y,rx,ry,a,{kind:	
 2	LITERAL	4	CHELICERAL RAM	
 3	LITERAL	33	TRILOBITE	
-4	LITERAL	4	MALLEO / shield monitor	
+4	LITERAL	4	MALLEO / shield monitor	锤骨／巨盾监舰
 5	LITERAL	47	DREADNOUGHT	
-6	LITERAL	4	STYLON / stilt frigate	
-7	LITERAL	4	SCHISMA / crescent hull	
+6	LITERAL	4	STYLON / stilt frigate	柱肢／高脚护卫舰
+7	LITERAL	4	SCHISMA / crescent hull	裂肢鲎／月形船
 8	LITERAL	39	RAY	
-9	LITERAL	4	TRICYST / brood carrier	
-10	LITERAL	4	PTERYGOT / claw battery	
+9	LITERAL	4	TRICYST / brood carrier	三囊／孵化母舰
+10	LITERAL	4	PTERYGOT / claw battery	翼肢鲎／利爪炮列
 11	LITERAL	52	use strict	
 12	LITERAL	2	Unknown vessel 	
 13	LITERAL	6	CROWNED SENSOR	
@@ -38,9 +38,9 @@ id	kind	count	en	zh
 37	LITERAL	10	PLUM	
 38	LITERAL	10	GRAPHITE	
 39	LITERAL	10	INK	
-40	LITERAL	4	PTERYGOT / MEGARACHNE	
-41	LITERAL	4	PTERYGOT / MIXOPTERUS	
-42	LITERAL	4	PTERYGOT / STYLONURUS	
+40	LITERAL	4	PTERYGOT / MEGARACHNE	翼肢鲎／巨蛛
+41	LITERAL	4	PTERYGOT / MIXOPTERUS	翼肢鲎／混足鲎
+42	LITERAL	4	PTERYGOT / STYLONURUS	翼肢鲎／柱肢鲎
 43	LITERAL	1	worker failed	
 44	LITERAL	19	CHAIN	
 45	LITERAL	2	v2 multi-source	
@@ -83,23 +83,23 @@ id	kind	count	en	zh
 82	LITERAL	8	COMMANDER	
 83	LITERAL	1	Vanguard only belongs on a fresh departure	
 84	LITERAL	1	COMMAND	
-85	LITERAL	3	Vitreous crown	
+85	LITERAL	3	Vitreous crown	玻璃之冠
 86	LITERAL	102	subject-ROI median-cut cluster; exact representative source pixel	
-87	LITERAL	3	Mint carmine	
+87	LITERAL	3	Mint carmine	薄荷胭脂
 88	LITERAL	3	Organs first in orange/carmine, mint translucent body film over them, cyan and rose Fresnel edge. Avoid opaque green body fill.	
-89	LITERAL	3	Glacial cobalt	
+89	LITERAL	3	Glacial cobalt	冰川钴蓝
 90	LITERAL	3	Deep ink axial armour; strong ice-white membranes and blade centres. White is localized to thin swept vanes, never broad pastel body slabs.	
-91	LITERAL	3	Sapphire sulphur	
+91	LITERAL	3	Sapphire sulphur	蓝宝石硫黄
 92	LITERAL	3	Cobalt gel enclosure with cyan tubes, sulphur-yellow neural traces and small coral reservoirs. Transparent glass requires local inner overlaps, not a single faint blue outline.	
-93	LITERAL	3	Cerulean coral	
+93	LITERAL	3	Cerulean coral	天青珊瑚
 94	LITERAL	3	Blue fluid hull, coral-peach central organs, hot gold node. Slender white membrane edges reveal separation. Blue and coral occupy different physical layers.	
-95	LITERAL	3	Ivory lattice	
+95	LITERAL	3	Ivory lattice	象牙栅纹
 96	LITERAL	3	Warm reticulated ivory armour and blue-grey translucent fans. The tessellated scale gaps remain dark. Bone is not uniformly cream: warm surface against cold perforated fins.	
-97	LITERAL	3	Cobalt carmine	
+97	LITERAL	3	Cobalt carmine	钴蓝胭脂
 98	LITERAL	3	Transparent cobalt mantle over an opaque red internal pump. Burnt orange chromatophore specks along thin fins. Maintain dark blue internal depth and strong coral focal organ.	
-99	LITERAL	3	Prismatic ink	
+99	LITERAL	3	Prismatic ink	棱光墨
 100	LITERAL	3	Jet black structural cuticle with saturated cyan, magenta and orange/yellow structural bands. No sandy or olive background colours. Patterns must follow plates and limb hinges, not evenly spread confetti.	
-101	LITERAL	3	Olive silicate	
+101	LITERAL	3	Olive silicate	橄榄石英
 102	LITERAL	3	Olive-clear mineral membrane held by ivory branch spars; fine white porosity. Use warm yellow-green only for the inner mass, reserve bright shell edges for the thick load paths.	
 103	LITERAL	16	ABLAHSHIKAR	
 104	LITERAL	14	DECORATIVE	
@@ -523,7 +523,7 @@ id	kind	count	en	zh
 522	LITERAL	1	From this watch you may steer where you please, trade with the harbors, and decide which quarrels merit powder. Scrap makes the voyage alive and may satisfy the city of Dastgerd, who wants twelve scrap by the date on the Watch Slate. Captains unwilling to pay may discover less courteous arrangements.	
 523	LITERAL	1	The Chainwater is crowded with armed powers pursuing fortunes of their own. A weak rival can end as salvage, while survivors may join the crew. A harbor welcoming Ablahshikar today may fear it tomorrow.	
 524	LITERAL	1	WASD or the arrows change course, G lowers the hook beside wreckage, and Space spends an hourglass. P opens Personnel, where the crew becomes far less anonymous. R opens the Frame Table.	
-525	LITERAL	1	When in doubt, open the Pilot Book [?]. When still in doubt, make a decision anyway.	
+525	LITERAL	1	When in doubt, open the Pilot Book [?]. When still in doubt, make a decision anyway.	拿不准，就翻领航书。还拿不准，那就拿个主意吧。
 526	LITERAL	1	TAKE COMMAND	
 527	LITERAL	1	),h=terminalVisualHash(typeof turn===	
 528	LITERAL	1	)?.replaceChildren(),terminalTransitionActive=!1,typeof done===	
@@ -566,24 +566,24 @@ id	kind	count	en	zh
 565	LITERAL	1	)return`Replacement pins crowd ${region}; later load has ovalled the older holes.`;if(def.repairStyle===	
 566	LITERAL	1	)return`Layered patch work covers warped edges from earlier repairs at ${region}.`;if(def.repairStyle===	
 567	LITERAL	1	)return`Repair work covers an older load fracture at ${region}.`;return`Repair work covers older load distortion at ${region}.`}if(def.vulnerability===	
-568	LITERAL	1	Impact craters crowd ${region} after repeated gunfire.	
-569	LITERAL	1	Heat scale has thickened over ${region} after repeated overheating.	
-570	LITERAL	1	Salt pitting has deepened at ${region} under repeated flooding.	
-571	LITERAL	1	Repeated collision load has crumpled ${region}.	
-572	LITERAL	1	Repeated tether load has cut several grooves into ${region}.	
-573	LITERAL	1	Steam scorching has darkened ${region} after repeated exposure.	
-574	LITERAL	1	Chemical injury has ragged ${region} after repeated toxic contact.	
-575	LITERAL	1	Repeated toxic contact has roughened ${region}.	
-576	LITERAL	1	Repeated injury has widened the laceration at ${region}.	
-577	LITERAL	1	Repeated injury has opened several narrow tears at ${region}.	
-578	LITERAL	1	Branching fractures cross ${region} after repeated damage.	
+568	LITERAL	1	Impact craters crowd ${region} after repeated gunfire.	反复炮击之后，${region} 密布弹坑。
+569	LITERAL	1	Heat scale has thickened over ${region} after repeated overheating.	反复过热之后，${region} 的热垢增厚了。
+570	LITERAL	1	Salt pitting has deepened at ${region} under repeated flooding.	反复进水之后，${region} 的盐蚀坑加深了。
+571	LITERAL	1	Repeated collision load has crumpled ${region}.	反复撞击，把 ${region} 挤皱了。
+572	LITERAL	1	Repeated tether load has cut several grooves into ${region}.	反复的系索拉力，在 ${region} 上勒出了几道槽。
+573	LITERAL	1	Steam scorching has darkened ${region} after repeated exposure.	反复蒸汽灼烧之后，${region} 发黑了。
+574	LITERAL	1	Chemical injury has ragged ${region} after repeated toxic contact.	反复接触毒物，化学损伤把 ${region} 啃得参差不齐。
+575	LITERAL	1	Repeated toxic contact has roughened ${region}.	反复接触毒物，${region} 变得粗糙。
+576	LITERAL	1	Repeated injury has widened the laceration at ${region}.	反复受伤，${region} 的裂口变宽了。
+577	LITERAL	1	Repeated injury has opened several narrow tears at ${region}.	反复受伤，${region} 裂开了几道窄口。
+578	LITERAL	1	Branching fractures cross ${region} after repeated damage.	反复损伤之后，枝状裂纹横贯 ${region}。
 579	LITERAL	1	Repeated scalding has roughened ${region}.	
 580	LITERAL	1	Repeated heat injury has damaged ${region}.	
 581	LITERAL	1	Repeated heating has damaged ${region}.	
 582	LITERAL	1	Repeated load has distorted ${region}.	
 583	LITERAL	1	Repeated damage has distorted ${region}.	
-584	LITERAL	1	Deep pitting runs under thick green corrosion crust at ${region}.	
-585	LITERAL	1	Shallow pitting runs under green corrosion crust at ${region}.	
+584	LITERAL	1	Deep pitting runs under thick green corrosion crust at ${region}.	${region} 厚厚的绿色锈壳下，是深深的蚀坑。
+585	LITERAL	1	Shallow pitting runs under green corrosion crust at ${region}.	${region} 绿锈壳下，是浅浅的蚀坑。
 586	LITERAL	1	).toLowerCase().replace(/[^a-z' ]+/g,	
 587	LITERAL	1	?item.key:item}function cargoCharred(item){return!(!item||typeof item!==	
 588	LITERAL	1	||!item.charred)}function cargoIllicit(item){return!(!item||typeof item!==	
@@ -812,10 +812,10 @@ id	kind	count	en	zh
 811	LITERAL	2	contact projectile	
 812	LITERAL	1	ARC LOST	
 813	LITERAL	2	[ ${side==="port"?"PORT":"STARBOARD"} BATTERY NOT READY ] // ${reason}	
-814	LITERAL	1	Port artillery seized up! It will not fire.	
+814	LITERAL	1	Port artillery seized up! It will not fire.	左舷火炮卡死了，打不响了。
 815	LITERAL	1	Starboard artillery seized up! Useless junk!	
-816	LITERAL	1	Shot remains aboard, but not enough of the right kind for this broadside.	
-817	LITERAL	1	The shot lockers gape and the gun trays are bare to the wood.	
+816	LITERAL	1	Shot remains aboard, but not enough of the right kind for this broadside.	船上还有炮弹，但这一轮舷侧齐射要用的型号不够。
+817	LITERAL	1	The shot lockers gape and the gun trays are bare to the wood.	弹药柜张着口，炮弹盘空得见木头了。
 818	LITERAL	2	Artillery floor is blistering... Too hot to shoot!	
 819	LITERAL	2	We are dreadfully short on gunners. We are firing faster than they can load!	
 820	LITERAL	1	;addLog(openedFire?`${openedFire} // ${side===	
@@ -904,10 +904,10 @@ id	kind	count	en	zh
 903	LITERAL	1	LMB	
 904	LITERAL	1	RMB	
 905	LITERAL	1	rt-keel-help rt-helm3${craftHelmClass()}	
-906	LITERAL	1	Main battery	
-907	LITERAL	2	Port gun	
-908	LITERAL	1	Close scatter	
-909	LITERAL	2	Starboard gun	
+906	LITERAL	1	Main battery	主炮列
+907	LITERAL	2	Port gun	左舷炮
+908	LITERAL	1	Close scatter	近距散射
+909	LITERAL	2	Starboard gun	右舷炮
 910	LITERAL	1	,selected=String(rec.ship.id)===String(target?.ship.id);return`<button type=	
 911	LITERAL	1	LIVE	
 912	LITERAL	1	<div class="rt-no-returns">NO CONTACT RETURN</div>	
@@ -1024,11 +1024,11 @@ id	kind	count	en	zh
 1023	LITERAL	2	green glass	
 1024	LITERAL	4	Chainfield	
 1025	LITERAL	4	sunken pressure bell	
-1026	LITERAL	1	Verdigris Sweat blooming over the pressure dials makes them impossible to read.	
-1027	LITERAL	1	No tainted vessel may approach the quay under Dastgerd's yellow lamps.	
+1026	LITERAL	1	Verdigris Sweat blooming over the pressure dials makes them impossible to read.	铜绿汗在压力表上开了花，表盘看不清了。
+1027	LITERAL	1	No tainted vessel may approach the quay under Dastgerd's yellow lamps.	带疫的船只，不得在王城的黄灯下靠岸。
 1028	LITERAL	1	Yard Edict: Yellow Lamp. Burning pitch-rafts drift around Dastgerd, while that sick green sludge taints the tide.	
-1029	LITERAL	1	We bust open a tepid wine cask. Scrap +4, fuel +18.	
-1030	LITERAL	1	Steam scalds verdigris off the dials.	
+1029	LITERAL	1	We bust open a tepid wine cask. Scrap +4, fuel +18.	砸开一桶温酒。废料 +4，燃料 +18。
+1030	LITERAL	1	Steam scalds verdigris off the dials.	蒸汽把表盘上的铜绿烫掉了。
 1031	LITERAL	1	High steam flushes down the quarantine line and strips the copper-green sweat off it in sheets. Purge +${gain}.	
 1032	LITERAL	1	Boiling exhaust cooks the rot right off ${hand} but something necessary drops into the gutter. Crew -1.	
 1033	LITERAL	1	))}}function verdigrisEntity(e){if(!e||e.hull<=0)return;if(e.faction===	
@@ -1253,24 +1253,24 @@ id	kind	count	en	zh
 1252	LITERAL	2	making good defects	
 1253	LITERAL	80	07 Ship: hull, fire, water, structural loss, damage control	
 1254	LITERAL	2	Tested Double Bottom	
-1255	LITERAL	2	Satisfactory	
+1255	LITERAL	2	Satisfactory	良好
 1256	LITERAL	2	caulking main discharge pipe	
-1257	LITERAL	2	Pumping	
+1257	LITERAL	2	Pumping	抽水中
 1258	LITERAL	2	Fire & Bilge pumps	
 1259	LITERAL	2	Divers working about ship’s bottom	
 1260	LITERAL	2	making & fitting collision mat	
-1261	LITERAL	2	Finished collision mat	
+1261	LITERAL	2	Finished collision mat	防撞垫铺设完毕
 1262	LITERAL	2	testing Starboard oil fuel tanks	
-1263	LITERAL	2	Fire alarm sounded	
+1263	LITERAL	2	Fire alarm sounded	火警已鸣
 1264	CODE	315	SAFE	
 1265	LITERAL	2	outbreak of fire	
-1266	LITERAL	2	Hose played on fire	
-1267	LITERAL	2	Fire extinguished	
+1266	LITERAL	2	Hose played on fire	水龙灭火
+1267	LITERAL	2	Fire extinguished	火已扑灭
 1268	LITERAL	2	sentry set on watch	
 1269	LITERAL	2	cargo damaged by water	
-1270	LITERAL	3	Ship damaged port side	
-1271	LITERAL	2	Out collision mat	
-1272	LITERAL	2	Fire broke out	
+1270	LITERAL	3	Ship damaged port side	左舷受损
+1271	LITERAL	2	Out collision mat	防撞垫已放出
+1272	LITERAL	2	Fire broke out	失火
 1273	LITERAL	2	fusing of electric cables	
 1274	LITERAL	2	fire hoses rigged	
 1275	LITERAL	2	extinguishers used	
@@ -1312,7 +1312,7 @@ id	kind	count	en	zh
 1311	LITERAL	2	lights went out	
 1312	LITERAL	3	steam escaped	
 1313	LITERAL	2	boiler would not fill any more	
-1314	LITERAL	2	The forward turbine was hit twice and stopped.	
+1314	LITERAL	2	The forward turbine was hit twice and stopped.	前部涡轮中了两发，停了。
 1315	LITERAL	2	Boiler 2 was damaged	
 1316	LITERAL	2	emergency lights went out	
 1317	LITERAL	3	engines ceased to revolve	
@@ -1447,15 +1447,15 @@ id	kind	count	en	zh
 1446	LITERAL	2	pumping the ship dry	
 1447	LITERAL	2	was shot away and fell overboard	
 1448	LITERAL	2	we lost all our forward canvas	
-1449	LITERAL	2	Caution! Hostile ships! Proceed at once to Massowa.	
-1450	LITERAL	2	Hurry your work.	
+1449	LITERAL	2	Caution! Hostile ships! Proceed at once to Massowa.	警告！敌舰！立即前往马萨瓦。
+1450	LITERAL	2	Hurry your work.	手上快些。
 1451	LITERAL	2	ran empty again	
 1452	LITERAL	2	getting the pumps into working order again	
 1453	LITERAL	2	The mouths of the pumps were also cleared	
 1454	LITERAL	2	stopped up	
 1455	LITERAL	2	the pumps commenced humming in their usual tones	
 1456	LITERAL	2	rose obediently to the surface	
-1457	LITERAL	2	The experiment succeeded.	
+1457	LITERAL	2	The experiment succeeded.	实验成功了。
 1458	LITERAL	2	the turbine had raced	
 1459	LITERAL	2	flung off	
 1460	LITERAL	2	port engines were able to run at half speed	
@@ -1483,21 +1483,21 @@ id	kind	count	en	zh
 1482	LITERAL	2	rated to FM	
 1483	LITERAL	2	released from detention	
 1484	LITERAL	3	resumed duty	
-1485	LITERAL	2	Fires have been lit in six boilers.	
-1486	LITERAL	2	The gun mounting has been replaced.	
+1485	LITERAL	2	Fires have been lit in six boilers.	六台锅炉都点上火了。
+1486	LITERAL	2	The gun mounting has been replaced.	炮座已经换新。
 1487	LITERAL	2	three steam launches unfit for use	
 1488	LITERAL	2	unable to repair them for want of funds	
 1489	LITERAL	2	the generals were chosen	
 1490	LITERAL	2	bring the newly appointed officers	
 1491	LITERAL	2	made Grand Duke	
-1492	LITERAL	2	The Judge shall rank as a Captain.	
+1492	LITERAL	2	The Judge shall rank as a Captain.	法官位同船长。
 1493	LITERAL	2	recognize the military ranks	
 1494	LITERAL	2	higher-ranking company personnel	
 1495	LITERAL	2	to present him to the regiment forthwith	
 1496	LITERAL	2	to install him in command	
 1497	LITERAL	2	take no day of rest	
 1498	LITERAL	2	to give full credence	
-1499	LITERAL	2	The boilers became very dirty.	
+1499	LITERAL	2	The boilers became very dirty.	锅炉积垢严重。
 1500	LITERAL	2	their capacity diminished	
 1501	LITERAL	2	to take service with Germany	
 1502	LITERAL	2	a prize crew	
@@ -1578,7 +1578,7 @@ id	kind	count	en	zh
 1577	LITERAL	1	Structural collision	
 1578	LITERAL	2	Ship collision	
 1579	LITERAL	2	RESTORE	
-1580	LITERAL	1	No interrupted order.	
+1580	LITERAL	1	No interrupted order.	无被打断的命令。
 1581	LITERAL	1	No readable voyage checkpoint.	
 1582	LITERAL	1	The checkpoint belongs to another order.	
 1583	LITERAL	1	The restored hourglass could not be saved.	
@@ -1700,33 +1700,33 @@ id	kind	count	en	zh
 1699	LITERAL	1	We are done picking over these bones.	
 1700	LITERAL	3	chain foul	
 1701	LITERAL	2	waxed pocket	
-1702	LITERAL	1	Easy now. Give it a gentle heave.	
+1702	LITERAL	1	Easy now. Give it a gentle heave.	慢点，轻轻地拉。
 1703	LITERAL	1	Heave with everything you have!	
 1704	LITERAL	2	SALVAGE	
-1705	LITERAL	1	That careful pass is over. So much for caution.	
-1706	LITERAL	1	The inheritance line rattles like a tin bell.	
+1705	LITERAL	1	That careful pass is over. So much for caution.	小心翼翼的那一趟结束了。谨慎也就这么回事。
+1706	LITERAL	1	The inheritance line rattles like a tin bell.	遗产索哗啦啦响得像只铁皮铃。
 1707	LITERAL	2	hot gun-room	
 1708	LITERAL	1	unspent magazine	
-1709	LITERAL	1	A live munition pod cooked off mid-hoist... My ears are ringing.	
+1709	LITERAL	1	A live munition pod cooked off mid-hoist... My ears are ringing.	一只实弹吊舱在起吊半途殉爆了……我耳朵还在嗡嗡响。
 1710	LITERAL	1	oil-fire skin	
-1711	LITERAL	1	Burning promethium glosses the waves around the wreck.	
+1711	LITERAL	1	Burning promethium glosses the waves around the wreck.	燃烧的钷素给残骸周围的波浪镀了层光。
 1712	LITERAL	1	fused chain mass	
-1713	LITERAL	1	Damnable winch caught on melted slag.	
-1714	LITERAL	1	Heaved up a lump of fused links. Pah. What a waste of effort.	
-1715	LITERAL	1	Heat ruined the sightglass, and took the adjacent meter with it.	
-1716	LITERAL	1	The artillery deck became an oven. ${hand} boiled to death down there.	
-1717	LITERAL	1	The gunnery bay turned into an oven, but the crew survived. A minor miracle.	
-1718	LITERAL	1	A pair of sight-dials almost exploded.	
-1719	LITERAL	1	Cinder-writ fitting is vomiting interference over both scopes.	
-1720	LITERAL	1	We lost the pressure dials, the muster among them.	
-1721	LITERAL	1	Viridian slime pooling around the engine conduit. Filthy stuff, ugh...	
+1713	LITERAL	1	Damnable winch caught on melted slag.	该死的绞车卡在熔渣上了。
+1714	LITERAL	1	Heaved up a lump of fused links. Pah. What a waste of effort.	拉上来一坨熔在一块的链环。呸，白费力气。
+1715	LITERAL	1	Heat ruined the sightglass, and took the adjacent meter with it.	高温毁了窥镜，旁边那块表也跟着遭了殃。
+1716	LITERAL	1	The artillery deck became an oven. ${hand} boiled to death down there.	炮舱变成了烤炉。${hand} 在下面被活活煮死了。（${hand} 是占位符，原样保留）
+1717	LITERAL	1	The gunnery bay turned into an oven, but the crew survived. A minor miracle.	炮舱变成了烤炉，但船员活了下来。算是个小小的奇迹。
+1718	LITERAL	1	A pair of sight-dials almost exploded.	两块瞄准表差点炸了。
+1719	LITERAL	1	Cinder-writ fitting is vomiting interference over both scopes.	烬文配件正往两台瞄准镜上吐干扰。
+1720	LITERAL	1	We lost the pressure dials, the muster among them.	压力表全没了，点名表也在其中。
+1721	LITERAL	1	Viridian slime pooling around the engine conduit. Filthy stuff, ugh...	青绿色的黏液在引擎导管周围积成洼。脏东西，呕……
 1722	LITERAL	1	${line} // FUEL -${spill}	
 1723	LITERAL	1	FUEL -${spill}	
-1724	LITERAL	1	Our tethers tangled in the wreck's veins.	
-1725	LITERAL	1	Cables are snarling the winches. Get the cutters, quickly! Damn whoever forged those chains.	
+1724	LITERAL	1	Our tethers tangled in the wreck's veins.	我们的系索缠进了残骸的血管里。
+1725	LITERAL	1	Cables are snarling the winches. Get the cutters, quickly! Damn whoever forged those chains.	缆绳把绞车缠成一团了。快拿切割器来！锻这些链子的人真该死。
 1726	LITERAL	2	eel tangle	
-1727	LITERAL	1	Offal clouds blooming where the lampreys congregate.	
-1728	LITERAL	1	A trapped bell-pocket exhales. Ancient batteries catch iron breath.	
+1727	LITERAL	1	Offal clouds blooming where the lampreys congregate.	八目鳗聚集的地方，下水云一团团开花。
+1728	LITERAL	1	A trapped bell-pocket exhales. Ancient batteries catch iron breath.	一只被困的钟形气囊呼出了气。古老的炮列接住了铁的呼吸。
 1729	LITERAL	1	?.42:.28}function buildWreckSurvivors(e,cause=	
 1730	LITERAL	1	};if(s.survivors.shift(),raw.extractedTurn=turn,section&&(s.lastSurvivorExtracted&&typeof s.lastSurvivorExtracted===	
 1731	LITERAL	1	),!0}function finishSalvage(s,method=	
@@ -2159,7 +2159,7 @@ id	kind	count	en	zh
 2158	LITERAL	1	PROTECTIVE_SEIZURE // CONFINEMENT	
 2159	LITERAL	2	`[ CONFINEMENT ]: Command aborted. The compartment is barricaded from the outside.`	
 2160	LITERAL	2	`[ USURPATION ]: Command aborted. Mutinous personnel refuse to operate the station.`	
-2161	LITERAL	2	You attempt to prime the artillery fuse.	
+2161	LITERAL	2	You attempt to prime the artillery fuse.	你试着装填火炮引信。
 2162	LITERAL	2	You engage the salvage cutter.	
 2163	LITERAL	2	You reach for the navigation throttle.	
 2164	LITERAL	2	You attempt to cycle the exterior vents.	
@@ -2796,43 +2796,43 @@ id	kind	count	en	zh
 2795	LITERAL	1	&&handleAssemblyKey(new KeyboardEvent(	
 2796	LITERAL	1	),s=getComputedStyle(board);c.font=`${s.fontWeight} 100px ${s.fontFamily}`,ratio=c.measureText(	
 2797	LITERAL	1	><defs><g id=	
-2798	DATA:en	2	OCELLAR LANCE	
-2799	DATA:en	2	CARMINE BROODKEEPER	
-2800	DATA:en	2	GLACIAL INTERDICTOR	
-2801	DATA:en	2	PELAGIC THROAT	
-2802	DATA:en	2	LATTICE MONITOR	
-2803	DATA:en	2	CARMINE VITREUM	
-2804	DATA:en	2	PRISMATIC AMBUSCADE	
-2805	DATA:en	2	SILICATE CROWN	
-2806	DATA:en	4	LIMULUS BASTION	
-2807	DATA:en	4	GEMINATE REEF	
-2808	DATA:en	4	MINT CLEFT	
-2809	DATA:en	4	TRIVENOUS ARK	
-2810	DATA:en	4	CARMINE BASTION	
-2811	DATA:en	4	CORAL CROWN	
-2812	DATA:en	4	CARMINE ARCADE	
-2813	DATA:en	4	IVORY RADIATOR	
-2814	DATA:en	4	RUBY LENS	
-2815	DATA:en	4	FENESTRATED CITADEL	
+2798	DATA:en	2	OCELLAR LANCE	眼点长枪
+2799	DATA:en	2	CARMINE BROODKEEPER	胭脂守巢者
+2800	DATA:en	2	GLACIAL INTERDICTOR	冰川拦截舰
+2801	DATA:en	2	PELAGIC THROAT	远洋之喉
+2802	DATA:en	2	LATTICE MONITOR	栅监舰
+2803	DATA:en	2	CARMINE VITREUM	胭脂玻璃体
+2804	DATA:en	2	PRISMATIC AMBUSCADE	棱镜伏兵
+2805	DATA:en	2	SILICATE CROWN	石英之冠
+2806	DATA:en	4	LIMULUS BASTION	鲎堡
+2807	DATA:en	4	GEMINATE REEF	双生礁
+2808	DATA:en	4	MINT CLEFT	薄荷裂口
+2809	DATA:en	4	TRIVENOUS ARK	三脉方舟
+2810	DATA:en	4	CARMINE BASTION	胭脂堡垒
+2811	DATA:en	4	CORAL CROWN	珊瑚之冠
+2812	DATA:en	4	CARMINE ARCADE	胭脂拱廊
+2813	DATA:en	4	IVORY RADIATOR	象牙热鳍
+2814	DATA:en	4	RUBY LENS	红宝石镜片
+2815	DATA:en	4	FENESTRATED CITADEL	窗孔城塞
 2816	DATA:medium	4	authored Canvas vector geometry	
 2817	DATA:en	2	VESICULAR MATRIARCH / ARCHIVE	
 2818	DATA:en	2	VITREOUS LANCE / ARCHIVE	
 2819	DATA:en	2	RUBRIC CLEFT / ARCHIVE	
 2820	DATA:en	2	PRISMATIC TRIPTYCH / ARCHIVE	
-2821	DATA:band	24	TURRET	
-2822	DATA:band	19	SIDE	
+2821	DATA:band	24	TURRET	炮塔
+2822	DATA:band	19	SIDE	侧舷
 2823	DATA:band	2	BOWQ	
-2824	DATA:COOL	3	HOLD	
-2825	DATA:sourceVariant	1	HYDRAULIC	
-2826	DATA:seam	248	FLUSH	
-2827	CODE	112	SEALED	
+2824	DATA:COOL	3	HOLD	货舱
+2825	DATA:sourceVariant	1	HYDRAULIC	水压
+2826	DATA:seam	248	FLUSH	齐平
+2827	CODE	112	SEALED	密封
 2828	DATA:provenance	1	V8.2 baked pixels (district-2, modules long-aqueduct)	
-2829	CODE	144	OPEN	
+2829	CODE	144	OPEN	打开
 2830	DATA:provenance	1	V8.2 baked pixels (district-0, modules southern-lantern+dome-descent)	
-2831	DATA:surface	56	VOID	
+2831	DATA:surface	56	VOID	虚空
 2832	DATA:provenance	1	V8.2 baked pixels (district-0, modules open-lookout)	
-2833	DATA:terminal	40	PARAPET	
-2834	DATA:terminal	84	EXTERNAL	
+2833	DATA:terminal	40	PARAPET	胸墙
+2834	DATA:terminal	84	EXTERNAL	外部
 2835	DATA:provenance	11	V8.2 foundry: V8.2 recipes painted with the recovered V8.2 plate law (abyssal)	
 2836	DATA:provenance	36	V8.2 foundry: V8.2 recipes painted with the recovered V8.2 plate law (middle)	
 2837	DATA:provenance	113	V8.2 foundry: V8.2 recipes painted with the recovered V8.2 plate law (near)	
@@ -2904,25 +2904,25 @@ id	kind	count	en	zh
 2903	DATA:name	1	Palace gate city	
 2904	DATA:added	2	site addition (tools/place-site-additions.js)	
 2905	DATA:name	1	HARBOR MOUTH	港嘴
-2906	DATA:name	1	THE CROWN	
-2907	DATA:name	1	AQUEDUCT REACH	
-2908	DATA:name	1	CLOISTER WARD	
-2909	DATA:name	1	WELL QUARTER	
-2910	DATA:name	1	KASBAH TERRACES	
+2906	DATA:name	1	THE CROWN	王冠
+2907	DATA:name	1	AQUEDUCT REACH	引水渠水域
+2908	DATA:name	1	CLOISTER WARD	回廊区
+2909	DATA:name	1	WELL QUARTER	井区
+2910	DATA:name	1	KASBAH TERRACES	卡斯巴台地
 2911	DATA:name	1	THE LABYRINTH	迷宫
 2912	DATA:name	1	DROWNED REACH	沉没水域
-2913	DATA:kind	6	FORT	
-2914	DATA:kind	2	FUEL	
-2915	DATA:SUNK	1	BASIN	
-2916	DATA:kind	1	SPAN	
+2913	DATA:kind	6	FORT	堡垒
+2914	DATA:kind	2	FUEL	燃料
+2915	DATA:SUNK	1	BASIN	港池
+2916	DATA:kind	1	SPAN	跨距
 2917	DATA:version	1	v2 multi-light	
-2918	DATA:port	2	Dastgerd Harbor	
+2918	DATA:port	2	Dastgerd Harbor	王城港
 2919	DATA:TOWER	1	Sea-Keep water	
 2920	DATA:FORTRESS	1	battery reach	
 2921	DATA:BRIDGE	1	Chainfield reach	
 2922	DATA:DEEP	1	the deep fault	
-2923	DATA:DEEP	2	BRIDGE	
-2924	DATA:type	5	BLACKWATER	
+2923	DATA:DEEP	2	BRIDGE	舰桥
+2924	DATA:type	5	BLACKWATER	黑水
 2925	DATA:label	1	open water (no chart)	
 2926	DATA:label	1	kavver roost	
 2927	DATA:label	1	drowned works by the 	
@@ -2935,7 +2935,7 @@ id	kind	count	en	zh
 2934	DATA:label	1	wrecks among ruins	
 2935	DATA:label	1	kavver passage	
 2936	DATA:label	1	kavver over a drowned ruin	
-2937	DATA:card	1	CITY	
+2937	DATA:card	1	CITY	城
 2938	DATA:qid	2	WN-LM-	
 2939	DATA:qid	2	WN-LD-	
 2940	DATA:key	2	WN-CITY	
@@ -2944,43 +2944,43 @@ id	kind	count	en	zh
 2943	DATA:method	2	GET	
 2944	DATA:panningModel	1	HRTF	
 2945	DATA:phase	1	BOOT	
-2946	DATA:LONG	1	LONG	
-2947	DATA:RIB	1	RIB	
+2946	DATA:LONG	1	LONG	长
+2947	DATA:RIB	1	RIB	肋板
 2948	DATA:BLOCK	1	BLOCK	
-2949	DATA:NEEDLE	1	NEEDLE	
-2950	DATA:sourceShipId	2	CHAINWATER	
-2951	DATA:CHARGING	1	ENGAGING	
-2952	DATA:POSITION	3	PASSING	
-2953	DATA:NEW_CONTACT	1	STEADYING	
+2949	DATA:NEEDLE	1	NEEDLE	指针
+2950	DATA:sourceShipId	2	CHAINWATER	链水
+2951	DATA:CHARGING	1	ENGAGING	交战中
+2952	DATA:POSITION	3	PASSING	经过中
+2953	DATA:NEW_CONTACT	1	STEADYING	稳定中
 2954	DATA:NO_SIGHT	1	GUNS HOLD · SIGHT LOST	
-2955	DATA:NEW_CONTACT	1	WATCHING THE CONTACT	
-2956	DATA:STEADYING	1	GUNS FOLLOWING	
+2955	DATA:NEW_CONTACT	1	WATCHING THE CONTACT	注视目标
+2956	DATA:STEADYING	1	GUNS FOLLOWING	炮口跟随
 2957	DATA:CROSSING	1	GUNS HOLD · CROSSING	
 2958	DATA:TRAFFIC	1	GUNS HOLD · SHIP IN LINE	
 2959	DATA:RANGE	1	GUNS HOLD · RANGE	
 2960	DATA:ARC	1	GUNS HOLD · BEARING	
 2961	DATA:NO_SOLUTION	1	GUNS HOLD · NO SHOT	
-2962	DATA:RUN_CLEAR	1	RUNNING CLEAR	
-2963	DATA:TRADE_ROUTE	1	ON PASSAGE	
-2964	DATA:WRECK_APPROACH	1	MAKING FOR WRECK	
-2965	DATA:WRECK_EDGE	1	ALONGSIDE WRECK	
-2966	DATA:AT_WRECK	1	AT THE WRECK	
-2967	DATA:SHADOW	2	FOLLOWING	
-2968	DATA:PATROL	1	ON PATROL	
+2962	DATA:RUN_CLEAR	1	RUNNING CLEAR	疾驶脱离
+2963	DATA:TRADE_ROUTE	1	ON PASSAGE	航行中
+2964	DATA:WRECK_APPROACH	1	MAKING FOR WRECK	驶向残骸
+2965	DATA:WRECK_EDGE	1	ALONGSIDE WRECK	停靠残骸旁
+2966	DATA:AT_WRECK	1	AT THE WRECK	在残骸处
+2967	DATA:SHADOW	2	FOLLOWING	跟随中
+2968	DATA:PATROL	1	ON PATROL	巡逻中
 2969	DATA:PAUSED	1	HULL 	
 2970	DATA:room	1	starboard gun room	
 2971	DATA:bed	1	midship machinery bay	
 2972	DATA:WINCH	1	HOLD G · TAB SELECT	
 2973	DATA:HOISTING	1	HOLD [G] TO WINCH	
 2974	DATA:LOST	2	HULL BELOW 15%	
-2975	DATA:EJECTION	1	SINKING	
-2976	DATA:phase	1	EJECT	
-2977	DATA:FLIGHT	2	SUBMERGE	
+2975	DATA:EJECTION	1	SINKING	沉没中
+2976	DATA:phase	1	EJECT	弹出
+2977	DATA:FLIGHT	2	SUBMERGE	下潜
 2978	DATA:phase	1	EJECTION	
-2979	DATA:PATROL	2	RAIDER	
+2979	DATA:PATROL	2	RAIDER	袭击舰
 2980	DATA:ENT	1	+q.id===r.targetId){e=q;break}e&&(e.rtHitAt=RT.seconds),e&&typeof FleetForms!==	
 2981	DATA:reason	1	INITIAL	
-2982	DATA:PASS	1	TACTICAL LEG	
+2982	DATA:PASS	1	TACTICAL LEG	战术航段
 2983	DATA:name	1	oil barge	
 2984	DATA:name	1	laden merchant	
 2985	DATA:projectileId	3	FORT-ORB-	
@@ -3031,7 +3031,7 @@ id	kind	count	en	zh
 3030	DATA:short	1	Sullen Cord is burning out nests around the ancient fortress. Please don't catch anything remotely resembling a stray shell while they play exterminator.	
 3031	DATA:title	1	Vane's Mapping Run	
 3032	DATA:short	1	Surveyors are tagging profitable ruins in the tide. Care to beat those pencil-pushers to the prize?	
-3033	DATA:title	1	Barefoot Backstabbers	
+3033	DATA:title	1	Barefoot Backstabbers	赤足背刺者
 3034	DATA:short	1	Those unwashed Dogs are lurking among the derelicts. I highly recommend keeping your head down, unless you fancy getting gutted for a handful of coins.	
 3035	DATA:title	1	Fourth Free's Artillery Hunt	
 3036	DATA:short	1	Oarsmen are sniffing around the old battery towers for salvage and trajectories. Let them play with the ordnance, perhaps they will blow themselves up!	
@@ -3104,15 +3104,15 @@ id	kind	count	en	zh
 3103	DATA:friction	1	Chain-noise +9 / Heat +8 per Wait	
 3104	DATA:desc	1	Better finds; worse failures.	
 3105	DATA:name	1	Sea-Fort Plate	
-3106	DATA:unknown	1	barnacle-heavy armor slab	
+3106	DATA:unknown	1	barnacle-heavy armor slab	藤壶满布的甲板
 3107	DATA:friction	1	Hull strain / flood-risk +10% per Wait	
-3108	DATA:desc	1	Harder hull, heavier ship, more drift.	
+3108	DATA:desc	1	Harder hull, heavier ship, more drift.	船体更硬，船身更重，漂得更远。
 3109	DATA:name	1	Bronze Fire-Array Fragment	
-3110	DATA:unknown	1	bronze shard with buried contact grooves	
+3110	DATA:unknown	1	bronze shard with buried contact grooves	埋着触点槽的青铜片
 3111	DATA:friction	1	Buried contacts grind and click	
 3112	DATA:desc	1	Five fragments give command of ancient sea-forts. Gut and pocket a commanding vessel, as they always hide the interesting anomalies.	
 3113	DATA:name	1	Original Boiler-Heart	
-3114	DATA:unknown	1	calcified copper mass	
+3114	DATA:unknown	1	calcified copper mass	钙化的铜块
 3115	DATA:lure	1	Hangman	
 3116	DATA:friction	1	Deafening phantom bells	
 3117	DATA:desc	1	Infinite fuel. Heat locked at zero. Absolute noise.	
@@ -3123,11 +3123,11 @@ id	kind	count	en	zh
 3122	DATA:desc	1	Permanent free harbor service. Unbreakable clearance.	
 3123	DATA:name	1	Soot-Choked Manifold	
 3124	DATA:unknown	1	soot-heavy pipe cluster	
-3125	DATA:name	1	Choir Manifold	
+3125	DATA:name	1	Choir Manifold	唱诗合管
 3126	DATA:unknown	1	uneven exhaust manifold	
 3127	DATA:name	1	Siege Rail-Driver	
 3128	DATA:unknown	1	long rail assembly	
-3129	DATA:name	1	Abyssal Crawler Tread	
+3129	DATA:name	1	Abyssal Crawler Tread	深渊爬行履
 3130	DATA:unknown	1	toothed keel tread	
 3131	DATA:name	1	Scavenger's Derrick	
 3132	DATA:unknown	1	riveted salvage derrick	
@@ -3141,90 +3141,90 @@ id	kind	count	en	zh
 3140	DATA:unknown	1	paired gun breech	
 3141	DATA:name	1	Carrion-Lung Sail	
 3142	DATA:unknown	1	tarred membrane sail	
-3143	DATA:name	1	Whispering Gallows	
+3143	DATA:name	1	Whispering Gallows	低语绞架
 3144	DATA:unknown	1	suspended riveted frame	
-3145	DATA:name	1	Astral Cortex	
+3145	DATA:name	1	Astral Cortex	星体皮层
 3146	DATA:unknown	1	sealed sight lattice	
 3147	DATA:name	1	Abyssal Tread-Bank	
 3148	DATA:unknown	1	segmented tread bank	
-3149	DATA:name	1	Hammock Rack	
+3149	DATA:name	1	Hammock Rack	吊床架
 3150	DATA:unknown	1	sagging berth rack	
-3151	DATA:name	1	Troop Cage	
+3151	DATA:name	1	Troop Cage	兵员笼
 3152	DATA:unknown	1	riveted troop cage	
-3153	DATA:name	1	Berth Frame	
+3153	DATA:name	1	Berth Frame	铺位架
 3154	DATA:unknown	1	cut-away berth frame	
-3155	DATA:name	1	Watch Deck	
+3155	DATA:name	1	Watch Deck	值更甲板
 3156	DATA:unknown	1	offset watch platform	
 3157	DATA:name	1	Oil-Lighter Tank	
 3158	DATA:unknown	1	riveted oil tank	
-3159	DATA:name	2	Severed Hand	
+3159	DATA:name	2	Severed Hand	断手
 3160	DATA:unknown	1	severed flesh	
-3161	DATA:name	2	Optic Nerve	
+3161	DATA:name	2	Optic Nerve	视神经
 3162	DATA:unknown	1	wet optic tissue	
-3163	DATA:name	2	Punctured Lung	
+3163	DATA:name	2	Punctured Lung	穿孔之肺
 3164	DATA:unknown	1	punctured organ	
-3165	DATA:name	3	Shattered Rib	
+3165	DATA:name	3	Shattered Rib	碎裂之肋
 3166	DATA:unknown	1	broken bone	
 3167	DATA:name	2	cinder-stamped wafer	
 3168	DATA:desc	1	A fired docket wafer from a fired-wafer wreck.	
-3169	DATA:name	1	Pilot Book	
+3169	DATA:name	1	Pilot Book	领航书
 3170	DATA:unknown	1	locked hard-cover book	
-3171	DATA:name	1	Acoustic Gear	
+3171	DATA:name	1	Acoustic Gear	传声具
 3172	DATA:unknown	1	forked listening gear	
 3173	DATA:name	1	AFT BOILER SHIM	
 3174	DATA:unknown	1	blood-rusted shim plate	
-3175	DATA:name	1	Immaculate Gun Carriage	
+3175	DATA:name	1	Immaculate Gun Carriage	无瑕炮架
 3176	DATA:unknown	1	enemy gun carriage	
-3177	DATA:name	1	Kavver Nest	
+3177	DATA:name	1	Kavver Nest	卡弗鸟巢
 3178	DATA:unknown	1	guano-caked brace growth	
-3179	DATA:name	1	Kavver Egg	
+3179	DATA:name	1	Kavver Egg	卡弗鸟蛋
 3180	DATA:unknown	1	mottled egg	
 3181	DATA:name	2	HOT-WATER COMPLEX	
 3182	DATA:unknown	1	sprawling hot-water vessels	
 3183	DATA:found	2	A sprawling hot-water system of vessels. Steam ducts occupying most of the lower stern.	
 3184	DATA:known	2	Somebody warm beside you, nobody asking about tomorrow.	
-3185	DATA:name	1	Saltpetre Violin	
+3185	DATA:name	1	Saltpetre Violin	硝石提琴
 3186	DATA:unknown	1	cane-wound swivel piece	
 3187	DATA:known	1	A swivel piece with twin touch pans. The barrel jacket is wound in cane to keep the crew’s hands from cooking.	
-3188	DATA:name	2	Pious Accordion	
+3188	DATA:name	2	Pious Accordion	虔诚手风琴
 3189	DATA:unknown	1	reed-bank bellows	
 3190	DATA:found	2	Recovered from a chapel school whose choir had converted to buccaneering.	
 3191	DATA:known	2	A bellows instrument with reed banks marked for hymn and weather code.	
-3192	DATA:name	2	Cordage Gallery	
+3192	DATA:name	2	Cordage Gallery	索具廊
 3193	DATA:unknown	1	tarred cordage gallery	
 3194	DATA:found	2	Transferred from a cutter whose correspondence budget exceeded its powder budget.	
 3195	DATA:known	2	A cordage gallery running nearly the length of the vessel.	
-3196	DATA:name	2	Tiered Evaporation Terrace	
+3196	DATA:name	2	Tiered Evaporation Terrace	层叠蒸发台
 3197	DATA:unknown	1	tiered glazed salt trays	
 3198	DATA:known	2	A tiered evaporation terrace occupying most of the stern roof. Sea water passes through shallow glazed trays and leaves salt suitable for curing fish, preserving hides, or settling minor wages.	
-3199	DATA:name	1	Wooden Teaching Figure	
+3199	DATA:name	1	Wooden Teaching Figure	木制教学人偶
 3200	DATA:unknown	1	jointed wooden teaching figure	
 3201	DATA:found	1	Purchased from a surgeon who said it had completed residency.	
 3202	DATA:known	1	A jointed wooden teaching figure with removable wax organs and tiny labels in dubious scripts.	
-3203	DATA:name	2	Galvanic Amber Jar	
+3203	DATA:name	2	Galvanic Amber Jar	电琥珀罐
 3204	DATA:unknown	1	velvet-wrapped galvanic jar	
 3205	DATA:known	2	A velvet-wrapped galvanic jar charged by rotating amber beads through cat fur.	
-3206	DATA:name	1	Sour Lemon Balance	
+3206	DATA:name	1	Sour Lemon Balance	酸柠檬天平
 3207	DATA:unknown	1	yellow-stained ceramic scales	
 3208	DATA:found	1	Bought from a bathhouse cashier who used it to settle arguments over towels.	
 3209	DATA:known	1	A glazed ceramic balance with limewood arms. One pan is permanently stained yellow from preserved lemons.	
 3210	DATA:frame	1	dispensary shelf	
-3211	DATA:name	2	Taste Tube	
+3211	DATA:name	2	Taste Tube	味觉管
 3212	DATA:unknown	1	translucent gut tube	
 3213	DATA:found	2	Given as payment by an itinerant embalmer.	
 3214	DATA:known	2	A flexible tube of translucent gut lined with taste receptors.	
-3215	DATA:name	2	Syrup Screw Press	
+3215	DATA:name	2	Syrup Screw Press	糖浆螺旋榨机
 3216	DATA:unknown	1	wagon-sized screw press	
 3217	DATA:found	2	Taken in lieu of unpaid freight from a merchant family specializing in dried fruit.	
 3218	DATA:known	2	A wagon-sized screw press with interchangeable baskets. Produces date syrup, lamp fuel blends, fruit cakes, fodder and waterproof packing paste.	
-3219	DATA:name	2	Pearl Grading Hall	
+3219	DATA:name	2	Pearl Grading Hall	珍珠品第厅
 3220	DATA:unknown	1	damaged grading hall	
 3221	DATA:known	2	A daylight grading hall with black cloth tables, shallow water trays, perforated sizing plates, magnifying lenses, lockboxes, a ceiling of adjustable white screens.	
 3222	DATA:name	2	Mast-Height Cargo Platform	
 3223	DATA:unknown	1	counterweighted cargo tower	
 3224	DATA:found	2	Bought from a wine convoy refitted for the pilgrimage trade.	
 3225	DATA:known	2	A mast-height cargo platform drawn by paired counterweights through a timber tower. The floor is faced with worn carpet to keep ceramics from wandering under load.	
-3226	DATA:name	2	Limpet Counting Board	
+3226	DATA:name	2	Limpet Counting Board	帽贝点数板
 3227	DATA:unknown	1	limpet-inset counting board	
 3228	DATA:known	2	A counting board inset with six living limpets migrating toward the warmest numeral.	
 3229	DATA:frame	1	purser’s shelf	
@@ -3232,14 +3232,14 @@ id	kind	count	en	zh
 3231	DATA:unknown	1	four-vane municipal shaft	
 3232	DATA:found	2	Purchased from a coastal mint that had been converted into a rope factory.	
 3233	DATA:known	2	Four roof-mounted wind vanes drive a common shaft through wooden gearing.	
-3234	DATA:name	2	Duo Diving Chamber	
+3234	DATA:name	2	Duo Diving Chamber	双人潜水舱
 3235	DATA:unknown	1	twin-pump diving chamber	
 3236	DATA:known	2	A chamber with speaking pipe, hand lamps and twin tread pumps above. Large enough for duo divers and a basket of tools.	
-3237	DATA:name	2	Peacock Dentist Drill	
+3237	DATA:name	2	Peacock Dentist Drill	孔雀牙医钻
 3238	DATA:unknown	1	peacock-vane foot drill	
 3239	DATA:found	2	Bartered from a court dentist for jars of quince paste.	
 3240	DATA:known	2	A foot-driven drill with peacock-feather vanes and a reservoir for clove tincture.	
-3241	DATA:name	2	Broad Horizontal Capstan	
+3241	DATA:name	2	Broad Horizontal Capstan	大横绞盘
 3242	DATA:unknown	1	broad walking-bay capstan	
 3243	DATA:known	2	A broad horizontal capstan with walking bays.	
 3244	DATA:boiler	1	boiler bed	
@@ -3390,19 +3390,19 @@ id	kind	count	en	zh
 3389	DATA:unknown	1	salt-changing writing nozzle	
 3390	DATA:known	1	A bladder-fed writing nozzle that changes ink color according to dissolved salt.	
 3391	DATA:found	1	Won at a poetry contest judged by a tongueless jurist.	
-3392	DATA:name	1	Porcelain Prosthetic Hand	
+3392	DATA:name	1	Porcelain Prosthetic Hand	瓷制义手
 3393	DATA:unknown	1	porcelain prosthetic hand	
 3394	DATA:known	1	A porcelain prosthetic hand fitted with interchangeable writing nibs.	
 3395	DATA:unknown	1	galvanic amber jar	
-3396	DATA:name	1	Magnetotactic Azimuth Disk	
+3396	DATA:name	1	Magnetotactic Azimuth Disk	趋磁方位盘
 3397	DATA:unknown	1	magnetotactic azimuth disk	
 3398	DATA:found	1	Awarded after the captain successfully argued that turnips were livestock.	
 3399	DATA:known	1	A lacquered azimuth disk seeded with magnetotactic fungi.	
-3400	DATA:name	1	Lucky Ankles	
+3400	DATA:name	1	Lucky Ankles	幸运脚踝
 3401	DATA:unknown	1	lucky ankles	
 3402	DATA:found	1	Recovered from a gambler's calf during a customs inspection.	
 3403	DATA:known	1	An eel-hide garter enclosing a spring tube, and a cup for knucklebones. A plumb bob descends through the heel, while a mercury vial behind the knee gives heel and roll against a scratched horizon. FEELING LUCKY? Nothing beats the thrill of having your winning roll implanted!	
-3404	DATA:name	1	Opal Constable Lens Assembly	
+3404	DATA:name	1	Opal Constable Lens Assembly	蛋白石警长镜组
 3405	DATA:unknown	1	opal constable lens assembly	
 3406	DATA:found	1	In a monastery orchard, hanging from a scarecrow.	
 3407	DATA:known	1	An opal lens assembly that enlarges fingerprints, mold colonies, and fine textile weave.	
@@ -3410,22 +3410,22 @@ id	kind	count	en	zh
 3409	DATA:name	1	Punched-Foil Rotary Cylinder	
 3410	DATA:unknown	1	punched-foil rotary cylinder	
 3411	DATA:known	1	A nickel cylinder with rotary drums and a slot for punched foil.	
-3412	DATA:name	1	Filter Polyps	
+3412	DATA:name	1	Filter Polyps	滤食水螅
 3413	DATA:unknown	1	filter polyps	
 3414	DATA:found	1	Beneath a surgeon’s cot during quarantine.	
 3415	DATA:known	1	A pouch of dormant filter polyps packed in cotton.\n\nP · Select crew · GRAFT POLYP\n+10 integrity · −1 wound stage · 1 hourglass\nThere is plenty of slime to go around, provided nobody gets fun ideas like yourself. One parasite per crew. If the idiot thrashes under the needle, the graft won't find the host charming. Strap them tight, sleep tight...\n\nCULTURES\nDastgerd / Powder Pier · 4 scrap · 2 hourglasses\nYou cannot *conjure* biology from the Void, Captain. We need a living giggling polyps or a functioning bio-mount.	
-3416	DATA:name	1	Fungal Sonar Diaphragm	
+3416	DATA:name	1	Fungal Sonar Diaphragm	真菌声呐膜片
 3417	DATA:unknown	1	fungal sonar diaphragm	
-3418	DATA:known	1	A sonar diaphragm grown from fungal felt over silvered ceramic.	
+3418	DATA:known	1	A sonar diaphragm grown from fungal felt over silvered ceramic.	真菌毡在镀银陶瓷上长成的膜片。
 3419	DATA:frame	1	VENTILATION BED	
-3420	DATA:name	1	Calcite Moss Rangefinder	
+3420	DATA:name	1	Calcite Moss Rangefinder	方解石苔藓测距镜
 3421	DATA:unknown	1	calcite moss rangefinder	
 3422	DATA:found	1	In the stomach of a grazer purchased for supper.	
-3423	DATA:known	1	A calcite rangefinder lined with photosensitive moss. Salt kills the moss and vinegar revives it.	
+3423	DATA:known	1	A calcite rangefinder lined with photosensitive moss. Salt kills the moss and vinegar revives it.	内衬感光的苔藓。盐能杀死苔藓，醋能让它活过来。
 3424	DATA:name	1	Diver’s Friend	
 3425	DATA:unknown	1	diver’s friend	
 3426	DATA:known	1	Divers use it for ears, eyes, jelly-stings, cramped sinuses.	
-3427	DATA:name	1	Funerary Teapot	
+3427	DATA:name	1	Funerary Teapot	葬礼茶壶
 3428	DATA:unknown	1	funerary teapot	
 3429	DATA:found	1	Bought at an estate sale conducted during the deceased captain’s funeral.	
 3430	DATA:known	1	A double-walled teapot lined with mica and fitted with a mercury thermometer.	
@@ -3438,14 +3438,14 @@ id	kind	count	en	zh
 3437	DATA:name	1	Fig-Softness Probe	
 3438	DATA:unknown	1	fig-softness probe	
 3439	DATA:known	1	A small horn probe with a sliding collar for measuring fig softness without splitting the skin.	
-3440	DATA:name	1	Deck Arbalest	
+3440	DATA:name	1	Deck Arbalest	甲板弩炮
 3441	DATA:unknown	1	deck arbalest	
 3442	DATA:found	1	Left behind by a coffeehouse arbitrator after a dispute concerning unpaid poetry.	
 3443	DATA:known	1	A deck arbalest with a laminated horn tiller and twin winding drums. Fires a squat quarrel to ruin steering gear.	
-3444	DATA:name	1	Falaj Gunner	
+3444	DATA:name	1	Falaj Gunner	法拉吉炮手
 3445	DATA:unknown	1	falaj gunner	
 3446	DATA:known	1	A squat steam-assisted projector for hurling bundles of chain across nearby decks. Built for entanglement.	
-3447	DATA:name	1	Coffee Ordnance	
+3447	DATA:name	1	Coffee Ordnance	咖啡军械
 3448	DATA:unknown	1	coffee ordnance	
 3449	DATA:found	1	Taken as payment from a coffee wholesaler whose warehouse roof the crew had accidentally removed.	
 3450	DATA:known	1	A heavy sling-caster whose ammunition is in leather cradles. Less accurate than a gun, gentle enough to throw fragile loads intact until impact.	
@@ -3453,35 +3453,35 @@ id	kind	count	en	zh
 3452	DATA:unknown	1	twin-limbed rigging cutter	
 3453	DATA:found	1	Commissioned from a cabinetmaker after the naval carpenter rejected the drawing.	
 3454	DATA:known	1	A double-limbed torsion weapon with a shallow lateral arc, designed to throw a heavy cutting head across another vessel’s exposed running gear.	
-3455	DATA:name	1	Flywheel Magazine Thrower	
+3455	DATA:name	1	Flywheel Magazine Thrower	飞轮弹匣投掷机
 3456	DATA:unknown	1	flywheel magazine thrower	
 3457	DATA:known	1	A flywheel-driven bolt thrower that stores several shots in a vertical wooden magazine.	
 3458	DATA:name	1	Wide-Traverse Swivel Piece	
 3459	DATA:unknown	1	wide-traverse swivel piece	
 3460	DATA:found	1	Recovered from a merchant escort sold piecemeal after its owners discovered insurance.	
 3461	DATA:known	1	A heavy swivel weapon with a very wide traverse and mediocre elevation. Designed to punish boarding craft.	
-3462	DATA:name	1	Orchard Repeater	
+3462	DATA:name	1	Orchard Repeater	果园连发枪
 3463	DATA:unknown	1	orchard repeater	
 3464	DATA:found	1	Purchased from a vineyard guard company operating inexplicably far from vineyards.	
 3465	DATA:known	1	A light repeating deck launcher for stout finned bolts.	
 3466	DATA:frame	1	forecastle firing stand	
-3467	DATA:name	1	Standard Medium Piece	
+3467	DATA:name	1	Standard Medium Piece	标准中型炮
 3468	DATA:unknown	1	standard medium piece	
 3469	DATA:found	1	Issued after the captain requested a heavier gun and the arsenal denied the request on cost grounds.	
 3470	DATA:known	1	A medium piece designed around standardized ammunition and low crew demand. Neither elegant nor prestigious. Fires reliably after neglect.	
 3471	DATA:frame	1	main battery carriage	
-3472	DATA:name	1	Qanat Knocker	
+3472	DATA:name	1	Qanat Knocker	坎儿井叩击者
 3473	DATA:unknown	1	qanat knocker	
 3474	DATA:found	1	Bought inland, which annoyed everyone.	
 3475	DATA:known	1	A heavy short-range gun originally intended for fortress approaches and confined channels. Slow to serve, vicious against gates or rudders…	
 3476	DATA:frame	1	lower forward carriage	
-3477	DATA:name	1	Finely Balanced Medium Gun	
+3477	DATA:name	1	Finely Balanced Medium Gun	匀衡中型炮
 3478	DATA:unknown	1	finely balanced medium gun	
 3479	DATA:known	1	A finely balanced medium gun with unusually generous traverse and excellent handling in rough water.	
-3480	DATA:name	1	Long Signal Cannon	
+3480	DATA:name	1	Long Signal Cannon	长身信号炮
 3481	DATA:unknown	1	long signal cannon	
 3482	DATA:known	1	A long-range signal cannon rebuilt for combat service. Light shot, excellent report, unusually consistent timing.	
-3483	DATA:name	1	Sour Grape	
+3483	DATA:name	1	Sour Grape	酸葡萄
 3484	DATA:unknown	1	sour grape	
 3485	DATA:found	1	Bought cheaply because the breech furniture had been painted purple by a previous crew.	
 3486	DATA:known	1	A compact anti-rigging piece for rapid correction against moving spars.	
@@ -3491,7 +3491,7 @@ id	kind	count	en	zh
 3490	DATA:found	1	Bought in Suwayda from a ferry captain who had converted his vessel into a melon carrier.	
 3491	DATA:known	1	A squat pivot gun firing broad crescent.	
 3492	DATA:frame	1	forward rail cradle	
-3493	DATA:name	1	Short Deck Mortar	
+3493	DATA:name	1	Short Deck Mortar	短管甲板臼炮
 3494	DATA:unknown	1	short deck mortar	
 3495	DATA:found	1	Purchased at Dastgerd after the seller reduced the price twice and then demanded the original price for the ammunition chest.	
 3496	DATA:known	1	A short deck mortar for heavy shot.	
@@ -3499,30 +3499,30 @@ id	kind	count	en	zh
 3498	DATA:unknown	1	weaver’s complaint	
 3499	DATA:found	1	Traded by a sailmaker whose warehouse roof had been perforated. It’s the land of disappointed after all.	
 3500	DATA:known	1	An extrusion tube with interchangeable nozzles.	
-3501	DATA:name	1	Frog Notary	
+3501	DATA:name	1	Frog Notary	青蛙公证人
 3502	DATA:unknown	1	frog notary	
 3503	DATA:found	1	Exchanged for a raincoat at a veterinary college.	
 3504	DATA:known	1	A glass throat fitted with cork valves and a membrane of preserved frog skin.	
-3505	DATA:name	1	Velvet Parasite	
+3505	DATA:name	1	Velvet Parasite	天鹅绒寄生虫
 3506	DATA:unknown	1	velvet parasite	
 3507	DATA:found	1	Bought from a traveling haberdasher who claimed it cured melancholy.	
 3508	DATA:known	1	A velvet-lined insect cage with mesh shutters and a detachable feeding tray.	
 3509	DATA:frame	1	provision cupboard	
-3510	DATA:name	1	Mahogany Chisel Tray	
+3510	DATA:name	1	Mahogany Chisel Tray	红木凿子盘
 3511	DATA:unknown	1	mahogany chisel tray	
 3512	DATA:known	1	A hinged mahogany tray containing tiny chisels and compartments for powders.	
-3513	DATA:name	1	Seed Abacus	
+3513	DATA:name	1	Seed Abacus	种子算盘
 3514	DATA:unknown	1	seed abacus	
 3515	DATA:known	1	A seed abacus whose beads contain dormant pollen.	
 3516	DATA:name	1	Pigment-Mite Stylus	
 3517	DATA:unknown	1	pigment-mite stylus	
 3518	DATA:found	1	Won from a Men of the Vane quartermaster at competitive calligraphy.	
 3519	DATA:known	1	A slate stylus containing a captive colony of pigment mites.	
-3520	DATA:name	1	Resin Weather Engine	
+3520	DATA:name	1	Resin Weather Engine	树脂风雨机
 3521	DATA:unknown	1	resin weather engine	
 3522	DATA:found	1	Traded for a crate of spoiled figs at a hill observatory.	
 3523	DATA:known	1	A palm-sized weather engine enclosed in resin, makes localized drizzle when rotated.	
-3524	DATA:name	1	Articulated Eyelids	
+3524	DATA:name	1	Articulated Eyelids	铰接眼睑
 3525	DATA:unknown	1	articulated eyelids	
 3526	DATA:found	1	Removed from a theatrical automaton condemned for indecency.	
 3527	DATA:known	1	A pair of articulated eyelids made from mother-of-pearl substitute and silk muscle.	
@@ -3530,7 +3530,7 @@ id	kind	count	en	zh
 3529	DATA:unknown	1	heat-hex saucer	
 3530	DATA:found	1	Raided from the luggage of a disgraced etiquette tutor.	
 3531	DATA:known	1	A pressure-sensitive saucer that displays hexes in heat-darkened script.	
-3532	DATA:name	1	Copperless Heat Cup	
+3532	DATA:name	1	Copperless Heat Cup	无铜热杯（存疑，未定）
 3533	DATA:unknown	1	copperless heat cup	
 3534	DATA:found	1	Taken from an abandoned bathhouse laboratory.	
 3535	DATA:known	1	A copperless heat cup packed with cultured yeast.	
@@ -3538,15 +3538,15 @@ id	kind	count	en	zh
 3537	DATA:unknown	1	twelve-drawer mechanical cicada cabinet	
 3538	DATA:found	1	Discovered in the captain’s luggage with no purchase record.	
 3539	DATA:known	1	A cabinet containing twelve drawers, eleven false bottoms, and a mechanical cicada.	
-3540	DATA:name	1	Goatskin Pneumatic Dart Thrower	
+3540	DATA:name	1	Goatskin Pneumatic Dart Thrower	羊皮气囊镖机
 3541	DATA:unknown	1	goatskin pneumatic dart thrower	
 3542	DATA:found	1	Recovered from a patrol dhow seized for arrears.	
 3543	DATA:known	1	A compressed-air dart thrower fed from a goatskin pressure reservoir.	
-3544	DATA:name	1	Paired Ballista	
+3544	DATA:name	1	Paired Ballista	成对弩炮
 3545	DATA:unknown	1	paired ballista	
 3546	DATA:found	1	Bought from an escort vessel returning empty from the western pilgrimage route.	
 3547	DATA:known	1	A paired ballista with separate winding drums. Fires short cedar shafts weighted with lead collars, useful for cutting steering lines and perforating light deck screens.	
-3548	DATA:name	1	Medium Culverin	
+3548	DATA:name	1	Medium Culverin	中型蛇炮
 3549	DATA:unknown	1	medium culverin	
 3550	DATA:found	1	Acquired from an artillery merchant who also sold pistachio seedlings.	
 3551	DATA:known	1	A medium culverin with a segmented elevation bed and removable recoil wedges of mulberry wood.	
@@ -3555,7 +3555,7 @@ id	kind	count	en	zh
 3554	DATA:name	1	Short Cannon with Interchangeable Shot Cups	
 3555	DATA:unknown	1	short cannon with interchangeable shot cups	
 3556	DATA:known	1	A short cannon fitted with interchangeable shot cups.	
-3557	DATA:name	1	Quicklime Projector	
+3557	DATA:name	1	Quicklime Projector	生石灰投掷机
 3558	DATA:unknown	1	quicklime projector	
 3559	DATA:found	1	Purchased from a fleet surgeon dismissed for treating cannon crews as experimental subjects.	
 3560	DATA:known	1	A squat projector for clay vessels filled with quicklime. Accuracy is poor; discouragement is excellent.	
@@ -3566,11 +3566,11 @@ id	kind	count	en	zh
 3565	DATA:unknown	1	broad-mouthed coin gun	
 3566	DATA:found	1	Received as payment from a provincial treasury during a silver shortage.	
 3567	DATA:known	1	A broad-mouthed deck gun designed to fire bags of clipped coin, musket balls, damaged seals, and other metal the Empire no longer wishes to count.	
-3568	DATA:name	1	Diplomatic Rocket Projector	
+3568	DATA:name	1	Diplomatic Rocket Projector	外交火箭投掷机
 3569	DATA:unknown	1	diplomatic rocket projector	
 3570	DATA:found	1	Delivered with diplomatic baggage whose owner vanished during negotiations.	
 3571	DATA:known	1	A narrow rocket projector with adjustable vent plates.	
-3572	DATA:name	1	Torsion Dart Engine	
+3572	DATA:name	1	Torsion Dart Engine	绞弦飞镖机
 3573	DATA:unknown	1	torsion dart engine	
 3574	DATA:found	1	Bought from a lighthouse keeper who had converted the tower into a licensed gaming house.	
 3575	DATA:known	1	A torsion dart engine with a ratcheted traverse and bundled sinew springs.	
@@ -3578,7 +3578,7 @@ id	kind	count	en	zh
 3577	DATA:unknown	1	tiered evaporation terrace	
 3578	DATA:unknown	1	mast-height cargo platform	
 3579	DATA:unknown	1	duo diving chamber	
-3580	DATA:name	1	Vast Adjustable Awning	
+3580	DATA:name	1	Vast Adjustable Awning	大幅收放天篷
 3581	DATA:unknown	1	vast adjustable awning	
 3582	DATA:found	1	Commissioned during the captain’s diplomatic career and retained after the embassy refused reimbursement.	
 3583	DATA:known	1	A vast awning on telescoping poles and adjustable wind vents. Fully deployed, it shades nearly the entire working deck.	
@@ -3591,14 +3591,14 @@ id	kind	count	en	zh
 3590	DATA:name	1	Mica-Shutter Repertory Cabinet	
 3591	DATA:unknown	1	mica-shutter repertory cabinet	
 3592	DATA:known	1	A shallow cabinet with pierced figures with mica shutters. A pair of thumbs can turn the whole repertory!	
-3593	DATA:name	1	Bathers Wall Painting	
+3593	DATA:name	1	Bathers Wall Painting	浴者壁画
 3594	DATA:unknown	1	bathers wall painting	
 3595	DATA:known	1	A wall painting of bathers passing a pomegranate between them. One figure has been repainted in every generation.	
-3596	DATA:name	1	Modesty Wheel	
+3596	DATA:name	1	Modesty Wheel	端庄之轮
 3597	DATA:unknown	1	modesty wheel	
 3598	DATA:found	1	Added by Dastgerd crew who had grown tired of discussing private problems publicly in a crowded dispensary.	
 3599	DATA:known	1	A waist-high soundproofed dumbwaiter cedar screen with a wheel.	
-3600	DATA:name	1	Tiny Shadow Stage	
+3600	DATA:name	1	Tiny Shadow Stage	小皮影台
 3601	DATA:unknown	1	tiny shadow stage	
 3602	DATA:found	1	Purchased from a troupe whose roof collapsed during a performance.	
 3603	DATA:known	1	A shadow stage no wider than a writing tablet. Figures are cut from dyed hide and jointed with fishbone pins.	
@@ -3642,7 +3642,7 @@ id	kind	count	en	zh
 3641	DATA:found	1	Standard fitting on Candle Sea night-watch vessels.	
 3642	DATA:known	1	Hooded oil lamps mounted on a balance arm. Their shutters are adjusted until both cast equal crescents onto a white enamel plate.	
 3643	DATA:frame	1	night-watch bulkhead	
-3644	DATA:name	1	Black Sun Waste Receiver	
+3644	DATA:name	1	Black Sun Waste Receiver	玄日废料槽
 3645	DATA:unknown	1	black sun waste receiver	
 3646	DATA:found	1	Installed beside furnace ash chutes on older mercenary hulls.	
 3647	DATA:known	1	A basin with a perforated lid. Into it go the first spoon of soot, the first failed match, and any fuse that burns in odd ways.	
@@ -3652,7 +3652,7 @@ id	kind	count	en	zh
 3651	DATA:found	1	Commonly bolted near steering gear.	
 3652	DATA:known	1	A serviceable bearing that is never installed unless the vessel has already suffered two steering failures in the same voyage.	
 3653	DATA:frame	1	rudder service locker	
-3654	DATA:name	1	Twin Moons Washplate	
+3654	DATA:name	1	Twin Moons Washplate	双月盥洗盘
 3655	DATA:unknown	1	twin moons washplate	
 3656	DATA:found	1	Learned from a caravan superstition and adapted for ship use.	
 3657	DATA:known	1	A pair of silvered dishes fed by the same drip line, to catch condensation from opposite sides of the deckhouse roof.	
@@ -3664,7 +3664,7 @@ id	kind	count	en	zh
 3663	DATA:unknown	1	saint merun’s borrowed rag	
 3664	DATA:found	1	Kept in tool lockers from the southern littoral to the Chainwater.	
 3665	DATA:known	1	A square of clean cloth reserved for wiping the first tool used after a repair begins.	
-3666	DATA:name	1	Black Sun Fuse Cabinet	
+3666	DATA:name	1	Black Sun Fuse Cabinet	玄日引信柜
 3667	DATA:unknown	1	black sun fuse cabinet	
 3668	DATA:found	1	Older ships sometimes retain it even after changing ignition systems.	
 3669	DATA:known	1	A narrow cabinet divided into GOOD, DOUBTFUL, and OFFERED.	
@@ -3673,7 +3673,7 @@ id	kind	count	en	zh
 3672	DATA:found	1	Not an object originally. Later crews built one.	
 3673	DATA:known	1	A rail with double palm plates beside the main engine cutoff.	
 3674	DATA:frame	1	engine control station	
-3675	DATA:name	1	Twin Moons Bread Shelf	
+3675	DATA:name	1	Twin Moons Bread Shelf	双月面包架
 3676	DATA:unknown	1	twin moons bread shelf	
 3677	DATA:found	1	Built into the galley wall above the cooling rack. Two shallow niches faced in blue tile.	
 3678	DATA:known	1	A pair of flatbreads from an evening bake rests there until the next batch is ready.	
@@ -3776,11 +3776,11 @@ id	kind	count	en	zh
 3775	DATA:name	1	Saint Munira’s Mirror	
 3776	DATA:unknown	1	saint munira’s mirror	
 3777	DATA:known	1	A three-panel polished-steel mirror mounted on an arm so a wounded person can inspect injuries on their back, scalp, or flank without another pair of hands.	
-3778	DATA:name	1	Stray Lambs	
+3778	DATA:name	1	Stray Lambs	迷途羔羊
 3779	DATA:unknown	1	stray lambs	
 3780	DATA:found	1	Accepted as dowry security in a marriage arrangement in which the captain had no involvement.	
 3781	DATA:known	1	Triple ballast carriages run beneath the quarterdeck on greased wooden teeth. A screw wheel sends either carriage across the vessel until drunken loading, heavy weather, or a festive crowd collecting at one rail ceases to matter.	
-3782	DATA:name	1	Civic Courtesy	
+3782	DATA:name	1	Civic Courtesy	市民礼节
 3783	DATA:unknown	1	civic courtesy	
 3784	DATA:found	1	Assembled from municipal armories after a short-lived port commune dissolved itself.	
 3785	DATA:known	1	Nothing quenches the thirst quite like late armistice mixed with damp larvae!	
@@ -3792,7 +3792,7 @@ id	kind	count	en	zh
 3791	DATA:unknown	1	all-souls grudge valve	
 3792	DATA:found	1	The hull met a submarine eruption in black water. Crew flesh and vow tablets fused into the drain valve while red brine boiled through it.	
 3793	DATA:known	1	A drain valve fused with dozens of scalded skeletons and vow tablets. Carbonized bone, tar mud, rusted reed metal and a dull brass bite-face share one casting.	
-3794	DATA:name	1	Silicate Boarding Clamp	
+3794	DATA:name	1	Silicate Boarding Clamp	石英接舷钳
 3795	DATA:unknown	1	silicate boarding clamp	
 3796	DATA:found	1	Raised from shoal wrecks colonized by silicate life until their drive shafts crushed inside calcified growth.	
 3797	DATA:known	1	A huge half-open clamp of hardened horn shell and calcified salt, carried on dark-red twin guide rails. Under forward impact it closes around another hull and holds.	
@@ -3840,12 +3840,12 @@ id	kind	count	en	zh
 3839	DATA:label	1	OBJECT UNDER GLASS	
 3840	DATA:label	1	UID	
 3841	DATA:label	2	CARGO	
-3842	DATA:name	1	Boiler Room	
-3843	DATA:name	1	Left Gun	
-3844	DATA:name	1	Right Gun	
+3842	DATA:name	1	Boiler Room	锅炉房
+3843	DATA:name	1	Left Gun	左炮
+3844	DATA:name	1	Right Gun	右炮
 3845	DATA:name	1	Lines	
 3846	DATA:name	1	Keel	
-3847	DATA:name	1	The Ablahshikar	
+3847	DATA:name	1	The Ablahshikar	阿布拉之猎
 3848	DATA:name	1	STOP	
 3849	DATA:name	1	DEAD SLOW	
 3850	DATA:name	1	SLOW	
@@ -3900,27 +3900,27 @@ id	kind	count	en	zh
 3899	DATA:LOADED	1	UNAVAILABLE	
 3900	DATA:RESUME	1	Ⅱ PAUSE	
 3901	DATA:cause	1	crew casualty	
-3902	DATA:name	1	Kindling Frame	
-3903	DATA:name	1	Carrion Canvas	
+3902	DATA:name	1	Kindling Frame	引火架
+3903	DATA:name	1	Carrion Canvas	腐尸帆布
 3904	DATA:desc	1	They strung rotting kavvers on our sails to ward off the non-rotting flock, and by stars, does it stink! Wild birds wheel away in disgust, true, but schools of fish scatter to the horizon the moment our shadow touches water.	
-3905	DATA:name	1	Drowned Bilge	
+3905	DATA:name	1	Drowned Bilge	沉水舱底
 3906	DATA:desc	1	Brackish filth sloshes the bottom compartments. Incoming water makes this bloated tub handle like a nightmare. Ah, the joys of succession.	
 3907	DATA:name	1	Heat-Capacity Exhaustion	
 3908	DATA:tag	1	[heat-capacity exhausted]	
 3909	DATA:desc	1	Boiler plates cool by mallet, pump, and ugly time.	
-3910	DATA:name	1	Frame Brittleness	
+3910	DATA:name	1	Frame Brittleness	脆性
 3911	DATA:tag	1	[frame brittle]	
 3912	DATA:desc	1	Keel beams show chalk-pale cracks. Flood chance rises while hull impacts hit harder.	
-3913	DATA:name	1	Warped Line Set	
+3913	DATA:name	1	Warped Line Set	弯索组
 3914	DATA:tag	1	[lines warped by strain]	
 3915	DATA:desc	1	Rigging locks into a warped bind. Salvage strain and drift-line damage rise.	
-3916	DATA:name	1	Brazen Sun	
+3916	DATA:name	1	Brazen Sun	铜日
 3917	DATA:edict	1	The pitted black star is breathing down our necks.	
 3918	DATA:rule	1	Cooling by Wait and passing watches is halved.	
-3919	DATA:name	1	Discordia Syzygy	
+3919	DATA:name	1	Discordia Syzygy	不和朔望
 3920	DATA:edict	1	The ocean congealed into sludge overnight. Distant cannonfire gets muffled to nothing in this syrup.	
 3921	DATA:rule	1	Pale chop is suppressed. Heavy water costs more fuel. Noise fades on alternating watches.	
-3922	DATA:name	1	Starved Tide	
+3922	DATA:name	1	Starved Tide	饥饿之潮
 3923	DATA:edict	1	Abyssal ruins are surfacing. Even the shoals want no part of the ocean today... they take to the air. Vile things.	
 3924	DATA:rule	1	More wrecks appear, fish vanish, and kavvers keep their hunger.	
 3925	DATA:name	1	Adiabatic	
@@ -4085,105 +4085,105 @@ id	kind	count	en	zh
 4084	DATA:title	1	IV. EXQUISITE TASTE	
 4085	DATA:title	1	V. MERITORIOUS CONDUCT	
 4086	DATA:title	1	VI. OBLATIONS OF FLEYSSHE AND DECAYE	
-4087	DATA:name	1	MORTAL KINDLING	
-4088	DATA:desc	1	At least he is very warm now. The dock guild thanks you for your distinguished sacrifice in the saving of raw coal.	
-4089	DATA:name	1	CASCADE ILLITERACY	
-4090	DATA:desc	1	Death creeps behind you when your spelling fails.	
-4091	DATA:name	1	HOT SCRAP	
-4092	DATA:name	1	PUNCTUAL CLOCK-OUT	
-4093	DATA:desc	1	We hadn't even unpacked your things.	
-4094	DATA:name	1	FUTILE PERCUSSION	
-4095	DATA:desc	1	You hammered at perfectly obedient gauge-glass. Apart from making the crew doubt your condition, this accomplished nothing.	
-4096	DATA:name	1	TOLL FOR THE TIDE	
+4087	DATA:name	1	MORTAL KINDLING	致命的引火柴
+4088	DATA:desc	1	At least he is very warm now. The dock guild thanks you for your distinguished sacrifice in the saving of raw coal.	至少他如今暖和了。码头行会感谢你为节省原煤所作的杰出牺牲。
+4089	DATA:name	1	CASCADE ILLITERACY	连环文盲
+4090	DATA:desc	1	Death creeps behind you when your spelling fails.	拼写出错时，死亡就摸到你身后了。
+4091	DATA:name	1	HOT SCRAP	烫手废铁
+4092	DATA:name	1	PUNCTUAL CLOCK-OUT	到点打卡
+4093	DATA:desc	1	We hadn't even unpacked your things.	我们还没来得及拆你的行李呢。
+4094	DATA:name	1	FUTILE PERCUSSION	徒劳敲击
+4095	DATA:desc	1	You hammered at perfectly obedient gauge-glass. Apart from making the crew doubt your condition, this accomplished nothing.	你敲打完好的仪表玻璃，除了惹得众水手疑你神志不清，并无他用。
+4096	DATA:name	1	TOLL FOR THE TIDE	潮汐买路钱
 4097	DATA:desc	1	You have the amount of scrap needed to patch the holes and live another day. So you throw it overboard. Plop. Down it goes into the black water. Are you praying to the tide? Trying to appease the ocean? The ocean accepted it and resumed eating.	
-4098	DATA:name	1	TACTILE NAVIGATION	
-4099	DATA:desc	1	Why look at the gauges? Until keel-break reaches the ankles, all is well.	
-4100	DATA:name	1	COMPLIMENTARY SAUNA	
-4101	DATA:desc	1	The hiss of lungs and the hiss of a leaking boiler are tricky to tell apart. You swear it was an accident, right?	
-4102	DATA:name	1	SELF-SUFFICIENCY	
-4103	DATA:desc	1	The highest form of thrift indeed, even the poison gas you vented yourself had to be personally inhaled.	
-4104	DATA:name	1	COMMUNION IN THE FURNACE	
-4105	DATA:desc	1	While the deck burned under you, you closed your eyes and listened to the planks carbonize. In one sense, this was a severe form of discipline.	
-4106	DATA:name	1	LOOK ON MY WORKS	
+4098	DATA:name	1	TACTILE NAVIGATION	摸黑航行
+4099	DATA:desc	1	Why look at the gauges? Until keel-break reaches the ankles, all is well.	看什么仪表？进水没漫到脚踝，就一切安好。
+4100	DATA:name	1	COMPLIMENTARY SAUNA	免费桑拿
+4101	DATA:desc	1	The hiss of lungs and the hiss of a leaking boiler are tricky to tell apart. You swear it was an accident, right?	肺的嘶嘶声和锅炉漏气的嘶嘶声，还真不好分。你发誓这是意外，对吧？
+4102	DATA:name	1	SELF-SUFFICIENCY	自给自足
+4103	DATA:desc	1	The highest form of thrift indeed, even the poison gas you vented yourself had to be personally inhaled.	节俭至此，可谓极致——连亲手放出的毒气，也要亲自吸回去。
+4104	DATA:name	1	COMMUNION IN THE FURNACE	炉中圣餐
+4105	DATA:desc	1	While the deck burned under you, you closed your eyes and listened to the planks carbonize. In one sense, this was a severe form of discipline.	甲板在你脚下烧着，你闭上眼，听木板一点点碳化。从某种意义上说，这是一种严苛的修行。
+4106	DATA:name	1	LOOK ON MY WORKS	看我功业
 4107	DATA:desc	1	I'm afraid we have to show you something, sire, it's the vessel -- Wait, looks familiar? It's *yours*! Or, it's the vastly superior, stronger, cleverer  Ablahshikar from previous voyage, an unusually literal form of posterity.	
-4108	DATA:name	1	MOORING BLOODLETTING	
+4108	DATA:name	1	MOORING BLOODLETTING	系泊放血
 4109	DATA:desc	1	You defeated the abyss, the execution ship, and thermodynamics, only to lack half a plate of scrap for the leaking bottom. You sank slowly in a safe berth.	
-4110	DATA:name	1	OUTSOURCED EXECUTION	
-4111	DATA:desc	1	Why waste precious shot on living men? A bucket of stinking fish-guts can do the office.	
-4112	DATA:name	1	LOCATED EXECUTION	
-4113	DATA:desc	1	You fired at a single low-frequency shiver in dense fog. Then came the scream of tearing steel. You never knew whose hull you killed, and that did not stop you from hauling away the remains.	
-4114	DATA:name	1	CRÈME BRÛLÉE	
-4115	DATA:desc	1	You missed all living things, but roasted this sea-patch and yourself into a crisp skin. The heat was just right.	
-4116	DATA:name	1	DEEP FUMIGATION	
-4117	DATA:desc	1	You boiled dead mud on the winch with boiler exhaust, made lethal fog, and managed to choke your own people. In the next life, kindly hold your breath.	
-4118	DATA:name	1	MOTH TO THE FALSE FLAME	
-4119	DATA:desc	1	You paid dearly to light a false target for blind men, then crashed into it yourself. The crackle of burning timber covered the sound of water entering your skull.	
-4120	DATA:name	1	BATTERY PRECEDENCE	
+4110	DATA:name	1	OUTSOURCED EXECUTION	处刑外包
+4111	DATA:desc	1	Why waste precious shot on living men? A bucket of stinking fish-guts can do the office.	何必浪费宝贵的炮弹打活人？一桶臭鱼下水就能办成这事。
+4112	DATA:name	1	LOCATED EXECUTION	处刑定位
+4113	DATA:desc	1	You fired at a single low-frequency shiver in dense fog. Then came the scream of tearing steel. You never knew whose hull you killed, and that did not stop you from hauling away the remains.	你朝浓雾里一处低频的颤动开了一炮。接着传来钢铁撕裂的尖啸。你始终不知道自己打沉的是谁的船体，而这并不妨碍什么。（后半句据原文大意）
+4114	DATA:name	1	CRÈME BRÛLÉE	法式烤布蕾
+4115	DATA:desc	1	You missed all living things, but roasted this sea-patch and yourself into a crisp skin. The heat was just right.	你谁也没打着，却把这片海和你自己烤出了一层脆皮。火候刚刚好。
+4116	DATA:name	1	DEEP FUMIGATION	深度熏蒸
+4117	DATA:desc	1	You boiled dead mud on the winch with boiler exhaust, made lethal fog, and managed to choke your own people. In the next life, kindly hold your breath.	你用锅炉废气在绞车上煮死泥，造出致命的雾，还呛到了自己人。下辈子，请记得屏住呼吸。（后半句据原文大意）
+4118	DATA:name	1	MOTH TO THE FALSE FLAME	飞蛾扑假火
+4119	DATA:desc	1	You paid dearly to light a false target for blind men, then crashed into it yourself. The crackle of burning timber covered the sound of water entering your skull.	你花了大价钱为盲人点亮一个假目标，然后自己撞了上去。燃烧木料的噼啪声盖住了进水的声音。（后半句据原文大意）
+4120	DATA:name	1	BATTERY PRECEDENCE	炮列优先
 4121	DATA:desc	1	Dead things don't sleep forever. The drowned fortress has been dreaming of violence. You gave it a target. You woke the slumbering guns, and they spoke for you. You wake them up and point them at the enemy. Tell that its sculptor well those passions read, which yet survive, stamped on these lifeless things.	
-4122	DATA:name	1	BOILING POINT DANCER	
-4123	DATA:desc	1	You held the needle at the edge of the bursting dial and listened to five hourglasses of pipe-screaming. You were torturing the soul of the machine.	
-4124	DATA:name	1	MUD-LUNG SYMBIOSIS	
-4125	DATA:desc	1	Congratulations. You turned the ship into a gas chamber and managed to grow gills inside it. A disgusting tribute to mechanical improvement.	
-4126	DATA:name	1	AS LONG AS THE HEART BEATS	
-4127	DATA:desc	1	You are sailing a leaking bathtub wrapped in anti-rust paint.	
-4128	DATA:name	1	UNDERTAKER'S BLINDSPOT	
-4129	DATA:desc	1	The shipwright stared at your keel in silence for ten full minutes and refused to believe this heap of copper scrap could still float.	
-4130	DATA:name	1	LONE AND LEVEL	
-4131	DATA:desc	1	A captain and a ghost. A ghost captain. Upsides: no one can question your orders, because everyone is dead. You've spent fifteen consecutive watches turning valves next to corpses, and you actually managed to park the ship at Dastgerd. Downsides: you are alone around this floating coffin.	
-4132	DATA:name	1	OVER MY DEAD BODY	
+4122	DATA:name	1	BOILING POINT DANCER	沸点舞者
+4123	DATA:desc	1	You held the needle at the edge of the bursting dial and listened to five hourglasses of pipe-screaming. You were torturing the soul of the machine.	你把指针顶在表盘爆裂的边缘，听了五个沙漏的管道尖啸。你是在折磨这台机器的灵魂。
+4124	DATA:name	1	MUD-LUNG SYMBIOSIS	泥肺共生
+4125	DATA:desc	1	Congratulations. You turned the ship into a gas chamber and managed to grow gills inside it. A disgusting tribute to mechanical improvement.	恭喜。你把船变成了一间毒气室，还在里面长出了鳃。这是对机械改良恶心至极的致敬。
+4126	DATA:name	1	AS LONG AS THE HEART BEATS	心跳未止
+4127	DATA:desc	1	You are sailing a leaking bathtub wrapped in anti-rust paint.	你所乘的，不过是一只裹着防锈漆的漏浴缸。
+4128	DATA:name	1	UNDERTAKER'S BLINDSPOT	送葬者的盲点
+4129	DATA:desc	1	The shipwright stared at your keel in silence for ten full minutes and refused to believe this heap of copper scrap could still float.	船匠盯着你的龙骨，默然整整十分钟，死活不信这堆废铜还能浮在水上。
+4130	DATA:name	1	LONE AND LEVEL	唯余平沙
+4131	DATA:desc	1	A captain and a ghost. A ghost captain. Upsides: no one can question your orders, because everyone is dead. You've spent fifteen consecutive watches turning valves next to corpses, and you actually managed to park the ship at Dastgerd. Downsides: you are alone around this floating coffin.	一位船长，一个幽灵。一位幽灵船长。好处是无人能质疑你的命令，因为所有人都死了。你挨着尸体拧了十五个更次的阀门，居然真把船停进了王城。坏处是，这口漂着的棺材旁，只剩你一个人。
+4132	DATA:name	1	OVER MY DEAD BODY	除非我死
 4133	DATA:desc	1	Let bloodless fools prate how vengeance sickens a person's humors. They said it's dangerous for a captain to hold a grudge. Let go? Pursued you the mongrels down the latitudes, flayed the imposter with shrapnel. Blow them into the void, blow them all.	
-4134	DATA:name	1	WARRANT EXPIRED	
-4135	DATA:name	1	QUAY-VULTURE DISDAIN	
-4136	DATA:desc	1	You left the last captain's carved bone-notch in your own cargo. Quay-vultures watched your stern and spat into the water.	
-4137	DATA:name	1	ORNITHOLOGICAL BLUNT TRAUMA	
+4134	DATA:name	1	WARRANT EXPIRED	过期令状
+4135	DATA:name	1	QUAY-VULTURE DISDAIN	码头鹫之鄙夷
+4136	DATA:desc	1	You left the last captain's carved bone-notch in your own cargo. Quay-vultures watched your stern and spat into the water.	你把上一任船长刻着骨痕的遗物留在了自己的货舱里。码头秃鹫盯着你的船尾，朝水里啐了一口。
+4137	DATA:name	1	ORNITHOLOGICAL BLUNT TRAUMA	禽类钝伤
 4138	DATA:desc	1	There were cannons. You have cannons specifically for this purpose. There was ammunition. You could have solved this problem from a safe and respectable distance. Instead, you used your prow—and by extension, your skull—to headbutt a kavver nest. Was it worth it? Crushing an egg with the mass of Ablahshikar? Your frontal lobe throbs with the undeniable answer: yes, yes, master. Yes, it was. Hundred percent, no doubt.	
-4139	DATA:name	1	SALUTE TO THE OLD MAN	
-4140	DATA:desc	1	You spent armor-breaking powder on sardines. May the soup plug the hole in your bottom.	
-4141	DATA:name	1	THE LAST SUPPER	
-4142	DATA:desc	1	In the dead silence after the engine stalled, you decided to feed the whole water's wild dogs a proper meal. This is bankruptcy's last courtesy.	
-4143	DATA:name	1	DEAFENING PARANOIA	
-4144	DATA:desc	1	The water rang with knives being sharpened. You chose to strike another brass gong.	
-4145	DATA:name	1	REFIT PARALYSIS	
+4139	DATA:name	1	SALUTE TO THE OLD MAN	向老人致敬
+4140	DATA:desc	1	You spent armor-breaking powder on sardines. May the soup plug the hole in your bottom.	你拿破甲的火药去打沙丁鱼。愿那锅汤能堵住你船底的洞。
+4141	DATA:name	1	THE LAST SUPPER	最后的晚餐
+4142	DATA:desc	1	In the dead silence after the engine stalled, you decided to feed the whole water's wild dogs a proper meal. This is bankruptcy's last courtesy.	引擎熄火后的死寂里，你决定请这片水域所有的野狗吃一顿正经饭。这是破产者最后的体面。
+4143	DATA:name	1	DEAFENING PARANOIA	震耳偏执
+4144	DATA:desc	1	The water rang with knives being sharpened. You chose to strike another brass gong.	水面上回响着磨刀声。你选择再敲一记铜锣。
+4145	DATA:name	1	REFIT PARALYSIS	改装瘫痪
 4146	DATA:desc	1	The world outside is made of lead. Outside, people are actively trying to murder you, shells are whistling through the air. Where have you been, Captain? Staring at a diagram. For ten consecutive watches you've been adjusting the alignment at the refit schematics, is this a newly formed reaction to combat stress or have you always been this paralyzed by interior decoration? Put the blueprints down. Your ship is on fire.	
-4147	DATA:name	1	UNANESTHETIZED AMPUTATION	
-4148	DATA:desc	1	You offered a sailor's arm to the work, then discarded the new part after all. The fish thanked you for the donation.	
-4149	DATA:name	1	SCHRÖDINGER'S BARREL	
-4150	DATA:desc	1	In your mercy, you packed him into a tarred barrel and threw him overboard, then forgot the water outside was boiling poison-fire. He now has ten minutes in the dark to learn the temperature of the walls.	
-4151	DATA:name	1	MUTINY BY ATTRITION	
-4152	DATA:desc	1	You fed the final hand to the machine's hunger. Now nobody will complain about your course, because this water contains only you and the echo of the dead.	
-4153	DATA:name	1	SAJ KAVURMA	
+4147	DATA:name	1	UNANESTHETIZED AMPUTATION	无麻截肢
+4148	DATA:desc	1	You offered a sailor's arm to the work, then discarded the new part after all. The fish thanked you for the donation.	你把一名水手的手臂献给了工事，最后又把新装的部件扔了。鱼群感谢你的捐赠。
+4149	DATA:name	1	SCHRÖDINGER'S BARREL	薛定谔的桶
+4150	DATA:desc	1	In your mercy, you packed him into a tarred barrel and threw him overboard, then forgot the water outside was boiling poison-fire. He now has ten minutes in the dark to learn the temperature of the walls.	出于仁慈，你把他塞进一只涂了柏油的桶扔下了海，然后忘了外面的水是沸腾的毒火。如今他有十分钟，在黑暗里慢慢领教桶壁的温度。
+4151	DATA:name	1	MUTINY BY ATTRITION	磨出来的哗变
+4152	DATA:desc	1	You fed the final hand to the machine's hunger. Now nobody will complain about your course, because this water contains only you and the echo of the dead.	你把最后一只手喂给了机器的饥饿。如今无人会抱怨你的航向了，因为这片水里只剩你，和死者的回声。
+4153	DATA:name	1	SAJ KAVURMA	萨吉卡乌尔马
 4154	DATA:desc	1	Friction makes heat, a plain lesson, Captain. Scary as it could be, let's face the matter of fact, which is your flirtations with speed have all been leading up to this, it is literally melting everywhere and it's not sexy. No, Captain, you are cooking your ship from the bottom up. That is how friction works. If you don't know the how to tell a brisk pace from a localized meltdown, what the fuck are we even talking about?	
-4155	DATA:name	1	TENSION MEAT-GRINDER	
-4156	DATA:desc	1	A shoddy cord and one blind centripetal swing delivered you into the scrap-pile. The acrobatic performance ends here.	
-4157	DATA:name	1	GHOST OF GHOSTS OF GHOSTS	
-4158	DATA:desc	1	In dead water where sound travels to the world's end, you crossed the blockade like a thief holding breath.	
-4159	DATA:name	1	GENERATIONAL SPITE	
-4160	DATA:desc	1	You smiled, locked the richest bronze in the bilge, and opened the flood-cocks for the next poor heir.	
-4161	DATA:name	1	MOONGAZED HUBRIS	
-4162	DATA:desc	1	My, my, Captain, I'm sure there were omens. You had to see what would happen, didn't you? *Someone* raised the loudest bait under the moons, and the resulting shriek tore the night in half. If you play roulette with giant birds, your crew provide bite-sized pieces. 	
-4163	DATA:name	1	UNCORKED TOAST	
+4155	DATA:name	1	TENSION MEAT-GRINDER	紧张绞肉机
+4156	DATA:desc	1	A shoddy cord and one blind centripetal swing delivered you into the scrap-pile. The acrobatic performance ends here.	一根劣质的索，加一次盲目的向心甩动，把你送进了废料堆。杂技表演到此结束。
+4157	DATA:name	1	GHOST OF GHOSTS OF GHOSTS	鬼中鬼中鬼
+4158	DATA:desc	1	In dead water where sound travels to the world's end, you crossed the blockade like a thief holding breath.	在声音能传到世界尽头的死水里，你屏着气，像个贼一样穿过了封锁线。
+4159	DATA:name	1	GENERATIONAL SPITE	祖传积怨
+4160	DATA:desc	1	You smiled, locked the richest bronze in the bilge, and opened the flood-cocks for the next poor heir.	你笑着把最丰厚的青铜锁进舱底，拧开了进水阀，留给下一个可怜的继承人。
+4161	DATA:name	1	MOONGAZED HUBRIS	望月傲慢
+4162	DATA:desc	1	My, my, Captain, I'm sure there were omens. You had to see what would happen, didn't you? *Someone* raised the loudest bait under the moons, and the resulting shriek tore the night in half. If you play roulette with giant birds, your crew provide bite-sized pieces. 	哎呀呀，船长，我敢说当时必有征兆。你非要看看会出什么事，不是吗？有人在月下放出了最响的饵，那声尖啸把夜撕成了两半。拿巨鸟赌轮盘，你的船员只配做一口一个的点心。
+4163	DATA:name	1	UNCORKED TOAST	拔塞祝酒
 4164	DATA:desc	1	Cheers to a cask of centuries-old fungal wine that can dissolve the hull! Within seconds, you made your crew cough up iridescent viscera all over the deck. Some captains provide citrus to stave off the scurvy. At this point, our Captain has truly made the intoxication their thing. You can do one more blast of pus, if you'd like to... 	
-4165	DATA:name	1	MEAT-GRINDING GEAR	
-4166	DATA:desc	1	You lose compression in a cylinder, you check the gasket. You lose a leg, you use it as a belt-chock. This is what they mean by leaving a piece of yourself on the job. Verdigris Sweat festered through their knee and most of their thigh. They limped to the deadlock on the yellow-leaking stump and worked the mooring line home as the limb slapped onto the deck, jammed the slipping flywheel, and fed the bilge scavengers satiable.	
-4167	DATA:name	1	SPARE LIMB ASHORE	
-4168	DATA:desc	1	You cured a harbor plague with heat fierce past mercy. The crew paid in parts.	
-4169	DATA:name	1	CINDER ENEMA	
+4165	DATA:name	1	MEAT-GRINDING GEAR	绞肉齿轮
+4166	DATA:desc	1	You lose compression in a cylinder, you check the gasket. You lose a leg, you use it as a belt-chock. This is what they mean by leaving a piece of yourself on the job. Verdigris Sweat festered through their knee and most of their thigh. They limped to the deadlock on the yellow-leaking stump and worked the mooring line home as the limb slapped onto the deck, jammed the slipping flywheel, and fed the bilge scavengers satiable.	气缸漏气，你查垫圈。丢了一条腿，你拿它当皮带楔。这就是人们说的，把自己的一部分留在了活计上。铜绿汗烂穿了他的膝盖和大半条大腿，他拖着淌黄水的断腿，一瘸一拐走到绞盘前，把系泊索拉到底——那条断肢啪地落在甲板上，卡住了打滑的飞轮，也把舱底的清道夫喂了个饱。
+4167	DATA:name	1	SPARE LIMB ASHORE	余肢上岸
+4168	DATA:desc	1	You cured a harbor plague with heat fierce past mercy. The crew paid in parts.	你以烈过仁慈的热治好了一场港口瘟疫。船员们付出的，是身上的部件。
+4169	DATA:name	1	CINDER ENEMA	烬灰灌肠
 4170	DATA:desc	1	Verdigris Sweat lusted for a city. The cure for fungal invasion arrived by keel-fire: you burned the tide through your own hull and gave this water a total cinder enema with boiling brine and pure combustion. By the time the harbor lowered yellow flags, gulls refused the crispy carbon sores crusted to your flesh.	
-4171	DATA:name	1	LARGE-CALIBER PENETRATION	
-4172	DATA:desc	1	Did someone just thrust the heavy siege-ram, stripped from a dead man's hull, straight into the crimson lips of the harbor? Splintered barricade spikes skewered mutinous dock-dogs on the bow, sliding them into berth while wet intestinal fluid spills behind them. An exceptionally archaic greeting.	
-4173	DATA:name	1	GRAVITY LOBOTOMY	
-4174	DATA:desc	1	Fifty tons of scrap iron, caked in scabs and engine oil, plummeted into the berth-basket. The garrison dog collecting the toll became paste squeezed through wicker gaps. Toll is toll. The gate opened.	
-4175	DATA:name	1	GENITAL BUFFET	
-4176	DATA:desc	1	Foreign idiots thought red lamps could blockade the tide. The sky rained beaks. Eyeballs went up. Tongues went up. Crotch-meat went up, tangled with red rigging into airborne hors d'oeuvres. Never block the throat of a scavenger at supper.	
-4177	DATA:name	1	DO YOU HEAR ME	
-4178	DATA:desc	1	I will stand with you till the bitter end.	
-4179	DATA:name	1	ABYSSAL SHEPHERD	
-4180	DATA:desc	1	Painful human noise and minced viscera led that blind multi-thousand-ton tumor toward the bottomless trench under your direction! Well done, shepherd. Some say it's trying to consume everything in its path to fill a hole. You're trying to fill a hole too, Captain. Its hole is at the bottom of the ocean, and yours is behind your ribs. Beside that monstrosity, your greed acts as the truer cataclysm. Keep tossing the meat.	
-4181	DATA:name	1	IMPREGNATED RUIN	
-4182	DATA:desc	1	Others sailed for their lives, but you drove the boiling Mud-Boiler into the abomination's orifice, forcing your hull deep in its bowels and lighting the powder there. Rotten flesh fused with bronze in a geyser, hardening into a deformed premature tomb for this dead sea. Later hands will enjoy standing on your skull to dredge the inheritance.	
-4183	DATA:name	1	ALL THE WAY DOWN	
-4184	DATA:desc	1	They boarded as personnel, became enemy and became prisoner, crew again, corpse and cargo, then joined Ablahshikar's frame after a life of quarrels and reconciliations.	
-4185	DATA:name	1	AGENT OF THE CENTURY PACT	
+4171	DATA:name	1	LARGE-CALIBER PENETRATION	大口径贯穿
+4172	DATA:desc	1	Did someone just thrust the heavy siege-ram, stripped from a dead man's hull, straight into the crimson lips of the harbor? Splintered barricade spikes skewered mutinous dock-dogs on the bow, sliding them into berth while wet intestinal fluid spills behind them. An exceptionally archaic greeting.	有人把刚从死人船体上拆下的重型攻城撞角，直直捅进了港口的绯红唇口。路障的尖刺把哗变的码头狗串在船头，滑进泊位，身后拖着湿淋淋的肠液。这是一种异常古老的问候方式。
+4173	DATA:name	1	GRAVITY LOBOTOMY	重力脑叶切除
+4174	DATA:desc	1	Fifty tons of scrap iron, caked in scabs and engine oil, plummeted into the berth-basket. The garrison dog collecting the toll became paste squeezed through wicker gaps. Toll is toll. The gate opened.	五十吨裹着痂与机油的废铁砸进了泊位筐。收过路钱的驻军狗被挤成了糊，从柳条缝里漏出去。过路钱就是过路钱。闸门开了。
+4175	DATA:name	1	GENITAL BUFFET	生殖器自助餐
+4176	DATA:desc	1	Foreign idiots thought red lamps could blockade the tide. The sky rained beaks. Eyeballs went up. Tongues went up. Crotch-meat went up, tangled with red rigging into airborne hors d'oeuvres. Never block the throat of a scavenger at supper.	外来的蠢货以为红灯能拦住潮水。天空下起鸟嘴。眼珠飞起，舌头飞起，胯下的肉也飞起，与红色索具缠成空中的开胃拼盘。永远不要在清道夫吃饭时堵它的喉咙。
+4177	DATA:name	1	DO YOU HEAR ME	你听到了吗
+4178	DATA:desc	1	I will stand with you till the bitter end.	我会陪你站到苦涩的尽头。
+4179	DATA:name	1	ABYSSAL SHEPHERD	深渊牧人
+4180	DATA:desc	1	Painful human noise and minced viscera led that blind multi-thousand-ton tumor toward the bottomless trench under your direction! Well done, shepherd. Some say it's trying to consume everything in its path to fill a hole. You're trying to fill a hole too, Captain. Its hole is at the bottom of the ocean, and yours is behind your ribs. Beside that monstrosity, your greed acts as the truer cataclysm. Keep tossing the meat.	人类的惨叫与绞碎的内脏，在你的引领下，把那头数千吨的盲眼肿瘤引向了无底海沟。干得好，牧人。有人说，它吞噬沿途的一切，是为了填一个洞。船长，你也在填一个洞。它的洞在海底，你的洞在肋骨后面。在那个怪物旁边，你的贪婪才是真正的浩劫。继续扔肉吧。
+4181	DATA:name	1	IMPREGNATED RUIN	怀孕废墟
+4182	DATA:desc	1	Others sailed for their lives, but you drove the boiling Mud-Boiler into the abomination's orifice, forcing your hull deep in its bowels and lighting the powder there. Rotten flesh fused with bronze in a geyser, hardening into a deformed premature tomb for this dead sea. Later hands will enjoy standing on your skull to dredge the inheritance.	别人都在逃命，你却把沸腾的泥浆锅炉号开进了那怪物的孔窍，船体深深挤进它的肠腹，在那里点着了火药。腐肉与青铜在喷泉里熔成一体，凝成一座畸形而早产的坟，葬下这片死海。后来的水手会乐意踩着你的头骨，打捞这份遗产。
+4183	DATA:name	1	ALL THE WAY DOWN	一路到底
+4184	DATA:desc	1	They boarded as personnel, became enemy and became prisoner, crew again, corpse and cargo, then joined Ablahshikar's frame after a life of quarrels and reconciliations.	他们以船员的身份登船，成了敌人，成了囚徒，又成了船员，成了尸体，成了货物，在一生的争吵与和解之后，并入了阿布拉之猎的骨架。
+4185	DATA:name	1	AGENT OF THE CENTURY PACT	世纪之约代理人
 4186	DATA:out	1	Fore-deck talk carries aft	
 4187	DATA:text	1	rejoined from hospital	
 4188	DATA:section	33	01 Personnel: joining, leaving, transfer, command	
@@ -4227,7 +4227,7 @@ id	kind	count	en	zh
 4226	DATA:text	1	Gunnery Training class at instruction	
 4227	DATA:text	1	Gunlayers at deflection teacher	
 4228	DATA:text	1	Guns crews at loader	
-4229	DATA:text	1	Exercised General Quarters	
+4229	DATA:text	1	Exercised General Quarters	全员战备操演
 4230	DATA:text	1	Rating returned to duty	
 4231	DATA:text	1	Thirteen Engine Room Ratings joined ship	
 4232	DATA:text	1	Thirty-seven Engine Room Ratings joined ship	
@@ -4294,12 +4294,12 @@ id	kind	count	en	zh
 4293	DATA:text	1	Died of Wounds	
 4294	DATA:text	1	Wounded in Action	
 4295	DATA:text	1	Wounded and remaining on duty	
-4296	DATA:text	1	Evacuated Sick	
+4296	DATA:text	1	Evacuated Sick	伤病撤离
 4297	DATA:text	1	Sick and wounded from England	
 4298	DATA:text	1	Sick and wounded from France	
 4299	DATA:text	1	Reinforcements	
 4300	DATA:text	1	Transferred from other Units	
-4301	DATA:text	1	From Detached Duties	
+4301	DATA:text	1	From Detached Duties	外派勤务归来（存疑）
 4302	DATA:text	1	From Prison and Compound	
 4303	DATA:text	1	unfit for combat duty	
 4304	DATA:text	1	unfit for combatant duty	
@@ -4345,7 +4345,7 @@ id	kind	count	en	zh
 4344	DATA:text	1	fitting splinter nets	
 4345	DATA:text	1	Torpedo party	
 4346	DATA:text	1	Gunlayers	
-4347	DATA:text	1	Sight Setters	
+4347	DATA:text	1	Sight Setters	校炮员
 4348	DATA:text	1	fitting pistols & war heads to torpedoes	
 4349	DATA:text	1	fuzing lyddite	
 4350	DATA:text	1	getting up ammunition	
@@ -4448,7 +4448,7 @@ id	kind	count	en	zh
 4447	DATA:unknown	1	grooved firing fragment	
 4448	DATA:SERIOUS	1	MINOR	
 4449	DATA:hazard	1	cinder graveyard	
-4450	DATA:name	1	Confiscated Ablahshikar	
+4450	DATA:name	1	Confiscated Ablahshikar	没收的阿布拉之猎
 4451	DATA:name	1	confiscated Ablahshikar	
 4452	DATA:title	1	WARRANT OF 	
 4453	DATA:hazard	1	captain's corpse	
@@ -4857,16 +4857,16 @@ id	kind	count	en	zh
 4856	DATA:origin	1	Septimontium	
 4857	DATA:name	1	Blanket from Orvenne	
 4858	DATA:name	1	Samekh's Blanket	
-4859	DATA:name	1	Svaris Night Blanket	
-4860	DATA:name	1	Nikai Summer Blanket	
-4861	DATA:name	1	Aspadana Blanket	
+4859	DATA:name	1	Svaris Night Blanket	斯瓦里斯夜毯
+4860	DATA:name	1	Nikai Summer Blanket	尼凯夏毯
+4861	DATA:name	1	Aspadana Blanket	阿斯帕达纳毯
 4862	DATA:name	1	Cassandrine Officer's Blanket	
-4863	DATA:name	1	Desiderion Toll Blanket	
-4864	DATA:name	1	Septimontium Manta	
-4865	DATA:name	1	Malkharin Loving Blanket	
+4863	DATA:name	1	Desiderion Toll Blanket	德西德里翁过路毯
+4864	DATA:name	1	Septimontium Manta	七峰毯
+4865	DATA:name	1	Malkharin Loving Blanket	马尔哈林爱毯
 4866	DATA:name	1	Jāburṣā Wayfarer Blanket	
 4867	DATA:name	1	Under-Wharf Patch Blanket	
-4868	DATA:name	1	Ablahshikar Double Blanket	
+4868	DATA:name	1	Ablahshikar Double Blanket	阿布拉之猎双层毯
 4869	DATA:FOUND	1	A wool blanket made in Orvenne. The yarn is loosely spun, and repeated brushing raises a dense layer of fine nap that swallows the palm when stroked. Dry weather makes it wonderfully prone to static. Tiny blue-white sparks skitter through the wool, so touching the wall before reaching for a door latch is considered common sense.	
 4870	DATA:KNOWN	1	The label bears the name of La Veuve Joyeuse, an old Orvenne household-goods company.	
 4871	DATA:HISTORY	1	Local legend says Saint Safwan once took a ferry past the Orvenne coast and dropped his La Veuve Joyeuse into the sea. Soon afterward, a gigantic clam rose from the water, opened its shell, and asked, “Safwan. Did you lose the golden blanket, the silver blanket, or this La Veuve Joyeuse?”\n\nSafwan pointed to the last. “That one. Gold is too heavy, silver is too cold, and mine needs washing.” The clam admired his honesty and stuffed all three blankets into his arms.\n\nSafwan sold the golden blanket to repair the ferry, donated the silver blanket to a small chapel by the harbor, and went on sleeping under his own wool blanket. Orvenne children's versions tend to end at this point.\n\nTwo months later, the chapel discovered that its silver blanket had begun to lose color. The supposed silver thread was actually a secretion, and once damp it smelled strongly enough to drive prayer from the room. The clergy found Safwan and explained the problem. He listened.\n\n“Can we find the clam?”\n\nThe La Veuve Joyeuse trademark depicts Saint Safwan riding it. Some crew members bury a hand in the wool, rub for a while, then touch whoever happens to be nearby.	
@@ -4917,19 +4917,19 @@ id	kind	count	en	zh
 4916	DATA:DISINHIBITED	1	“Look! It likes your hand.”	
 4917	DATA:NUMB	1	“Was it supposed to do that?”	
 4918	DATA:FANATIC	1	“Looks pleased with itself.”	
-4919	DATA:name	1	Sunblister Curd	
+4919	DATA:name	1	Sunblister Curd	日疱凝乳
 4920	DATA:found	1	Cooling in a goatskin sunk to the neck in wet sand.	
 4921	DATA:known	1	Sour curd beaten with blisterfruit pulp, cumin leaf, crushed locust	
 4922	DATA:history	1	The top puckers yellow in daylight. Usually eaten leaning forward. Anyone wearing white has misunderstood the food.	
-4923	DATA:name	1	Pissmint Cakes	
+4923	DATA:name	1	Pissmint Cakes	尿薄荷饼
 4924	DATA:found	1	Drying on a reed mat beside a cookfire.	
 4925	DATA:known	1	Millet, sheep fat, pissmint, onion seed, and a thumbprint of date paste into the middle.	
 4926	DATA:history	1	Smells like a latrine after rain. Tastes better than reputation.	
-4927	DATA:name	1	Maggot Relish	
+4927	DATA:name	1	Maggot Relish	蛆酱
 4928	DATA:found	1	Under a layer of oil in a narrow clay jar.	
 4929	DATA:known	1	Fat white larvae cured with sumac sap, garlic flower, dried lime peel.	
 4930	DATA:history	1	They pop juicy with oil	
-4931	DATA:name	1	Bluegut Broth	
+4931	DATA:name	1	Bluegut Broth	蓝肠汤
 4932	DATA:form	8	LIQUID	
 4933	DATA:found	1	Boiling black in a squat copper pot.	
 4934	DATA:known	1	Goat intestine, blue fenugreek, lentil mash, marrow water, lemon rind.	
@@ -4938,7 +4938,7 @@ id	kind	count	en	zh
 4937	DATA:found	1	Scraped from the underside of a lantern trap.	
 4938	DATA:known	1	Rendered night-moth abdomen whipped with sesame and fermented garlic.	
 4939	DATA:history	1	Soft as cream while warm. At dawn it hardens to candle grease.	
-4940	DATA:name	1	Boiled Scorpion Milk	
+4940	DATA:name	1	Boiled Scorpion Milk	煮蝎子奶
 4941	DATA:found	1	Poured from a çaydanlık, double kettle.	
 4942	DATA:known	1	Goat milk simmered with blind scorpion tails, cardamom husk, bitter leaf, a little salt.	
 4943	DATA:history	1	Tails are removed before serving unless the cook dislikes you or likes you too much.	
@@ -4946,15 +4946,15 @@ id	kind	count	en	zh
 4945	DATA:found	1	At the bottom of a communal pot after everything recognizable had been served.	
 4946	DATA:known	1	Rice crust, sheep skin, dried okra, tamarind pulp, browned onion ends, and the collapsed contents of several stuffed vine leaves.	
 4947	DATA:history	1	The cook turns the pot over. Whoever receives the dark center is congratulated with unusual sincerity.	
-4948	DATA:name	1	Needlefish Butter	
+4948	DATA:name	1	Needlefish Butter	针鱼黄油
 4949	DATA:found	1	Whipped in a shallow stone bowl.	
 4950	DATA:known	1	Needlefish roe, clarified fat, mint stem, sour grape, ground chickpea.	
 4951	DATA:history	1	Prescribed for chill, exhaustion, sleeplessness, melancholy, excessive appetite, deficient appetite	
-4952	DATA:name	1	Cistern Frog Custard	
+4952	DATA:name	1	Cistern Frog Custard	水窖蛙奶冻
 4953	DATA:found	1	Baked in tiny lidded cups.	
 4954	DATA:known	1	Frog meat pounded with egg, safflower petal, and sour grape must until no recognizable anatomy remains.	
 4955	DATA:history	1	Soft enough for the toothless. Knowing the ingredients restores texture.	
-4956	DATA:name	1	Sardine Cake	
+4956	DATA:name	1	Sardine Cake	沙丁鱼饼
 4957	DATA:found	1	Cut from a squat wheel beside the galley lamp.	
 4958	DATA:known	1	Tiny sardines pounded with broad bean, citron rind, parsley seed, poultry fat, then sealed beneath beeswax.	
 4959	DATA:history	1	The bones vanish into the paste. The eyes occasionally resurface then stare into the diner.	
