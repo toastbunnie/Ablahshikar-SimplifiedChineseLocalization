@@ -8,7 +8,8 @@
 
 当前为**试译版**：约 350 条译文（舰船、物品、界面、成就等非叙事文本），剧情与历史文本未译。
 
-- [下载补丁包（试译版）](https://github.com/toastbunnie/Ablahshikar-/raw/main/release/Ablahshikar-ZH-Patch.zip)
+- [下载补丁包 v0.1（试译测试版）](https://github.com/toastbunnie/Ablahshikar-/releases/download/v0.1/Ablahshikar-ZH-Patch.zip)
+- [全部版本](https://github.com/toastbunnie/Ablahshikar-/releases)
 
 仓库里是源码：补丁包在 `patch/`（`patch/translation.tsv` 为全部 6,733 条文本），`docs/` 有译名表和制作说明，`tools/` 是打包与构建脚本。
 
