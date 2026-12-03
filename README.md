@@ -6,9 +6,9 @@
 
 ## 下载
 
-当前为 **v1.0 正式版**：全部可译文本已译完（剧情、序章、结局、界面、日志、成就、物品与历史文本）。
+当前为 **v1.0.1 正式版**：全部可译文本已译完（剧情、序章、结局、界面、日志、成就、物品与历史文本）。
 
-- [下载补丁包 v1.0（正式版）](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases/download/v1.0/Ablahshikar-ZH-Patch.zip)
+- [下载补丁包 v1.0.1（正式版）](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases/download/v1.0.1/Ablahshikar-ZH-Patch.zip)
 - [全部版本](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases)
 
 仓库里是源码：补丁包在 `patch/`（`patch/translation.tsv` 为全部 6,773 条文本），`docs/` 有译名表和制作说明，`tools/` 是打包与构建脚本。

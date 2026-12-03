@@ -250,7 +250,8 @@ function patchHtml(html, entries) {
   html = patchLocatedText(html, entries, applied);
   html = patchPrologue(html, entries, applied);
   for (const entry of entries) {
-    if (entry.kind !== 'LITERAL' && !entry.kind.startsWith('DATA:')) continue;
+    if (entry.kind !== 'LITERAL' && !entry.kind.startsWith('DATA:') &&
+        !(entry.kind === 'UI' && !textLocations.entries[entry.id])) continue;
     const replaced = replaceEntry(html, entry);
     if (replaced !== html) {
       html = replaced;

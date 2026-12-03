@@ -2153,12 +2153,12 @@ id	kind	count	en	zh
 2152	LITERAL	1	Grieving & Desperate // SENTIMENTAL or COWARDLY	悲恸绝望 // 多愁善感或怯懦
 2153	LITERAL	1	They are sobbing so hard they continiously choking on the air, yet their hands never stop tightening the bindings around your wrists.\n\n\"I'm sorry... I'm so sorry, Captain... please don't look at me like that... nnh... please!\"\n\nThey drop to their knees, and put their stained cheek into your trapped hands.\n\n\"Look at what the Helm has done to you! There's nothing left! A hundred years... you wouldn't last five! ... I can't watch it anymore... I can't! I'd rather you hate me in this room until the world ends... than watch the ship eat your eyes... forgive me... please forgive me...\"	那人哭得上气不接下气，几乎窒息，手上的动作却一刻不停，将你腕上的束缚带越勒越紧。\n\n“对不起……真的对不起，船长……求你别用那种眼神看着我……唔……求你了！”\n\n对方双膝一软跪倒在地，将沾满泪痕与污渍的脸颊贴进你被捆住的掌心。\n\n“瞧瞧舵盘把你折磨成了什么样！你身上什么都不剩了！一百年……你连五年都撑不过去！……我再也看不下去了！我宁可你在这屋里恨我恨到世界末日……也不愿眼睁睁看着这船吃掉你的眼睛……原谅我……求你原谅我……”
 2154	LITERAL	1	PROTECTIVE_SEIZURE // INTERVENTION	保护性扣押 // 干预
-2155	LITERAL	2	`[ INTERCEPT ]: Command aborted. Local personnel seized the station controls.`	
+2155	LITERAL	2	[ INTERCEPT ]: Command aborted. Local personnel seized the station controls.	[ 拦截 ]：指令中止。当地人员夺下了台站的控制台。
 2156	LITERAL	1	PROTECTIVE_SEIZURE // RESTRAINT	保护性扣押 // 束缚
-2157	LITERAL	2	`[ RESTRAINT ]: Command aborted. Local personnel forcibly removed you from the control apparatus.`	
+2157	LITERAL	2	[ RESTRAINT ]: Command aborted. Local personnel forcibly removed you from the control apparatus.	[ 束缚 ]：指令中止。当地人员强行将你带离了控制装置。
 2158	LITERAL	1	PROTECTIVE_SEIZURE // CONFINEMENT	保护性扣押 // 禁闭
-2159	LITERAL	2	`[ CONFINEMENT ]: Command aborted. The compartment is barricaded from the outside.`	
-2160	LITERAL	2	`[ USURPATION ]: Command aborted. Mutinous personnel refuse to operate the station.`	
+2159	LITERAL	2	[ CONFINEMENT ]: Command aborted. The compartment is barricaded from the outside.	[ 禁闭 ]：指令中止。舱室已从外部封死。
+2160	LITERAL	2	[ USURPATION ]: Command aborted. Mutinous personnel refuse to operate the station.	[ 篡夺 ]：指令中止。哗变人员拒绝操作台站。
 2161	LITERAL	2	You attempt to prime the artillery fuse.	你试着装填火炮引信。
 2162	LITERAL	2	You engage the salvage cutter.	你启动了打捞切割器。
 2163	LITERAL	2	You reach for the navigation throttle.	你伸手去推航向节流阀。
@@ -2167,12 +2167,12 @@ id	kind	count	en	zh
 2166	LITERAL	2	You attempt to seal the outlaw pact.	你试图封缄法外契约。
 2167	LITERAL	1	You reached for the venting controls, but their hand slammed down over yours. 'I said no. It's too dangerous.' They drag you back from the console by force.	你刚伸手去摸排气控制阀，对方的手掌便重重盖了下来。“我说了不行，太危险了。”那人强行将你从控制台前拖了回来。
 2168	LITERAL	2	You ordered the guns to fire, but the crew isn't moving. The Usurper stands between you and the battery. 'Belay that. This deck obey to me now.'	你下令火炮齐射，水手们却纹丝不动。篡位者横身挡在你与炮位之间。“收回成命。这片甲板如今归我管。”
-2169	LITERAL	2	`[ ERROR: TARGET CONTROLS BAY. COMMAND REJECTED. ]`	
-2170	LITERAL	1	`[ EXTRACTION ABORTED // NO LIVING PERSONNEL RECOVERED FROM WRECK ]`	
-2171	LITERAL	1	`[ SECURE DETENTION UNAVAILABLE // TROOP CAGES AT MAXIMUM CAPACITY OR DESTROYED ]`	
-2172	LITERAL	1	`[ IMPROVISED RESTRAINT UNAVAILABLE // NO STRUCTURAL ANCHOR POINTS IN RANGE ]`	
-2173	LITERAL	1	`[ WINCH RECOVERED C-084 ALIVE. ASSIGNED TO TROOP CAGE SECURE CONTAINMENT. ]`	
-2174	LITERAL	1	`[ CAPTIVE BROUGHT ABOARD. TEMPORARILY LASHED TO PORT HEAVY WINCH. EXPIRY IMMINENT. ]`	
+2169	LITERAL	2	[ ERROR: TARGET CONTROLS BAY. COMMAND REJECTED. ]	[ 错误：目标即控制舱。指令已驳回。 ]
+2170	LITERAL	1	[ EXTRACTION ABORTED // NO LIVING PERSONNEL RECOVERED FROM WRECK ]	[ 撤离中止 // 未能从残骸中救出任何活人 ]
+2171	LITERAL	1	[ SECURE DETENTION UNAVAILABLE // TROOP CAGES AT MAXIMUM CAPACITY OR DESTROYED ]	[ 严密关押不可用 // 兵笼满员或被毁 ]
+2172	LITERAL	1	[ IMPROVISED RESTRAINT UNAVAILABLE // NO STRUCTURAL ANCHOR POINTS IN RANGE ]	[ 临时束缚不可用 // 射程内无结构锚点 ]
+2173	LITERAL	1	[ WINCH RECOVERED C-084 ALIVE. ASSIGNED TO TROOP CAGE SECURE CONTAINMENT. ]	[ 绞车救起活口 C-084。已押入兵笼严加看管。 ]
+2174	LITERAL	1	[ CAPTIVE BROUGHT ABOARD. TEMPORARILY LASHED TO PORT HEAVY WINCH. EXPIRY IMMINENT. ]	[ 俘虏已押上甲板。暂且捆缚于左舷重型绞车。大限将近。 ]
 2175	LITERAL	2	A massive rupture tears through the lower compartment as the exterior plates shear away. The force rips the detention cage from its bolts to leave a vast void.\n\nThe captive stands near the jagged cage.\n\nChains scrape the floorboards as they turn slowly to face you.	外层钢板崩裂甩脱，一道巨大的破口撕穿了下层舱室。冲击力直接将禁闭笼连根扯离螺栓，留下一片深不见底的空洞。\n\n囚徒就站在锯齿状的破笼旁。\n\n铁链擦过木地板发出刺耳刮擦声，那人缓缓转过身面向你。
 2176	LITERAL	2	A violent shudder warped the cell frame...\n\nThe reinforced door dangles from a twisted hinge. The captive steps through the widened gap in the bars and kicks the ruined latch aside.\n\nThey drop onto the main floorboards and massage their bruised wrists.	一阵剧烈震颤扭曲了牢房框架……\n\n加固铁门悬在歪斜的铰链上摇摇欲坠。囚徒从撑宽的铁栅栏缝隙里跨了出来，一脚踢开报废的门闩。\n\n对方跳上主甲板，揉搓着青紫的腕子。
 2177	LITERAL	2	You hear loose cogs grind together with an awful noise...\n\nCargo hoist ratchet is breached. The captive yanks the slack line and discards the frayed end onto the floor grates.\n\nThe restraint looks knotted around their waist but attaches to empty space.	你听见松脱的齿轮咬在一处发出骇人的研磨声……\n\n货吊棘轮崩坏了。囚徒猛拽松弛的缆绳，将磨毛的绳头甩在地板格栅上。\n\n束缚带看似还缠在腰间，另一头却只系着空荡荡的空气。
@@ -2188,12 +2188,12 @@ id	kind	count	en	zh
 2187	LITERAL	1	The lantern light reveals a figure seated behind the chain locker.\n\nThey show no reaction to the sudden brightness.\n\n"It is very cold down here. Did the voyage end? I no longer hear the bell..."	提灯的光亮照出锚链舱后方坐着一道人影。\n\n面对骤然亮起的灯光，那人毫无反应。\n\n“这底下冷得很。航程结束了吗？我已经听不见更钟了……”
 2188	LITERAL	1	The lantern light reveals a figure seated behind the chain locker.\n\n"Why is the lantern so bright?"	提灯的光亮照出锚链舱后方坐着一道人影。\n\n“这盏灯笼怎么亮得这么刺眼？”
 2189	LITERAL	1	You pull back the tarp to find them grinning up at you amidst the stolen rations. "Surprise, Captain. Room for one more?"	你一把掀开防水布，只见那人正蹲在偷来的口粮堆里朝你咧嘴笑。“惊喜吗，船长？还容得下多一张嘴吧？”
-2190	LITERAL	2	`ESCALATION // PROTECTIVE RESTRAINT INTENSIFIED DUE TO TERMINATION ATTEMPT`	
-2191	LITERAL	2	`ESCALATION // SUBJECT ENFORCED RESTRICTION AGAINST COMMAND DECISION`	
-2192	LITERAL	2	`Severe hull damage has obliterated the confinement zone and rendered the target unsecured.`	
-2193	LITERAL	2	`The detention framework failed after tension compromised the lock. The target is now unsecured.`	
-2194	LITERAL	2	`A catastrophic failure of the tether point has rendered the target unsecured.`	
-2195	LITERAL	2	`Constant material friction caused the makeshift tethers to sever. The target is now unsecured.`	
+2190	LITERAL	2	ESCALATION // PROTECTIVE RESTRAINT INTENSIFIED DUE TO TERMINATION ATTEMPT	升级 // 保护性束缚因终止尝试而加强
+2191	LITERAL	2	ESCALATION // SUBJECT ENFORCED RESTRICTION AGAINST COMMAND DECISION	升级 // 囚徒强行施加限制，违抗指挥决定
+2192	LITERAL	2	Severe hull damage has obliterated the confinement zone and rendered the target unsecured.	船体严重受损，禁闭区已被摧毁，目标脱离束缚。
+2193	LITERAL	2	The detention framework failed after tension compromised the lock. The target is now unsecured.	锁具受张力损坏，关押框架失效。目标现已脱离束缚。
+2194	LITERAL	2	A catastrophic failure of the tether point has rendered the target unsecured.	系索锚点灾难性失效，目标脱离束缚。
+2195	LITERAL	2	Constant material friction caused the makeshift tethers to sever. The target is now unsecured.	材料持续摩擦，临时系索断裂。目标现已脱离束缚。
 2196	LITERAL	1	The terminal feed drops to gurgles. A pipe smashes against the outer grating, or so you hear.\n\nA weary voice sighs through the grate.\n\n"How long have we been doing this, Captain? You push a broken button. I kick a welded door. Go to sleep. We know you lost."	终端信号跌成一阵咕噜杂音。依稀听见有根铁管狠狠砸在外头铁栅上。\n\n一道疲惫的嗓音隔着格栅叹息。\n\n“咱们这样耗下去究竟有多久了，船长？你按着坏掉的按钮，我踹着焊死的铁门。去睡吧。大家都知道你输了。”
 2197	LITERAL	1	A boot kicks the exterior barricade to send rust flakes over your coat.\n\n"We had ripped the signal cables out of the bulkheads. You issue orders to a dead wall today."	一只靴子狠狠踹在外头路障上，震落一片铁锈碎屑洒满你的外套。\n\n“我们已经把信号缆线从舱壁里扯断了。今天你只管对着一堵死墙发号施令去吧。”
 2198	LITERAL	1	The auxiliary console goes dark. Someone on the other side rips the wiring harness out of the wall.\n\n"We rerouted the cables. I told you they follow my lead."	辅助控制台骤然黑屏。墙另一头有人硬生生扯断了整束线缆。\n\n“线路已经被我们改接了。早跟你说过，他们听我的。”
