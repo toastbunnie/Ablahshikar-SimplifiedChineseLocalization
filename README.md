@@ -24,3 +24,5 @@
 运行 [一键打包.bat](patch/一键打包.bat)，生成 `release/Ablahshikar-ZH-Patch.zip`。ZIP 根目录的 `README.md` 来自 [玩家安装说明](patch/README.md)。
 
 直接安装可使用 [仓库中的补丁 ZIP](release/Ablahshikar-ZH-Patch.zip)。早期发布见 [GitHub Releases](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases)。
+
+最新版 1.5 下载：[Ablahshikar-ZH-Patch.zip](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases/download/1.5/Ablahshikar-ZH-Patch.zip)
