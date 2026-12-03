@@ -311,10 +311,17 @@ function main() {
   let lastPrint = 0;
   const res = patchHtml(readFile(HTML_PATH).toString('utf8'), entries, (done, total, appliedCount) => {
     const now = Date.now();
-    if (done !== total && now - lastPrint < 3000) return;
+    const tty = Boolean(process.stdout.isTTY);
+    if (done !== total && now - lastPrint < (tty ? 100 : 3000)) return;
     lastPrint = now;
-    console.log('  替换进度：' + done + '/' + total + '（' + Math.floor((done / total) * 100) + '%），已替换 ' +
-      appliedCount + ' 条，已用时 ' + Math.round((now - startedAt) / 1000) + ' 秒');
+    const pct = Math.floor((done / total) * 100);
+    const bar = '#'.repeat(Math.round(pct / 4)).padEnd(25, '-');
+    const elapsed = Math.round((now - startedAt) / 1000);
+    const eta = done > 0 ? Math.round((now - startedAt) / done * (total - done) / 1000) : 0;
+    const line = '  替换进度：[' + bar + '] ' + pct + '% ' + done + '/' + total + '，已替换 ' + appliedCount +
+      ' 条，已用时 ' + elapsed + ' 秒' + (done === total ? '' : '，预计还剩 ' + eta + ' 秒');
+    if (tty) process.stdout.write('\r' + line + '   ' + (done === total ? '\n' : ''));
+    else console.log(line);
   });
   console.log(' 已填译文 ' + entries.length + ' 条，成功替换 ' + res.applied + ' 条，未找到 ' + res.notFound.length + ' 条');
 
