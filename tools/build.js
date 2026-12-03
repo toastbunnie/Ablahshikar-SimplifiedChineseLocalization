@@ -35,7 +35,15 @@ const html = fs.readFileSync(htmlPath, 'utf8');
 // 2) 替换译文并加入字体样式
 console.log('2/5 替换译文并加入字体样式...');
 const entries = readTranslations();
-const { html: patched, applied, notFound } = patchHtml(html, entries);
+const startedAt = Date.now();
+let lastPrint = 0;
+const { html: patched, applied, notFound } = patchHtml(html, entries, (done, total, appliedCount) => {
+  const now = Date.now();
+  if (done !== total && now - lastPrint < 3000) return;
+  lastPrint = now;
+  console.log('  替换进度：' + done + '/' + total + '（' + Math.floor((done / total) * 100) + '%），已替换 ' +
+    appliedCount + ' 条，已用时 ' + Math.round((now - startedAt) / 1000) + ' 秒');
+});
 console.log(' 成功替换：', applied, '；未找到原文：', notFound.length);
 
 // 3) 写入本地构建目录

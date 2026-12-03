@@ -245,18 +245,21 @@ function patchLocatedText(html, entries, applied) {
   return parts.join('') + html.slice(cursor);
 }
 
-function patchHtml(html, entries) {
+function patchHtml(html, entries, onProgress) {
   const applied = new Set();
   html = patchLocatedText(html, entries, applied);
   html = patchPrologue(html, entries, applied);
-  for (const entry of entries) {
-    if (entry.kind !== 'LITERAL' && !entry.kind.startsWith('DATA:') &&
-        !(entry.kind === 'UI' && !textLocations.entries[entry.id])) continue;
+  const queue = entries.filter(entry => entry.kind === 'LITERAL' || entry.kind.startsWith('DATA:') ||
+    (entry.kind === 'UI' && !textLocations.entries[entry.id]));
+  let done = 0;
+  for (const entry of queue) {
     const replaced = replaceEntry(html, entry);
     if (replaced !== html) {
       html = replaced;
       applied.add(entry.id);
     }
+    done++;
+    if (onProgress) onProgress(done, queue.length, applied.size);
   }
   return { html, applied: applied.size, notFound: entries.filter(entry => !applied.has(entry.id)) };
 }
@@ -303,7 +306,16 @@ function main() {
 
   console.log('2/4 替换译文并加入字体样式...');
   const entries = readTranslations();
-  const res = patchHtml(readFile(HTML_PATH).toString('utf8'), entries);
+  console.log(' 已填译文 ' + entries.length + ' 条。这一步要逐条查找替换，是最慢的一步（通常几分钟），会持续打印进度；只要进度在动就没卡住。');
+  const startedAt = Date.now();
+  let lastPrint = 0;
+  const res = patchHtml(readFile(HTML_PATH).toString('utf8'), entries, (done, total, appliedCount) => {
+    const now = Date.now();
+    if (done !== total && now - lastPrint < 3000) return;
+    lastPrint = now;
+    console.log('  替换进度：' + done + '/' + total + '（' + Math.floor((done / total) * 100) + '%），已替换 ' +
+      appliedCount + ' 条，已用时 ' + Math.round((now - startedAt) / 1000) + ' 秒');
+  });
   console.log(' 已填译文 ' + entries.length + ' 条，成功替换 ' + res.applied + ' 条，未找到 ' + res.notFound.length + ' 条');
 
   console.log('3/4 重新打包...');
