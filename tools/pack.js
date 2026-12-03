@@ -8,10 +8,19 @@ const { FONT_FILES } = require('../patch/install');
 const DIR = path.dirname(__dirname);
 const PKG = path.join(DIR, 'patch'); // 补丁包文件所在目录；README.md 在仓库根目录，单独处理
 const OUT = path.join(DIR, 'release', 'Ablahshikar-ZH-Patch.zip');
+// [仓库里的源路径, 压缩包里的路径, 种类]：根目录只留玩家要点的脚本和说明，其余收进 data 文件夹。
+// 种类为 'bat' 的文件在打包时把 install.js 和 node.exe 的路径改成 data 下的。
 const FILES = [
-  '安装汉化.bat', '卸载汉化.bat', 'install.js', 'translation.tsv', 'text-locations.json', 'README.md',
-  'runtime/node.exe', 'runtime/LICENSE-node.txt', 'fonts/LICENSE-fusion-pixel.txt',
-  ...FONT_FILES.map(({ file }) => 'fonts/' + file),
+  ['安装汉化.bat', '安装汉化.bat', 'bat'],
+  ['卸载汉化.bat', '卸载汉化.bat', 'bat'],
+  ['README.md', 'README.md'],
+  ['install.js', 'data/install.js'],
+  ['translation.tsv', 'data/translation.tsv'],
+  ['text-locations.json', 'data/text-locations.json'],
+  ['runtime/node.exe', 'data/runtime/node.exe'],
+  ['runtime/LICENSE-node.txt', 'data/runtime/LICENSE-node.txt'],
+  ['fonts/LICENSE-fusion-pixel.txt', 'data/fonts/LICENSE-fusion-pixel.txt'],
+  ...FONT_FILES.map(({ file }) => ['fonts/' + file, 'data/fonts/' + file]),
 ];
 
 // CRC32
@@ -37,17 +46,22 @@ function dosTime(d) {
 
 function main() {
   const entries = [];
-  for (const f of FILES) {
-    const full = f === 'README.md' ? path.join(DIR, f) : path.join(PKG, f);
-    if (!fs.existsSync(full)) { console.error('缺文件：' + f); process.exit(1); }
-    entries.push({ full, rel: f });
+  for (const [src, dest, kind] of FILES) {
+    const full = src === 'README.md' ? path.join(DIR, src) : path.join(PKG, src);
+    if (!fs.existsSync(full)) { console.error('缺文件：' + src); process.exit(1); }
+    entries.push({ full, rel: dest, kind });
   }
 
   const chunks = [];
   const central = [];
   let offset = 0;
   for (const e of entries) {
-    const data = fs.readFileSync(e.full);
+    let data = fs.readFileSync(e.full);
+    if (e.kind === 'bat') {
+      data = Buffer.from(data.toString('utf8')
+        .replace('%~dp0runtime\\node.exe', '%~dp0data\\runtime\\node.exe')
+        .replace('%~dp0install.js', '%~dp0data\\install.js'), 'utf8');
+    }
     const nameBuf = Buffer.from(e.rel, 'utf8');
     const crc = crc32(data);
     let body = zlib.deflateRawSync(data, { level: 9 });
