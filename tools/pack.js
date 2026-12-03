@@ -6,7 +6,7 @@ const zlib = require('zlib');
 const { FONT_FILES } = require('../patch/install');
 
 const DIR = path.dirname(__dirname);
-const PKG = path.join(DIR, 'patch'); // 补丁包文件所在目录；README.md 在仓库根目录，单独处理
+const PKG = path.join(DIR, 'patch');
 const OUT = path.join(DIR, 'release', 'Ablahshikar-ZH-Patch.zip');
 // [仓库里的源路径, 压缩包里的路径, 种类]：根目录只留玩家要点的脚本和说明，其余收进 data 文件夹。
 // 种类为 'bat' 的文件在打包时把 install.js 和 node.exe 的路径改成 data 下的。
@@ -47,7 +47,7 @@ function dosTime(d) {
 function main() {
   const entries = [];
   for (const [src, dest, kind] of FILES) {
-    const full = src === 'README.md' ? path.join(DIR, src) : path.join(PKG, src);
+    const full = path.join(PKG, src);
     if (!fs.existsSync(full)) { console.error('缺文件：' + src); process.exit(1); }
     entries.push({ full, rel: dest, kind });
   }

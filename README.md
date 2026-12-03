@@ -1,41 +1,26 @@
-# Ablahshikar 简体中文汉化补丁
+# Ablahshikar 简体中文汉化制作包
 
-《Ablahshikar》（Samekh Meryuiet 开发）是一部回合制打捞生存 CRPG：驾驶一艘濒临解体的战舰航行于万烛海之上，拆解敌舰的器官，拼凑自己的船。本补丁为其简体中文汉化。
+这个仓库用于维护《Ablahshikar》（阿布拉之猎）的简体中文译文、字体、安装器和发布包。制作与测试以 Steam Windows x64 版 0.86.0 为基准。
 
-本补丁采用安装器方式：**补丁包里不含任何游戏文件**，安装脚本会在你自己的电脑上读取你已购买的正版游戏，就地完成汉化，并自动备份原版。
+## 从哪里开始
 
-## 下载
+- **改译文**。在 [翻译工作表](patch/translation.tsv) 按英文原文或 ID 找到条目，编辑最后一列 `zh`。保存时保持 UTF-8 和制表符分隔，保留 `{{1}}` 等占位符。
+- **查译名**。参考 [术语表](docs/GLOSSARY.md) 和 [译名总表](docs/译名总表.md)。
+- **翻航行手册**。按 [待译单](docs/航行手册待译.md) 对照工作表中的 ID 6910–6967。
+- **构建与排查**。查阅 [制作说明](docs/制作说明.md)，其中记录了字体配置、定点替换、打包和复测流程。
 
-当前为 **v1.0.4 正式版**：全部可译文本已译完（剧情、序章、结局、界面、日志、成就、物品与历史文本）。
+## 目录
 
-- [下载补丁包 v1.0.4（正式版）](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases/download/v1.0.4/Ablahshikar-ZH-Patch.zip)
-- [全部版本](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases)
+| 路径 | 用途 |
+|---|---|
+| `patch/` | 翻译工作表、文本定位表、安装脚本、玩家说明、字体和运行库 |
+| `docs/` | 制作说明、术语和待译原文 |
+| `tools/` | 发布 ZIP 构建、测试包构建和原文抽取脚本 |
+| `reports/` | 历史扫描摘要及明细 |
+| `release/` | 构建好的玩家补丁 ZIP |
 
-仓库里是源码：补丁包在 `patch/`（`patch/translation.tsv` 为全部 6,773 条文本），`docs/` 有译名表和制作说明，`tools/` 是打包与构建脚本。
+## 生成玩家补丁
 
-## 适用平台
+运行 [一键打包.bat](patch/一键打包.bat)，生成 `release/Ablahshikar-ZH-Patch.zip`。ZIP 根目录的 `README.md` 来自 [玩家安装说明](patch/README.md)。
 
-Steam 原生版 Ablahshikar 0.86.0，Windows x64。补丁自带安装运行库。
-
-## 安装方法
-
-1. 关闭游戏，将 ZIP 解压到任意文件夹。
-2. 双击 `安装汉化.bat`。安装器会从 Steam 库找到游戏并备份原版。
-3. 看到「安装完成」后，从 Steam 启动游戏。
-
-也可以把 Steam 的「浏览本地文件」打开的游戏文件夹拖到 `安装汉化.bat` 上，手动指定位置。
-
-## 卸载方法
-
-关闭游戏后，双击解压目录里的 `卸载汉化.bat`，即可用安装时的备份还原。手动指定目录的安装也可将同一个游戏文件夹拖到卸载脚本上。
-
-## 注意事项
-
-- Steam 更新游戏后，可用适配新版的补丁再次安装。安装器会备份当前的新版游戏文件。
-- 本补丁完全免费，禁止用于任何商业用途
-- 本补丁为玩家自制汉化，与原作者 Samekh Meryuiet 无关。请支持正版
-
-## 制作
-
-- 汉化：Toastbunnie（兔司）
-- 中文字体：标题 京华老宋体 LT 原版铅字字形（特里王；免费商用、可嵌入软件，字体文件禁止修改）；正文 霞鹜致宋（落霞孤鹜，OFL 1.1）；终端 缝合像素字体 12px（TakWolf 等，OFL 1.1）
+直接安装可使用 [仓库中的补丁 ZIP](release/Ablahshikar-ZH-Patch.zip)。早期发布见 [GitHub Releases](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases)。
