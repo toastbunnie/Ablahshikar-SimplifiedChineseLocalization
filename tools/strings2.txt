@@ -1,0 +1,1519 @@
+1	LITERAL	2	,.49),edge:g.mix(g.P.shell,g.P.bone,.14),ridge:ridge,highlight:g.P.rim});function viscera(g,x,y,rx,ry,a=0,o={}){g.sac(x,y,rx,ry,a,{kind:
+2	LITERAL	33	TRILOBITE
+3	LITERAL	47	DREADNOUGHT
+4	LITERAL	39	RAY
+5	LITERAL	52	use strict
+6	LITERAL	34	SQUID
+7	LITERAL	40	CARAPACE
+8	LITERAL	2	],113]];for(const[d,b,cols,seed]of shields)film(g,d,b,cols,seed,.22),pores(g,d,b,
+9	LITERAL	2	]];for(const[d,r,col]of scutes)g.plate(d,{face:g.mix(col,
+10	LITERAL	4	)];if(!e)throw Error(
+11	LITERAL	4	?new Path2D(d):new Path2D;if(typeof d!==
+12	LITERAL	2	,g.P.vein,.42)}function forkRail(g,points,facet,ridge,col){g.plate(points,{face:g.P.dark,edge:col||g.P.shell,facet:facet,ridge:ridge})}draws[
+13	LITERAL	2	:void 0})),g.tissue(
+14	LITERAL	2	;function armor(g,d,r,face=
+15	LITERAL	2	,c.fill(new Path2D(
+16	LITERAL	2	?map(fill):fill;if(thin&&typeof fs0===
+17	LITERAL	2	contrast(3) brightness(0.7) blur(${r.toFixed(1)}px)
+18	LITERAL	2	contrast(3) brightness(0.7) blur(${(r*3.4).toFixed(1)}px)
+19	LITERAL	10	MADDER
+20	LITERAL	10	PLUM
+21	LITERAL	10	GRAPHITE
+22	LITERAL	10	INK
+23	LITERAL	1	worker failed
+24	LITERAL	2	v2 multi-source
+25	LITERAL	1	width=device-width, initial-scale=1.0
+26	LITERAL	3	Cinzel
+27	LITERAL	2	Trajan Pro
+28	LITERAL	7	Times New Roman
+29	LITERAL	4	Cormorant Garamond
+30	LITERAL	2	Palatino Linotype
+31	LITERAL	6	IBM Plex Mono
+32	LITERAL	2	) format(
+33	LITERAL	1	].helm-locked,#controls button[data-helm-action=
+34	LITERAL	1	].helm-locked:hover,#controls button[data-helm-action=
+35	LITERAL	4	BASE-PORT-BATTERY
+36	LITERAL	7	BASE-STARBOARD-BATTERY
+37	LITERAL	26	Sullen Cord
+38	LITERAL	1	STYLONURUS
+39	LITERAL	1	OCELLAR
+40	LITERAL	32	Men of the Vane
+41	LITERAL	1	INTERDICTOR
+42	LITERAL	39	Dogs Without Shoes
+43	LITERAL	1	BROODKEEPER
+44	LITERAL	29	Fourth Free
+45	LITERAL	1	HAMMER
+46	LITERAL	1	NEXUS
+47	LITERAL	2	LATTICE
+48	LITERAL	2	CORALCROWN
+49	LITERAL	2	TRICYST
+50	LITERAL	2	SEAMOTH
+51	LITERAL	8	COMMANDER
+52	LITERAL	3	FS-
+53	LITERAL	1	&&tgt&&typeof FleetForms!==
+54	LITERAL	2	),typeof FleetOrdnance!==
+55	LITERAL	1	:{if(S.hazeAt||(S.hazeAt=now+3),now>=S.hazeAt&&typeof FleetOrdnance!==
+56	LITERAL	1	:if(S.veilAt||(S.veilAt=now+2),now>=S.veilAt&&range<70&&typeof FleetOrdnance!==
+57	LITERAL	1	)):Number(e.id)*977)>>>0)%1e3/1e3;h<r.drop.p&&typeof assemblyDefinition===
+58	LITERAL	1	&&plain)try{WX={set:set,key:key,v:v,L:L,B:B,neon:neon,i0:i0,clock:lv.clock,plain:plain,loopFrame:loopFrame,pal:pal,t:t,pose:pose,p:p,z:z,k:k,q:set.q,bc:[(bb[0]+bb[2])/2,(bb[1]+bb[3])/2],ec:[(Eb[0]+Eb[2])/2,(Eb[1]+Eb[3])/2],derelict:ContactDerelict.is(e)},cur=FleetWounds.frame(e,ship,WX)||plain}catch(err){globalThis.__woundErr=String(err&&err.stack||err),cur=plain}if(cur&&WX&&typeof FireLight!==
+59	LITERAL	1	)try{cur=FireLight.shipFrame(e,cur,WX)||cur}catch(err){globalThis.__fireLightErr=String(err&&err.stack||err)}if(cur&&flexDraw(c,cur,set,L,FLEX.has(e.rtFleetForm),lv.om,lv.wph,lv.drive),WX)try{FleetWounds.over(c,e,WX)}catch(err){globalThis.__woundErr=String(err&&err.stack||err)}if(now-SB.sweep>5e3){SB.sweep=now;for(const[kk,ss]of SPR)now-ss.used>2e4&&(globalThis.FleetSpriteWorker?.forget(kk),SPR.delete(kk))}if(c.restore(),typeof FleetWounds!==
+60	LITERAL	1	,.85*beat);else if(r.role===
+61	LITERAL	1	,.7*beat);else if(r.role===
+62	LITERAL	1	,.75*beat);else if(r.role===
+63	LITERAL	1	,.65*beat);else if(r.role===
+64	LITERAL	1	,.55*beat);else if(r.role===
+65	LITERAL	1	||add(k+st[k]);for(const[uid,p]of Object.entries(s.partsByUid||{}))uid.includes(
+66	LITERAL	1	),h+=`<span class=
+67	LITERAL	1	;</script>\n<script id=
+68	LITERAL	3	>/[?&]worldnav=0(?:&|$)/.test(typeof location!==
+69	LITERAL	1	});</script>\n<script id=
+70	LITERAL	1	]}});</script>\n<script id=
+71	LITERAL	7	HARBOR
+72	LITERAL	2	&&module.exports&&(module.exports=api)}(typeof globalThis!==
+73	LITERAL	13	TOWER
+74	LITERAL	2	d>0 below water
+75	LITERAL	2	d<0 must be tagged
+76	LITERAL	1	,root.__CONTACT_CITY_V82_OIL__]])if(src&&typeof Image!==
+77	LITERAL	2	authored city version 
+78	LITERAL	1	,{alpha:!0,premultipliedAlpha:!0,antialias:!1,depth:!1,stencil:!1,preserveDrawingBuffer:!0}),!gl)throw Error(
+79	LITERAL	1	&&typeof document!==
+80	LITERAL	1	?RT.seconds:0)||0;function lobe(ctx,x,y,rx,ry,ang,stops,op=
+81	LITERAL	1	silt shader: 
+82	LITERAL	1	silt link: 
+83	LITERAL	2	&&bootReady&&typeof screenMode!==
+84	LITERAL	1	in globalThis?requestIdleCallback(begin,{timeout:4e3}):begin():setTimeout(go,1500)};setTimeout(go,2500)}function init(){if(gl)return!0;if(metrics.error)return!1;try{if(warm)surface=warm.surface,gl=warm.gl,program=warm.program,warm=null;else{if(surface=document.createElement(
+85	LITERAL	2	}),!gl)throw Error(
+86	LITERAL	1	in v&&v.graded!==state.graded&&(state.graded=!!v.graded,LandmarkScenes.invalidate(),release()),
+87	LITERAL	1	in v&&(state.lighting=!!v.lighting),{...state}},fire(x,y,kind=
+88	LITERAL	1	){if(!frame)throw Error(
+89	LITERAL	1	+(typeof wreckSites!==
+90	LITERAL	1	+i})),wrecks:(typeof wreckSites!==
+91	LITERAL	1	+siteLabel(civicSite.p).replace(/^drowned /,
+92	LITERAL	1	&&world&&typeof world===
+93	LITERAL	1	&&ContactEncounter.inspect?ContactEncounter.inspect().entered|0:0,t=typeof turn!==
+94	LITERAL	1	&&GlobalLight.nearMark(ctx,e.cv,p.x,p.y,p.w,p.h),e.needH&&!e.wait&&typeof GlobalLight!==
+95	LITERAL	1	)}}e.cvH&&!e.needH&&typeof GlobalLight!==
+96	LITERAL	1	,ctx.drawImage(layerBuf,0,0),ctx.restore(),typeof GlobalLight!==
+97	LITERAL	1	,records:c.rec,civic:c.civ},bench.skipPlates?null:nearFor)}else res=liveRenderer.drawStrata(ctx,view,{key:
+98	LITERAL	1	),typeof GlobalLight!==
+99	LITERAL	1	||typeof ContactCamera===
+100	LITERAL	1	||!ContactCamera.drawAmbientKavver||typeof RT===
+101	LITERAL	1	)} · chart ${s.cell[0]},${s.cell[1]} · plates ${s.drawn}${s.civic?
+102	LITERAL	1	} · kavver ${stats.kavver?stats.kavver.drawn:0} · basin ${s.radius} u · ${stats.fps} fps${s.warning?
+103	LITERAL	1	).replace(/by the .*/,
+104	LITERAL	1	).replace(/^approach to .*/,
+105	LITERAL	1	).replace(/^drowned site · .*/,
+106	LITERAL	1	?window:globalThis);</script>\n\n\n\n\n\n\n\n<style id=
+107	LITERAL	1	]::after,#personnel-screen .bar>i[style*=
+108	LITERAL	1	>window.__E2_MODE__=false;</script>\n<script id=
+109	LITERAL	1	!=typeof Audio)try{var o=new Audio;void 0===o.oncanplaythrough&&(e._canPlayEvent=
+110	LITERAL	1	)),mpeg:!!t,opus:!!o.canPlayType('audio/ogg; codecs=
+111	LITERAL	1	),ogg:!!o.canPlayType('audio/ogg; codecs=
+112	LITERAL	1	),oga:!!o.canPlayType('audio/ogg; codecs=
+113	LITERAL	1	),wav:!!(o.canPlayType('audio/wav; codecs=
+114	LITERAL	1	),weba:!(_||!o.canPlayType('audio/webm; codecs=
+115	LITERAL	1	)),webm:!(_||!o.canPlayType('audio/webm; codecs=
+116	LITERAL	1	)),dolby:!!o.canPlayType('audio/mp4; codecs=
+117	LITERAL	1	!=typeof Promise&&(o instanceof Promise||
+118	LITERAL	1	!=typeof e.format?e.format:[e.format],o._html5=e.html5||!1,o._muted=e.mute||!1,o._loop=e.loop||!1,o._pool=e.pool||5,o._preload=
+119	LITERAL	1	!=typeof e.preload&&
+120	LITERAL	1	!=typeof e.src?e.src:[e.src],o._volume=void 0!==e.volume?e.volume:1,o._xhr={method:e.xhr&&e.xhr.method?e.xhr.method:
+121	LITERAL	1	,o._sounds=[],o._endTimers={},o._queue=[],o._playLock=!1,o._onend=e.onend?[{fn:e.onend}]:[],o._onfade=e.onfade?[{fn:e.onfade}]:[],o._onload=e.onload?[{fn:e.onload}]:[],o._onloaderror=e.onloaderror?[{fn:e.onloaderror}]:[],o._onplayerror=e.onplayerror?[{fn:e.onplayerror}]:[],o._onpause=e.onpause?[{fn:e.onpause}]:[],o._onplay=e.onplay?[{fn:e.onplay}]:[],o._onstop=e.onstop?[{fn:e.onstop}]:[],o._onmute=e.onmute?[{fn:e.onmute}]:[],o._onvolume=e.onvolume?[{fn:e.onvolume}]:[],o._onrate=e.onrate?[{fn:e.onrate}]:[],o._onseek=e.onseek?[{fn:e.onseek}]:[],o._onunlock=e.onunlock?[{fn:e.onunlock}]:[],o._onresume=[],o._webAudio=n.usingWebAudio&&!o._html5,void 0!==n.ctx&&n.ctx&&n.autoUnlock&&n._unlockAudio(),n._howls.push(o),o._autoplay&&o._queue.push({event:
+122	LITERAL	1	,1)[0])),u&&(u=u[1].toLowerCase())}if(u||console.warn('No file extension was found. Consider using the 
+123	LITERAL	1	==typeof e)r=e,e=null;else{if(
+124	LITERAL	1	==typeof e&&
+125	LITERAL	1	!=typeof Promise&&(r instanceof Promise||
+126	LITERAL	1	===m.src&&(m.src=t._src,m.load());var y=window&&window.ejecta||!m.readyState&&n._navigator.isCocoonJS;if(m.readyState>=3||y)h();else{t._playLock=!0,t._state=
+127	LITERAL	1	==typeof e&&(
+128	LITERAL	1	!=typeof n._endTimers[e])clearTimeout(n._endTimers[e]);else{var o=n._soundById(e);o&&o._node&&o._node.removeEventListener(
+129	LITERAL	1	!=typeof AudioContext?n.ctx=new AudioContext:
+130	LITERAL	1	!=typeof exports&&(exports.Howler=n,exports.Howl=o),
+131	LITERAL	1	!=typeof global?(global.HowlerGlobal=e,global.Howler=n,global.Howl=o,global.Sound=t):
+132	LITERAL	1	!=typeof n?r._pos[1]:n,t=
+133	LITERAL	1	!=typeof t?r._pos[2]:t,
+134	LITERAL	1	!=typeof n?s[1]:n,t=
+135	LITERAL	1	!=typeof t?s[2]:t,r=
+136	LITERAL	1	!=typeof r?s[3]:r,o=
+137	LITERAL	1	!=typeof o?s[4]:o,i=
+138	LITERAL	1	!=typeof i?s[5]:i,
+139	LITERAL	1	,maxDistance:void 0!==n.maxDistance?n.maxDistance:1e4,panningModel:void 0!==n.panningModel?n.panningModel:
+140	LITERAL	1	===o?void 0!==s._panner.positionX?(s._panner.positionX.setValueAtTime(n,Howler.ctx.currentTime),s._panner.positionY.setValueAtTime(0,Howler.ctx.currentTime),s._panner.positionZ.setValueAtTime(0,Howler.ctx.currentTime)):s._panner.setPosition(n,0,0):s._panner.pan.setValueAtTime(n,Howler.ctx.currentTime)),r._emit(
+141	LITERAL	1	!=typeof t?0:t,r=
+142	LITERAL	1	),void 0!==p._panner.positionX?(p._panner.positionX.setValueAtTime(n,Howler.ctx.currentTime),p._panner.positionY.setValueAtTime(t,Howler.ctx.currentTime),p._panner.positionZ.setValueAtTime(r,Howler.ctx.currentTime)):p._panner.setPosition(n,t,r)),i._emit(
+143	LITERAL	1	!=typeof t?i._orientation[1]:t,r=
+144	LITERAL	1	!=typeof r?i._orientation[2]:r,void 0===o){if(
+145	LITERAL	1	)),void 0!==p._panner.orientationX?(p._panner.orientationX.setValueAtTime(n,Howler.ctx.currentTime),p._panner.orientationY.setValueAtTime(t,Howler.ctx.currentTime),p._panner.orientationZ.setValueAtTime(r,Howler.ctx.currentTime)):p._panner.setOrientation(n,t,r)),i._emit(
+146	LITERAL	1	NarrAudio: sound-manifest.js is not loaded
+147	LITERAL	1	NarrAudio: Web Audio is not available
+148	LITERAL	1	music route: 
+149	LITERAL	1	music play: 
+150	LITERAL	1	)),!0}function unlock(){if(ensureContext(),ctx.state===
+151	LITERAL	1	&&module.exports&&(module.exports={create:create,DEFAULTS:DEFAULTS})})(typeof globalThis!==
+152	LITERAL	1	?globalThis:this);</script>\n<script id=
+153	LITERAL	1	Noto Serif
+154	LITERAL	19	><div class=
+155	LITERAL	3	><div id=
+156	LITERAL	1	><div aria-live=
+157	LITERAL	1	></div><img alt=
+158	LITERAL	1	>Y 是 / N 否</div></div><div id=
+159	LITERAL	2	></div><div id=
+160	LITERAL	5	></div>\n<div class=
+161	LITERAL	5	>\n<div id=
+162	LITERAL	15	></div>\n<div id=
+163	LITERAL	1	>\n<button class=
+164	LITERAL	1	 hidden>临时固定</button>\n<button class=
+165	LITERAL	1	>\n<figure id=
+166	LITERAL	1	><blockquote class=
+167	LITERAL	1	><canvas height=
+168	LITERAL	4	></canvas><canvas height=
+169	LITERAL	1	></canvas><canvas aria-hidden=
+170	LITERAL	1	></canvas><div aria-labelledby=
+171	LITERAL	1	 hidden id=
+172	LITERAL	1	>[ 接掌舰船 ]</button></div><div aria-live=
+173	LITERAL	1	></div></div>\n<div hidden=
+174	LITERAL	4	></div>\n<div aria-live=
+175	LITERAL	1	>\n<div aria-live=
+176	LITERAL	6	></div>\n<div aria-hidden=
+177	LITERAL	2	><canvas id=
+178	LITERAL	1	></canvas><canvas id=
+179	LITERAL	1	></canvas></div>\n<div id=
+180	LITERAL	1	></div>\n</div>\n<canvas aria-hidden=
+181	LITERAL	1	></canvas>\n<div aria-hidden=
+182	LITERAL	1	><div aria-hidden=
+183	LITERAL	1	></div></div>\n<div aria-hidden=
+184	LITERAL	6	>\n<div class=
+185	LITERAL	21	><span class=
+186	LITERAL	1	>船员</span><span id=
+187	LITERAL	27	></span><span class=
+188	LITERAL	2	></span><span id=
+189	LITERAL	1	></span></div>\n<main>\n<section class=
+190	LITERAL	1	><span></span><span></span><span>姓名</span><span>状态</span><span>海域</span></div>\n<div class=
+191	LITERAL	7	><span id=
+192	LITERAL	2	></span><div><button id=
+193	LITERAL	2	>[←] 上一页</button> <button id=
+194	LITERAL	1	>[→] 下一页</button> <button id=
+195	LITERAL	1	>[C] 货舱</button></div></div>\n</div></section>\n<section class=
+196	LITERAL	1	>\n<div><div class=
+197	LITERAL	8	></div><div class=
+198	LITERAL	3	></div></div>\n<div class=
+199	LITERAL	4	><div><div class=
+200	LITERAL	1	></div></div><div id=
+201	LITERAL	1	 hidden><div class=
+202	LITERAL	1	>评级</div><div class=
+203	LITERAL	1	></div></div></div>\n<div>\n<div class=
+204	LITERAL	1	>永久</div><div class=
+205	LITERAL	1	> <button id=
+206	LITERAL	1	>附录</button> <button id=
+207	LITERAL	1	>货舱</button></div>\n</div>\n<div class=
+208	LITERAL	3	></div></div><div class=
+209	LITERAL	1	>干预</span><span id=
+210	LITERAL	1	></span></div><div class=
+211	LITERAL	1	><span>&gt;</span><span class=
+212	LITERAL	1	><input aria-label=
+213	LITERAL	1	>_</span></span></div><div class=
+214	LITERAL	1	></div></div>\n</div>\n</div></section>\n<section class=
+215	LITERAL	1	 hidden></div><div class=
+216	LITERAL	1	>[→] 下一页</button> </div></div></div></section>\n<section class=
+217	LITERAL	1	></div></div>\n</div><div class=
+218	LITERAL	1	></span></div>\n</div></div>\n</div>\n<div aria-hidden=
+219	LITERAL	1	>\n<header id=
+220	LITERAL	1	><strong>船体检修台</strong></div><nav class=
+221	LITERAL	2	><button type=
+222	LITERAL	1	>整艘船</button><button type=
+223	LITERAL	1	>检查部件</button></nav><button type=
+224	LITERAL	1	><kbd>R</kbd> 返回舵位 <span aria-hidden=
+225	LITERAL	1	>↗</span></button></header>\n<div id=
+226	LITERAL	1	><pre id=
+227	LITERAL	1	 hidden></pre><div class=
+228	LITERAL	1	>\n<pre aria-hidden=
+229	LITERAL	1	></pre>\n<div aria-hidden=
+230	LITERAL	1	,c.font=`700 11px ${CANVAS_FONT_MATRIX}`,c.textAlign=
+231	LITERAL	1	?world.contactStreamDamage:{},RT.worldStream={seed:seed0,chunkSize:cs,physicsRadius:1,metaRadius:2,entityRadius:62,entityUnloadRadius:86,origin:{x:origin.x,y:origin.y},chunks:new Map,loadedKeys:new Set,lastChunkKey:
+232	LITERAL	1	,generation:0,terrainDirty:!1,phantoms:[],drifters:[],flotsam:[],deepEchoes:[],stats:{loads:0,unloads:0},chart:null,persisted:world.contactStreamDamage},rtWorldBuildChartSkeleton();try{typeof ChainwaterCity!==
+233	LITERAL	1	});function rtStreamWreckGrammar(id,family=
+234	LITERAL	1	),[...cells.values()]}function rtMakeStreamWreck(id,x,y,maskKey=
+235	LITERAL	1	)part.combatDamage=rtWorldClone(saved.combatDamage);else if(part&&saved.cells&&typeof saved.cells===
+236	LITERAL	1	&&(typeof FleetForms===
+237	LITERAL	1	||typeof FleetForms!==
+238	LITERAL	1	),raw=(typeof FleetForms!==
+239	LITERAL	1	)}else if(role===
+240	LITERAL	1	}}else if(role===
+241	LITERAL	1	}else mode=
+242	LITERAL	1	&&rc6FishDrift(RT.STEP),ContactEncounter.refreshLocal(),ContactDerelict.guardEntities(),SeaTraffic.tick(),ContactE2.updateBoost(),typeof rc6HeatSettle===
+243	LITERAL	1	,role:typeof rtNpcRole===
+244	LITERAL	1	SIM / PREP
+245	LITERAL	1	SIM / CONTACT TICK
+246	LITERAL	1	SIM / POST
+247	LITERAL	1	SIM / DONE
+248	LITERAL	1	out needs 5 numeric slots
+249	LITERAL	1	out needs 2 numeric slots
+250	LITERAL	1	&&!!e.company&&typeof EnemyAI!==
+251	LITERAL	1	}function civilian(e){return!!e&&ensure(e)===
+252	LITERAL	2	+q.id===id),!e||!(e.hull>0)||typeof canSeeEntity===
+253	LITERAL	1	,c.restore()}function eye(c,x,y,a,s){if(!(a>.02)||!Number.isFinite(x)||!Number.isFinite(y))return;c.save(),c.globalCompositeOperation=
+254	LITERAL	1	,cx,y),c.restore()}function chart(c,camX,camY,now){if(typeof wreckSites===
+255	LITERAL	1	])regions[k][0]+=q*w,regions[k][1]+=w}for(const[uid,p]of Object.entries(s.partsByUid||{})){if(uid===
+256	LITERAL	1	?rc6InsideBasin({x:number(q.x),y:number(q.y),headingDeg:number(q.headingDeg)}):{x:number(q.x),y:number(q.y),headingDeg:number(q.headingDeg)}),site.rtSalvageSeen=!!(e.rtDerelict?.seen||e.rtSalvageAssessment?.seen||typeof canSeeEntity===
+257	LITERAL	2	}else if(r.kind===
+258	LITERAL	1	]]);function summary(){if(!active)return
+259	LITERAL	1	,c.fillText(`${zhWinchStatuses.get(st)??st} · [TAB] 选择`,x,y+13),c.lineWidth=.7,c.strokeStyle=
+260	LITERAL	2	+e.id===String(s.id))||null}function is(o){return!!o&&(o.combatStatus===
+261	LITERAL	1	||!!o.rtDerelict)}function eligible(e){return!!e&&[
+262	LITERAL	2	+e.id;delete productionCombatState.realtimeShips?.[id],delete RT.previousPoses?.[id],delete RT.currentPoses?.[id],delete RT.enemyBlueprints?.[id],delete RT.blueprints?.[id],typeof ContactCamera!==
+263	LITERAL	1	))return!0}return!1}function cutSystems(e,s){if(s.combatStatus=
+264	LITERAL	1	,byPlayer:!!RT.active,seen:typeof canSeeEntity===
+265	LITERAL	1	&&raiderHead(c,L,B),c.restore()}function joints(){}function paintFins(c,family,L,B,key=
+266	LITERAL	31	Brass Limb
+267	LITERAL	1	BASE-AUX-
+268	LITERAL	1	),void phase(a,
+269	LITERAL	1	&&clearReady&&ready&&valid&&seen&&range<(c.reach||54)&&(typeof FleetForms===
+270	LITERAL	1	?66:58)*(typeof EnemyForms!==
+271	LITERAL	1	?p.stock:0}),typeof FleetForms!==
+272	LITERAL	1	EXT_color_buffer_float 不可用；保留二维绘景
+273	LITERAL	1	,localX:0,localY:0,relativeAngle:0,art:!1};reset()}function reset(){if(ShotArt.reset(),typeof FleetOrdnance!==
+274	LITERAL	1	&&FleetOrdnance.reset(),typeof PlayerSkills!==
+275	LITERAL	1	&&FleetOrdnance.step(bundle,world,FO_API),typeof PlayerSkills!==
+276	LITERAL	1	&&p.seekerActive?10:6))return!0}return!1}function missileLaunches(world){if(!ContactE2.enabled()||RT.scene===
+277	LITERAL	1	,c.lineWidth=1.1,c.beginPath(),c.moveTo(px-nx*6-ny*3,py-ny*6+nx*3),c.lineTo(px,py),c.lineTo(px-nx*6+ny*3,py-ny*6-nx*3),c.stroke(),c.globalAlpha=1}function drawTrimmedFx(c,frame,smoke,x,y,w,h){c.drawImage(image,frame*64+(smoke?11:20),smoke?166:57,smoke?43:27,smoke?46:29,x,y,w,h)}function assets(){if(image||typeof Image===
+278	LITERAL	1	||(image=new Image,image.src=ENEMY_FX_IMAGE),!glow&&typeof document!==
+279	LITERAL	1	,c.fillRect(x,y,1.3+(i%3===0?1.4:0),1.1+(i%5===0?1.2:0))}foamTiles.push(cv)}}function drawWater(c,project,isVisible){if(typeof FleetOrdnance!==
+280	LITERAL	1	&&FleetOrdnance.drawWater(c,project,isVisible),typeof PlayerSkills!==
+281	LITERAL	1	?f.state:null}function schedule(world,now){if(typeof forts===
+282	LITERAL	1	;else if(v.role===
+283	LITERAL	1	}}else if(v.role===
+284	LITERAL	1	}else if(v.role===
+285	LITERAL	1	),h=terminalVisualHash(typeof turn===
+286	LITERAL	1	)?.replaceChildren(),terminalTransitionActive=!1,typeof done===
+287	LITERAL	1	)!==src&&(art.src=src);try{typeof art.decode===
+288	LITERAL	1	);if(el.className=`boot-line boot-${row.kind||
+289	LITERAL	1	);if(await prepareBootArtwork(),token!==bootSequenceToken)return;if(globalThis.NarrTitleGate&&(await globalThis.NarrTitleGate(),token!==bootSequenceToken))return;if(!bootRebootMode){if(await sleep(1050),token!==bootSequenceToken)return;await setBootArtwork(BOOT_ART_FIRST,{fade:!0}),overlay?.classList.remove(
+290	LITERAL	1	,engageBootCrank,{once:!1}),!0}function engageBootCrank(){if(automaticBootPending||!bootReady||bootEngaged)return;if(firstHandNote(),document.readyState===
+291	LITERAL	1	),observer||typeof ResizeObserver===
+292	LITERAL	1	;function setCanvasFont(px,face,weight=
+293	LITERAL	1	>░</span> 油雾'),armamentariumSeen.stripped&&q.push('<span class=
+294	LITERAL	1	>:</span> stripped'),armamentariumSeen.fire&&q.push('<span class=
+295	LITERAL	1	>*</span> fire'),armamentariumSeen.steam&&q.push(
+296	LITERAL	1	),armamentariumSeen.toxic&&q.push('<span class=
+297	LITERAL	1	>!</span> toxic fog'),armamentariumSeen.sludge&&q.push('<span class=
+298	LITERAL	1	>=</span> tar-sludge'),armamentariumSeen.redbrine&&q.push('<span class=
+299	LITERAL	1	>~</span> red brine'),armamentariumSeen.verdigris&&q.push('<span class=
+300	LITERAL	1	,masterFilter.frequency.value=2e4,Howler.masterGain.disconnect(),Howler.masterGain.connect(masterFilter),masterFilter.connect(Howler.ctx.destination)),masterFilter.frequency.cancelScheduledValues(now),masterFilter.frequency.setValueAtTime(2e4,now)}catch(e){masterFilter=null}}function sinkAbyssalAcoustics(){if(typeof Howler===
+301	LITERAL	1	||(item.wear={regions:{}}),item.wear.regions&&typeof item.wear.regions===
+302	LITERAL	1	}function selfTraceCodeFor(item,ctx,ref){if(ctx.owner!==
+303	LITERAL	1	}function formatPartFound(part){if(!isPartInstance(part))return
+304	LITERAL	1	?`Taken from the First Helmsman's rib-space during the founder-bell descent in ${zone}.`:`Winch scoring cuts the rear crown of the skull raised during the founder-bell descent in ${zone}.`;if(o.kind===
+305	LITERAL	1	)return`A crew berth emptied at the under-wharf gate in ${port} as this component crossed Ablahshikar's gunwale.`;if(o.exchange===
+306	LITERAL	1	)return`Prime cord left Ablahshikar's running gear at the under-wharf gate in ${port} while this component crossed the gunwale.`;if(o.exchange===
+307	LITERAL	1	)return`The under-wharf gate in ${port} took hull skin from Ablahshikar as this component crossed the gunwale.`}if(o.kind===
+308	LITERAL	1	?`Fired wafer dust fills the contact grooves of this piece from wafer-choked wreckage in ${zone}.`:`Heat scale covers the exposed face of this piece from powder-burned wreckage in ${zone}.`;if(o.kind===
+309	LITERAL	1	)return`Harvested from ${o.personName||
+310	LITERAL	1	}, ${frameCausePhrase(o.cause)} in ${zone}.`;if(o.kind===
+311	LITERAL	1	}function traceNoun(code){if(String(code||
+312	LITERAL	1	}function selfTraceNoun(code){if(code.includes(
+313	LITERAL	1	s tether failure":"Ablahshikar
+314	LITERAL	1	s collision load";return"heat from Ablahshikar
+315	LITERAL	1	))return`the ${noun} from Ablahshikar's tether load at ${region}`;return`the ${noun} from Ablahshikar's tether whip at ${region}`}if(code.includes(
+316	LITERAL	1	))return`the ${noun} from Ablahshikar's boiler steam at ${region}`;if(code.includes(
+317	LITERAL	1	)return`A patch plate covers ${phrase}.`;if(style===
+318	LITERAL	1	)return`Replacement pin work closes over ${phrase}.`;if(style===
+319	LITERAL	1	)return`Replacement pins crowd ${region}; later load has ovalled the older holes.`;if(def.repairStyle===
+320	LITERAL	1	)return`Layered patch work covers warped edges from earlier repairs at ${region}.`;if(def.repairStyle===
+321	LITERAL	1	)return`Repair work covers an older load fracture at ${region}.`;return`Repair work covers older load distortion at ${region}.`}if(def.vulnerability===
+322	LITERAL	1	).toLowerCase().replace(/[^a-z' ]+/g,
+323	LITERAL	1	?item.key:item}function cargoCharred(item){return!(!item||typeof item!==
+324	LITERAL	1	||!item.charred)}function cargoIllicit(item){return!(!item||typeof item!==
+325	LITERAL	1	?cloneState(item):item}function isPartInstance(item){return!!(item&&typeof item===
+326	LITERAL	1	&&typeof item.uid===
+327	LITERAL	1	);el&&(el.innerHTML=`<blockquote class=
+328	LITERAL	1	>${escapeHtml(st.text)}</blockquote><cite class=
+329	LITERAL	1	\n    <div class="st-kicker" style="color:${color};text-shadow:0 0 6px ${color};">传声筒截听</div>\n    <div class="st-source">来源： ${escapeHtml(line.company||"档案渗漏")}<br>INDRAUGHT: ${speakingTubeIndraught(ctx)}%</div>\n    <div class="st-transcript st-tear">${escapeHtml(line.transcript||"-- // --")}</div>\n  
+330	LITERAL	1	};function usableFilterPolypItem(item){if(item===
+331	LITERAL	1	)}function visible(){return!!root&&!root.hidden&&screenMode===
+332	LITERAL	1	].includes(fn)||/FILTER POLYP|TEXTILE|BEDDING|LOAD FUEL|FILL SEALED VEIN/i.test(text))return
+333	LITERAL	1	.repeat(feedback.total)}] ${feedback.total}/${feedback.total}`:
+334	LITERAL	1	>${escapeHtml(s)}</span>`};button.innerHTML=`<span class=
+335	LITERAL	1	>${words.map(term).join('<span class=
+336	LITERAL	1	}>\n        <span class=
+337	LITERAL	1	></span>\n        <div class=
+338	LITERAL	1	>${shown?`<div class=
+339	LITERAL	1	}<div class=
+340	LITERAL	1	:`<div class=
+341	LITERAL	1	>${PORT_COUNTER_COPY.unavailable}</div>`)}</div></div>\n        </section><div class=
+342	LITERAL	1	)}</div><nav>${tabs}</nav><span class=
+343	LITERAL	1	}>${shelf?POLYP_CARE_COPY.offer:s.label}</button><br>`}function purchaseFilterPolyps(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+344	LITERAL	4	} ${def.frame||
+345	LITERAL	4	} ${def.known||
+346	LITERAL	1	<span class="stat-fill" style="--fill:${whole}"></span>
+347	LITERAL	1	class="stat-line stat-fuse"
+348	LITERAL	1	${name} // ${PART_RULE_TEXT[rule]}
+349	LITERAL	1	)?PART_RULE_TUNING.reach:0}function partRuleSoot(x,y){if(player.heat<PART_RULE_TUNING.sootHeat||!partRuleOn(
+350	LITERAL	1	)}function partRuleSecondHaul(s){if(!s||s.secondHaulSpent||!partRuleOn(
+351	LITERAL	1	),!0}function partRuleStride(){if(!partRuleOn(
+352	LITERAL	1	,ref,fresh),!0}function partRuleGrasp(){if(!partRuleOn(
+353	LITERAL	1	}`.toLowerCase(),out=new Set([personnelMountZone(ref)]);return/galley|cook|mess/.test(d)&&out.add(
+354	LITERAL	1	&&part.meta&&(post=`<span class=
+355	LITERAL	1	&&!screen.hidden;if(!alreadyOpen&&(typeof ContactCamera!==
+356	LITERAL	1	&&RT.active||typeof fatalHandoff!==
+357	LITERAL	1	,integrity:integrity,maxIntegrity:maxIntegrity,identified:sourceInfo.identified===!0||!!identifiedParts[key],charred:sourceInfo.charred===!0,illicit:sourceInfo.illicit===!0,foundTurn:foundTurn,foundZone:zone,foundX:x,foundY:y,sourceEntity:sourceInfo.name??null,sourceCompany:sourceInfo.company??null,sourceFaction:sourceInfo.faction??null,wreckTurn:Number.isFinite(sourceInfo.wreckTurn)?sourceInfo.wreckTurn:null,origin:sourceInfo.origin&&typeof sourceInfo.origin===
+358	LITERAL	1	));weld&&Number.isFinite(weld.turn)&&turn-weld.turn>=6&&(f.authoredHistoryUnlocked=!0)}}function ensureBoilerHeartCareer(instance){if(!isPartInstance(instance)||instance.key!==
+359	LITERAL	1	||(instance.special={}),instance.special.boilerHeart&&typeof instance.special.boilerHeart===
+360	LITERAL	1	&&FleetForms.row(e)?FleetForms.row(e).tier===3?3:2:wreckOrganCount(e,table));if(typeof FleetForms!==
+361	LITERAL	1	,slot:slot,item:item};for(const[mount,item]of Object.entries(frameMounts||{}))if(isPartInstance(item)&&item.uid===uid)return{kind:
+362	LITERAL	1	,slot:slot,item:item});for(const[mount,item]of Object.entries(frameMounts||{}))isPartInstance(item)&&out.push({kind:
+363	LITERAL	1	,mount:m,item:item})})}function mountedRefStructurallyOperational(ref){if(!ref||!isPartInstance(ref.item)||!Number.isFinite(ref.item.integrity)||ref.item.integrity<=0)return!1;if(ref.kind===
+364	LITERAL	1	?parent.slot:mount}function partStructuralStatus(part){if(!part?.meta||!isPartInstance(part.meta))return
+365	LITERAL	1	]),occult:new Set([
+366	LITERAL	1	]),joint:new Set([
+367	LITERAL	1	])};function assemblySemanticGlyphClass(ch,identified){if(!identified)return
+368	LITERAL	3	;return`<span class=
+369	LITERAL	1	}function solidGlyph(key,ch){if(ch===
+370	LITERAL	1	}}function ammoCompatible(contract,type){return!!contract&&contract.ammoCompatibility.includes(String(type||
+371	LITERAL	1	,glass=typeof RT!==
+372	LITERAL	1	?clonePlain(spec.maneuverProfile):null,architecture:architecture,baseCells:baseCellsFromArchitecture(architecture),partsByUid:partsByUid,mountGraph:spec.mountGraph||CombatGeometry.buildMountGraphFromRefs([]),baseFrameDamage:clonePlain(spec.baseFrameDamage||{}),baseFrameCellStates:clonePlain(spec.baseFrameCellStates||{}),baseFrameSlagGlyphs:clonePlain(spec.baseFrameSlagGlyphs||{}),combatZones:normalizeCombatZones(spec.combatZones||[]),crewRoster:normalizeCrewRoster(spec.crewRoster||{}),magazine:normalizeMagazine(spec.magazine),weaponState:normalizeWeaponState(architecture,spec.weaponState||{}),weaponCrew:normalizeWeaponCrew(architecture,spec.weaponCrew),blueprintRefs:normalizeBlueprintRefs(spec.blueprintRefs||[]),blueprintIncludeBaseFrame:spec.blueprintIncludeBaseFrame!==!1,salvageRig:normalizeSalvageRig(spec.salvageRig||{})}}function createContactObject(spec={}){if(!spec.id)throw new Error(
+373	LITERAL	1	;else if(target)if((ship.salvageRig||normalizeSalvageRig()).covenantProtected)if(state.engorgeLinks?.[debrisId])rec.reason=state.engorgeLinks[debrisId].shipId===ship.id?
+374	LITERAL	1	,rec.blocker=clonePlain(los.blocker))}else rec.reason=
+375	LITERAL	2	;else rec.reason=
+376	LITERAL	1	P-CHAIN-MAST
+377	LITERAL	2	CHAIN-FIXTURE
+378	LITERAL	2	CHAIN-GUN
+379	LITERAL	2	P-CHAIN-GUN
+380	LITERAL	1	P-GRAPE-PLATE
+381	LITERAL	1	P-GRAPE-IN
+382	LITERAL	2	GRAPE-FIXTURE
+383	LITERAL	2	GRAPE-GUN
+384	LITERAL	2	P-GRAPE-GUN
+385	LITERAL	1	?item.contactPlacement:ref?.contactPlacement&&typeof ref.contactPlacement===
+386	LITERAL	1	;if(typeof ref?.structurallyOperational===
+387	LITERAL	1	;try{if(typeof mountedRefStructurallyOperational===
+388	LITERAL	1	]);function assemblyPaintRole(ch,x,y,key){if(ch===
+389	LITERAL	1	,path:[],cross:0,cover:0,junction:0,cost:0}}function assemblyMinimumOutwardDistance(item,mount){if(assemblyDefinition(cargoKey(item))?.clearanceMode===
+390	LITERAL	1	);if(!viewport||typeof getComputedStyle!==
+391	LITERAL	1	} ${cs.fontWeight||
+392	LITERAL	1	,pos:{x:53,y:7},charred:!1,identified:!0,meta:null}),freezeAssemblySceneDev(scene)}function assemblyPartLabel(part){if(part.kind===
+393	LITERAL	1	,miniArt:Array.isArray(def.miniArt)?normalizeAssemblyGlyphs(def.miniArt):null}}function assemblyPartDepth(part){if(part?.kind!==
+394	LITERAL	1	;else if(scrapValue>0)res.cut.enabled=!0,res.cut.scrap=scrapValue;else if(res.def.category===
+395	LITERAL	1	}else if(isMounted&&isPartInstance(obj.meta)){if(obj.kind===
+396	LITERAL	1	:player.scrap<frameRepairProfile(obj).scrap?res.repair.reason=`REPAIR NEEDS SCRAP ${frameRepairProfile(obj).scrap}`:res.repair.enabled=!0:res.repair.reason=
+397	LITERAL	1	?installed[res.refitDef.slot]?res.weld.reason=`${res.refitDef.slot.toUpperCase()} MOUNT OCCUPIED`:res.weld.enabled=!0:res.def.category!==
+398	LITERAL	1	?-1:1)}function assemblyWeldMove(key){if(assemblyState.mode!==
+399	LITERAL	1	)?.focus()}function assemblyKnownCopyHtml(text){return`<span class=
+400	LITERAL	1	;return`\n\nThere is a little script scrawled into the surface. It reads ${n}${/[.!?\u2026]$/.test(n)?
+401	LITERAL	1	).toUpperCase(),parentLine=dm?`<br><span class=
+402	LITERAL	1	>母体 // ${escapeHtml(dm.parentUid)}</span>`:
+403	LITERAL	1	>${workWord.toLowerCase()} 位置</span><h2>${escapeHtml(cutName)}</h2>${dm?`<span class=
+404	LITERAL	1	>位于 ${escapeHtml(dm.parentUid)}</span>`:
+405	LITERAL	1	}</header><section class=
+406	LITERAL	1	><h3>${workWord} 载荷</h3><p>${cargoVisual?escapeHtml(cargoVisual.label):
+407	LITERAL	1	}</p></section><p class=
+408	LITERAL	1	><kbd>ENTER</kbd><span>开始 ${workWord.toLowerCase()}</span></button><button type=
+409	LITERAL	1	)station=actions.onBench?`WORK BENCH // ${activeRefit?.progress||0}/${activeRefit?.total||0}`:
+410	LITERAL	2	;else if(part.kind===
+411	LITERAL	1	).toUpperCase()} // ${refitIsFlesh(meta)?
+412	LITERAL	1	}`}else station=`${String(part.slot||
+413	LITERAL	1	;conditionText=`<span>完整度 <strong>${meta.integrity}<small> / ${meta.maxIntegrity}</small></strong></span>${status!==
+414	LITERAL	1	?`<span class=
+415	LITERAL	1	}</span> ${escapeHtml(historyEventLabel(meta,h))}`).join(
+416	LITERAL	1	))}else if(part.kind===
+417	LITERAL	1	)frameText=`${escapeHtml(refit.slot)} mount // loose`;else if(actions.def?.category===
+418	LITERAL	1	))} receiving family // loose`}else frameText=
+419	LITERAL	1	)):'<span class=
+420	LITERAL	1	;return`${escapeHtml(safeFrameMountName(m))}:${dm?.index||0} [${child?escapeHtml(child.uid):
+421	LITERAL	1	}]${support}`});createdText=`<br><br><b>生成切口</b><br><span class=
+422	LITERAL	1	refit-order-title refit-action
+423	LITERAL	1	}><kbd>${key}</kbd><span>${escapeHtml(label.toLowerCase())}</span></button>${bill?`<div class=
+424	LITERAL	1	}${reason?`<p class=
+425	LITERAL	1	,label,!0,`<span>${activeFrameWork.progress||0} / ${activeFrameWork.total||0} 沙漏</span>`))}else if(part.kind===
+426	LITERAL	1	,actions.render.enabled,`<span>燃料 <strong>+${actions.render.fuel}</strong></span><span>热量 <strong>+10</strong></span>`,actions.render.reason)),actionRows.push(order(
+427	LITERAL	1	,!0,`<span>产出 <strong>${actions.cut.scrap||refitScrapValue(part.meta)}</strong> 废料</span>`)):actions.cut.reason&&actionRows.push(`<p class=
+428	LITERAL	1	>${workReason(actions.cut.reason)}</p>`)}else part.kind!==
+429	LITERAL	1	?actionRows.push('<p class=
+430	LITERAL	1	>---<\/span>)\s*$/.test(body)?`<section class=
+431	LITERAL	1	?'<p class=
+432	LITERAL	1	;pane.innerHTML=`<header class=
+433	LITERAL	1	>${escapeHtml(folioStation)}</span><h2 class=
+434	LITERAL	1	>${escapeHtml(visual.label)}</h2>${meta?.uid?`<span class=
+435	LITERAL	1	}${hasCondition?`<div class=
+436	LITERAL	1	;hints.push(`RETURN // START ${workWord}`),hints.push(
+437	LITERAL	1	&&actions.onBench)hints.push(`SPACE // CONTINUE ${refitActionWord(selected?.meta||selected?.key)}`);else if(assemblyState.zone===
+438	LITERAL	1	)actions.weld.enabled&&hints.push(`W // ${refitActionWord(selected?.meta||selected?.key)}`),actions.cut.enabled&&hints.push(
+439	LITERAL	1	);else if(assemblyState.zone===
+440	LITERAL	1	}`)}else actions.cutFree.enabled&&hints.push(`X // ${frameCutWord(selected?.meta)}`),actions.repair.enabled&&hints.push(
+441	LITERAL	1	);return`<span><kbd>${escapeHtml(key)}</kbd> ${escapeHtml(label.join(
+442	LITERAL	1	)} / ${String(windowed.total).padStart(2,
+443	LITERAL	1	,passive.innerHTML=`<b>[--]</b> ${escapeHtml(cargoName(entry.item))}<br><span class=
+444	LITERAL	1	,`${mark} ${visual.label}${entry.onBench?
+445	LITERAL	1	);mini.className=`assembly-cargo-mini assembly-tone-${visual.tone}`,mini.setAttribute(
+446	LITERAL	1	),name.innerHTML=`<span class=
+447	LITERAL	1	)}}function canOpenPersonnel(){return!gameOver&&!fatalCascadeMode&&!triumphCascadeMode&&!anatomyMode&&!abyssalActive&&!archiveOpen&&!manualDump.active&&!escapePromptMode&&!activeHarborWork&&!activeRefit?.harbor}function openPersonnel(){if(onboardingBlocksInput())return!1;if(!Personnel||!canOpenPersonnel()||terminalTransitionActive)return!1;if(typeof ContactCamera!==
+448	LITERAL	1	))return!1;if(!canOpenAssembly()||terminalTransitionActive)return!1;if(typeof ContactCamera!==
+449	LITERAL	1	),!0}function closeAssembly({restoreFocus:restoreFocus=!0,immediate:immediate=!1}={}){if(screenMode!==
+450	LITERAL	1	)}function resetAssemblyPresentation(){assemblyCamera.x=0,assemblyCamera.y=0,applyAssemblyCamera(),screenMode=
+451	LITERAL	1	);function defaultAcousticParasite(){return{active:!1,targetType:
+452	LITERAL	1	,entityId:null,ttl:0,strength:0,chatterNextTurn:0}}function clearAcousticParasite(reason){acousticParasite=defaultAcousticParasite(),reason&&addLog(reason)}function canReceiveAcousticParasite(e){return!(!(e&&e.hull>0)||[
+453	LITERAL	1	,5),void addLog(
+454	LITERAL	1	,level:level,flavor:skyEdictKey}:null}function deriveAbyssalCorruption(){if(fatalCascadeMode||fatalCascadeAnimating)return{source:
+455	LITERAL	1	,maskColor:corruptionMaskColor(warrantEl)})}else if(screenMode===
+456	LITERAL	1	);echo&&echo.replaceChildren()}function stopSignalCorruptionLoop({clear:clear=!0}={}){corruptionGeneration++,corruptionRaf!==null&&(cancelAnimationFrame(corruptionRaf),corruptionRaf=null),corruptionSignature=
+457	LITERAL	1	,corruptionPulseIndex=0,corruptionNextPulseAt=0,clear&&clearSignalCorruptionLayers()}function resetSignalCorruptionPresentation(){stopSignalCorruptionLoop({clear:!0}),refreshSignalCorruption(!0)}function playStrikeGlassKnock(){if(typeof Howler===
+458	LITERAL	1	)}else if(source===
+459	LITERAL	1	)}else source===
+460	LITERAL	1	,visible++}else text+=
+461	LITERAL	1	)*5)-2}),trackingCount++)}else if(grammar===
+462	LITERAL	1	)*7)})}else if(grammar===
+463	LITERAL	1	].includes(tileAt(mx,my))&&!entityAt(mx,my)){candidates.push({x:mapRect.x+vx*cw,y:mapRect.y+vy*ch,w:cw,h:ch,fake:!0});break}}}}else if(screenMode===
+464	LITERAL	1	?violetGlow:profile.accent;c.save(),c.font=`600 12px ${CANVAS_FONT_MATRIX}`,c.textBaseline=
+465	LITERAL	1	FIELD-
+466	LITERAL	1	).toUpperCase()} // 血已倾流`),queueAblahshikarNotice(
+467	LITERAL	1	,suppressPartUids:physicallyNotified}),presentation&&(ablLogSlightWeaponSplinterDamage(report),ablLogPlayerPortSideDamage(report),ablLogPlayerStraddle(report,state)),playerDamage>0){playerDamage>=15&&(typeof rc6SparkPasses!==
+468	LITERAL	1	)===PLAYER_ID);lastDamageCause=collided?`${e.name} collision`:e.name+
+469	LITERAL	1	;addLog(openedFire?`${openedFire} // ${side===
+470	LITERAL	2	} BATTERY // ${targetInfo.kind===
+471	LITERAL	1	}${fired} FIRED`:`${side===
+472	LITERAL	1	}${fired} FIRED · 8 SHOTS`),moonStall&&addLog(
+473	LITERAL	1	)?2:0,phase),severity:instrumentSeverity()}}function drawCartoRotatedText(c,text,x,y,angle,{alpha:alpha=.72,size:size=10,align:align=
+474	LITERAL	2	,c.font=`700 ${size}px ${CANVAS_FONT_MATRIX}`,c.textAlign=align,c.textBaseline=
+475	LITERAL	1	,c.restore()}function drawAnchorMarks(c,toScreen,{labels:labels=!0}={}){c.save(),c.lineWidth=.8,c.font=`700 9px ${CANVAS_FONT_MATRIX}`,c.textAlign=
+476	LITERAL	1	&&c.fillText(`[${a.label}]`,p.x,p.y-s-4)}c.restore()}function drawRangeRings(c,center,unitPx){c.save(),c.lineWidth=.7,c.strokeStyle=
+477	LITERAL	1	700 10px ${CANVAS_FONT_MATRIX}
+478	LITERAL	1	700 11px ${CANVAS_FONT_MATRIX}
+479	LITERAL	1	&&ContactDerelict.is(e);function vessel(e){return!!e&&e.hull>0&&!derelict(e)&&![
+480	LITERAL	1	),participantIds.add(String(e.id)),first&&(e.rtEntrySafeUntil=RT.seconds+1.25,delete e.rtIntent,delete productionCombatState.realtimeShips?.[
+481	LITERAL	1	&&ContactDerelict.pending({visibleOnly:!1,range:80})>0}function readiness(){if(!RT.active)return!1;if(field&&field.held+1e-7>=C.EXIT_HOLD&&inExit(self())&&RT.seconds-started>=C.MIN)return!0;if(liveRounds()||pendingSink())return!1;return(phase===
+482	LITERAL	1	),syncUi()}function onExit(){world.salvageMending={spent:0},typeof ContactEcology!==
+483	LITERAL	1	;function passageHtml(){return
+484	LITERAL	1	:`<span class=
+485	LITERAL	1	}</span>`,html=`<span class=
+486	LITERAL	1	);el.className!==cls&&(el.className=cls),el.innerHTML!==html&&(el.innerHTML=html)}function instrumentHtml(){if(!RT.active||!field)return
+487	LITERAL	1	),`<div class=
+488	LITERAL	1	,tx,ty),c.restore(),!0}function bootstrap(){ContactOperational.inspect()?.active&&ContactOperational.finish(),VesselForm.assignFleet(entities,
+489	LITERAL	1	,pending=null,offer=null,warning=null,marks.clear(),participantIds.clear(),lastTurn=-1,aftermath=null,field=null,groupIndexEntities=null,groupScanAt=-999,groupIndex.clear(),memberIndex.clear(),refreshPassage(),syncUi()}function inputAllowed(){return!([
+490	LITERAL	1	;function hide(){surface.style.display=hud.style.display=
+491	LITERAL	1	}function fail(e){failed=!0,history=!1,hide(),metrics.error=String(e?.message||e)}function initialize(){if(gl)return!0;if(failed)return!1;try{if(gl=surface.getContext(
+492	LITERAL	1	   ╲_  V  _╱
+493	LITERAL	1	,releasedAt:0},state.fireCommit=null,state.lastReleasedLay=null,state.dischargeReject=null,state.layAbort=null,state.interruptHalt={kind:null,until:0,at:0,detail:null},state.interruptLayStatus=null,state.ramThreatSeen={},state.layEpoch++,state.layLastPaintAt=0,state.layAuthTick=null,state.layVisualAperture=null,state.layVisualFromAperture=null,state.layVisualToAperture=null,state.layVisualCenter=null,state.layVisualFromCenter=null,state.layVisualToCenter=null,state.layVisualStart=0,state.layVisualUntil=0,state.layEventSeenId=0,state.layShockUntil=0,state.layReadyFlashUntil=0,state.layFrame&&typeof cancelAnimationFrame===
+494	LITERAL	1	&&cancelAnimationFrame(state.layFrame),state.layFrame=0,state.trails={},state.trailSig={},state.rangeHistory={},state.terrainEdgeTurn=null,state.terrainEdgeRevision=-1,state.terrainEdges=[],state.signalHistory=[],state.signalTargetId=null,state.signalShock={targetId:null,until:0,strength:0},state.sanguisHistory=[],state.sanguisLastSampleAt=0,state.sanguisModel={amp:.18,baseline:0,phase:0,phaseRate:.46,spike:0,dropout:0},state.sweepPing={},state.instrumentSample=0,state.instrumentLastSampleAt=0,state.helmCue=null,state.helmCueUntil=0,state.controlFault=null,state.controlFaultUntil=0,state.observedPose={},state.observedMass={},state.contactMemory={},state.targetHoldId=null,state.targetHoldUntil=0,state.physickShock={sanguis:0,choler:0,phlegm:0,melancholia:0,until:0},state.melancholiaNeedleDeg=null,state.melancholiaNeedleVel=0,state.melancholiaNeedleAt=0,state.vectorStemUntil=0,state.vectorStemLastSpeed=null,state.vectorStemLastHeading=null,state.motionEpoch++,state.sensorEpoch++,state.fxEpoch++,state.instrumentEpoch++,state.motionFrame&&typeof cancelAnimationFrame===
+495	LITERAL	1	&&cancelAnimationFrame(state.motionFrame),state.sensorFrame&&typeof cancelAnimationFrame===
+496	LITERAL	1	&&cancelAnimationFrame(state.sensorFrame),state.fxFrame&&typeof cancelAnimationFrame===
+497	LITERAL	1	&&cancelAnimationFrame(state.fxFrame),state.instrumentFrame&&typeof cancelAnimationFrame===
+498	LITERAL	1	):reload.active?`RELOAD // ${reload.phase}`:lay.lastStatus||
+499	LITERAL	1	&&cancelAnimationFrame(state.layFrame),state.layFrame=0,state.layLastPaintAt=0}function ensureBatteryLayAnimation(){state.active&&ensureSensorAnimation()}function beginBatteryLay(side){if(!state.active||!isUsable())return{active:!1,status:
+500	LITERAL	1	}function selectAmmo(type){if(type=String(type||
+501	LITERAL	1	,releasedAt:nowMs()},state.interruptLayStatus=null,state.layAuthTick=null,state.layVisualAperture=null,state.layVisualCenter=null,stopBatteryLayAnimation(),state.active&&(drawTacticalLayer(nowMs(),state.lastSnapshot),syncUi()),old}function releaseBatteryLay(side){if(side=side===
+502	LITERAL	1	&&addLog(`${side.toUpperCase()} 炮列 // 瞄准中止`)),state.batteryLay={side:null,targetId:null,startedAt:0,startedTick:0,lastValid:!1,lastStatus:fire?q.status:
+503	LITERAL	1	,c.globalAlpha=f.alpha??.55,c.drawImage(sp.cv,x-h*big,y-h*big,h*2*big,h*2*big)}else c.drawImage(sp.cv,x-h,y-h),hot&&(c.globalCompositeOperation=
+504	LITERAL	1	}function glyphColor(key,glyph){if(key.startsWith(
+505	LITERAL	1	}}}function v84BehindCity(c,now,painter,composite=
+506	LITERAL	1	LIGHT-
+507	LITERAL	1	700 ${m.fontPx}px ${CANVAS_FONT_MATRIX}
+508	LITERAL	1	,center.x,center.y));c.restore()}function v672AtlasKey(kind=
+509	LITERAL	1	);d.visualFault=`${name}: ${msg}`.slice(0,220);try{console.warn(
+510	LITERAL	1	,center.x,center.y),c.shadowBlur=0;else if(tt===
+511	LITERAL	1	,center.x,center.y),c.shadowBlur=0;else isLargeDerelictTile(tt)&&(state.zoomIndex>=2&&near?drawLogicalArt(c,
+512	LITERAL	2	+q.id===ship.id);if(rec.destroyed||rec.stale||ContactDerelict.is(ship)||ContactDerelict.is(e)||!ContactVesselIdentity.biological(e)||typeof FleetForms!==
+513	LITERAL	1	,c.drawImage(target.buffer.canvas,0,0,target.size,target.size,target.x,target.y,target.size,target.size),c.restore()),typeof FireLight!==
+514	LITERAL	1	,drawLogicalArt(c,key,p,rot,alpha,cp,self?null:ink),void c.restore();drawLogicalArt(c,key,{x:p.x+1.4,y:p.y+1.4},rot,alpha*.26,cp,self?
+515	LITERAL	2	,c.font=`700 8px ${CANVAS_FONT_MATRIX}`,c.textAlign=
+516	LITERAL	1	${displayReason(q.reason,null,snap)} // DISCHARGE
+517	LITERAL	1	700 8px ${CANVAS_FONT_MATRIX}
+518	LITERAL	1	}function contactHullStamp(rec){if(rec.stale||rec.stage<ChainwaterCartography.STAGE.CLASS)return'<span class=
+519	LITERAL	1	>◌</span>';if(isKavverContact(rec.meta))return'<svg class=
+520	LITERAL	5	><g fill=
+521	LITERAL	1	},d=paths[kind]||paths.RAIDER;return`<svg class=
+522	LITERAL	1	).replace(/^Fourth Free\b/i,
+523	LITERAL	1	).replace(/^Men of the Vane\b/i,
+524	LITERAL	1	).replace(/^Sullen Cord\b/i,
+525	LITERAL	1	).replace(/^Brass Limb\b/i,
+526	LITERAL	1	);return`<section class=
+527	LITERAL	1	}</b><span class=
+528	LITERAL	3	}</span></div><div class=
+529	LITERAL	1	rt-gun-dot ${cls}
+530	LITERAL	1	${escapeHtml(w.partUid)} · ${ok?left?(left*RT.TURN/(e2?1:4.5)).toFixed(1)+
+531	LITERAL	1	}).join("")||'<i class="rt-gun-dot broken"></i>';return
+532	LITERAL	1	rt-keel-help rt-helm3${craftHelmClass()}
+533	LITERAL	1	,selected=String(rec.ship.id)===String(target?.ship.id);return`<button type=
+534	LITERAL	1	<div class="rt-no-returns">无接触回波</div>
+535	LITERAL	1	 · CH ${RT.worldStream.lastChunkKey||"—"} · LIVE ${RT.worldStream.loadedKeys?.size||0} · CACHE ${RT.worldStream.chunks?.size||0}
+536	LITERAL	1	,c.globalAlpha=drop?.46:.92,c.drawImage(image,-288*factor,-288*factor,576*factor,576*factor),c.restore(),typeof GlobalLight!==
+537	LITERAL	1	&&RT.worldStream&&rtWorldDrawSensorPhantoms(c,cameraCenter(),currentScale(),now),drawSweepTargetBloom(c,snap,now),drawSweepPings(c,snap,now),!0}function ensureSensorAnimation(){if(state.sensorFrame||!state.active||typeof requestAnimationFrame!==
+538	LITERAL	1	,err),rtDrawFaultOverlay()}finally{epoch===state.sensorEpoch&&state.active&&(state.sensorFrame=requestAnimationFrame(step))}};state.sensorFrame=requestAnimationFrame(step)}function terrainEdgeKind(tt){if(tt===
+539	LITERAL	1	,c.font=`700 10px ${CANVAS_FONT_MATRIX}`,c.textBaseline=
+540	LITERAL	1	,c.font=`700 6px ${CANVAS_FONT_MATRIX}`,c.textAlign=
+541	LITERAL	1	,c.font=`700 7px ${CANVAS_FONT_MATRIX}`,c.textAlign=
+542	LITERAL	1	}${phys.melancholia.bias.toFixed(2)}`,box.x+8,box.y+box.h-14,{alpha:.8,size:10})}function drawPhlegmPanel(c,box,phys,now){physickPanelTitle(c,
+543	LITERAL	1	]),PHYSICK_QUERY=new Set([
+544	LITERAL	1	),typeof setTimeout===
+545	LITERAL	1	,typeof drawC33RadialGlow===
+546	LITERAL	1	}`,head=data.orderStatus?`${valid}/${total} · ${escapeHtml(data.orderStatus)}`:mixed?`${valid}/${total} READY · ${workLabel}`:reload.active?`RELOAD // ${workLabel}`:`${valid}/${total} ${escapeHtml(status)}`,reloadHtml=reload.active?`<div class=
+547	LITERAL	2	;return`<div class=
+548	LITERAL	1	><span>${hotkey} // ${title}</span><b class=
+549	LITERAL	1	><span>${escapeHtml(r.uid)}</span><b class=
+550	LITERAL	1	)||`<div class=
+551	LITERAL	1	><span>—</span><b class=
+552	LITERAL	1	>${escapeHtml(data.status)}</b></div>`;return`<div class=
+553	LITERAL	1	,rej?.weaponUid||null,snap)}`;return`<div class=
+554	LITERAL	1	}`):a.stateAfter===CombatGeometry.CELL_STATE.CLEARED&&lines.push(`CLEARED // ${a.partUid||
+555	LITERAL	1	FUNGUS-BLOSSOM-SKULL
+556	LITERAL	1	IRON-DUST-EMPHYSEMA
+557	LITERAL	1	GEAR-TRACK-SCAR
+558	LITERAL	1	RIVET-PUNCHED-EARDRUM
+559	LITERAL	1	CINDER-CLOT-EYE
+560	LITERAL	1	MERCURY-TREMOR-WRIST
+561	LITERAL	1	BRINE-BLOAT-LIVER
+562	LITERAL	1	SEWING-NEEDLE-VOICE
+563	LITERAL	1	GANGRENOUS-GROIN
+564	LITERAL	1	LEAKING-SPHINCTER
+565	LITERAL	1	TAPEWORM-INCUBATOR
+566	LITERAL	1	BOWEL-HERNIA
+567	LITERAL	1	BARNACLE-CROTCH
+568	LITERAL	1	EYE-SOCKET-FUNGUS
+569	LITERAL	1	CASTRATED-BY-GEARS
+570	LITERAL	1	PUS-WEEPER
+571	LITERAL	1	ROTTING-WOMB
+572	LITERAL	1	OPEN-GUT-WOUND
+573	LITERAL	1	PARASITE-TWIN
+574	LITERAL	1	MAGGOT-HOLE
+575	LITERAL	1	AUTO-CANNIBAL
+576	LITERAL	1	CORPSE-FONDLER
+577	LITERAL	1	BEAST-COPULATOR
+578	LITERAL	1	FURNACE-MASOCHIST
+579	LITERAL	1	SCAB-EATER
+580	LITERAL	1	INCEST-MUTANT
+581	LITERAL	1	BLOOD-COUGHER
+582	LITERAL	1	SKIN-PEELER
+583	LITERAL	1	STITCHED-LIPS
+584	LITERAL	1	FLESH-FLUTE
+585	LITERAL	1	INCOMPLETE-FINGERS
+586	LITERAL	1	SKULL-FRACTURE
+587	LITERAL	1	RUST-VEINED
+588	LITERAL	1	BOILED-ALIVE
+589	LITERAL	1	GUANO-COATED
+590	LITERAL	1	MOUTH-STRIPPED
+591	LITERAL	1	KAVVER-PECKED
+592	LITERAL	1	)}function loseCrew(cause=
+593	LITERAL	1	}function rc6HostAlive(host){if(host===
+594	LITERAL	1	||(yield String(impact.targetId));!result.firstImpact?.targetId||result.firstImpact.entityType&&result.firstImpact.entityType!==
+595	LITERAL	1	||(yield String(event.targetId))}function rc6NoteChartHits(report){if(RT.active||screenMode!==
+596	LITERAL	1	+(typeof CANVAS_FONT_MATRIX===
+597	LITERAL	1	)))}function rc6EcoHash(e,k){return(typeof rtWorldHash32===
+598	LITERAL	1	||typeof closePersonnel!==
+599	LITERAL	1	,redbrine:`Red brine drags ${hand} through the scupper line. Crew -1.`,underwharf:`The under-wharf gate admits ${hand}. Crew -1.`,refit:
+600	LITERAL	1	,toxic:`Toxic line-fog gets under ${hand}'s scarf. Crew -1.`,boiler:`The Heretic Mud-Boiler scalds ${hand} down to bone in brown steam. Crew -1.`,save:
+601	LITERAL	1	<span class="warn">${names.map(escapeHtml).join(" · ")}</span><br>
+602	LITERAL	1	)+`<span class=
+603	LITERAL	1	),n}function craftDefs(){return{qanat:{skill:
+604	LITERAL	1	)}function craftTick(){if(gameOver)return;portHere()!==
+605	LITERAL	1	)return!1;if(harborHourglassActive()||harborWorkBusy())return!1;if(world.ashoreEntered)return!1;if(!dastgerdEdictSatisfied())return!1;return!!harborAcceptsMooring()}function dastgerdAshoreCounter(){return
+606	LITERAL	2	)&&typeof fetch===
+607	LITERAL	1	});if(res&&res.status===405&&(res=await fetch(url,{method:
+608	LITERAL	1	&&localStorage!==gameStorage&&localStorage.removeItem(ASHORE_SAVE_KEY)}catch(_e){}}function writeAshoreSaveSnapshot(snap){if(!snap||typeof snap!==
+609	LITERAL	1	?{active:!!RT.active,paused:!!RT.paused}:null,typeof RT!==
+610	LITERAL	1	&&(RT.paused=!0,RT.keys={},RT.lastAt=0,RT.accumulator=0),globalThis.__CONTACT_HELD_INPUT__?.clearAll?.({centerRudder:!1});try{ContactE2?.clearPointer?.()}catch(_e){}if(typeof document!==
+611	LITERAL	1	);for(const[el,val]of ashoreInertBefore)try{el.inert=val}catch(_e){}}ashoreInertBefore=[],typeof RT!==
+612	LITERAL	1	)continue;if(typeof entityAt===
+613	LITERAL	1	&&(typeof entityAt!==
+614	LITERAL	1	,world.ashoreOutcome={kind:kind,via:via,at:turn},recordNonWinEnding();try{await(globalThis.MooringMarks?.whenIdle?.())}catch(_e){}try{await(globalThis.VoyageAutosave?.settle?.())}catch(_e){}await stopAshoreHostAudio(180),sendAshoreHostMessage({narrAshoreHost:
+615	LITERAL	1	&&(ship=snapShip),snapCause!==null&&typeof lastDamageCause!==
+616	LITERAL	1	,new Error(
+617	LITERAL	1	}),clearAshoreSaveSnapshot(),thawSeaFromAshore(!0),autosaveVoyage(),render(),{bucket:1,kind:kind,via:via,persisted:!0}}function abortAshoreUnavailable(token){if(token!==ashoreOpenToken)return;thawSeaFromAshore(!0),world.ashoreEntered=!1,persistAshoreVoyageSync(),autosaveVoyage(),addLog(
+618	LITERAL	1	,ashoreOnKey,!0),!0}function enterDastgerdAshore(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+619	LITERAL	1	,clearAshoreSaveSnapshot(),persistAshoreVoyageSync(),openAshoreOverlay({resume:!1}),!0}function resumeAshoreOverlay(){if(!ENABLE_1_0_GATES||world.ashoreEntered!==
+620	LITERAL	1	}function craftNight(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+621	LITERAL	1	&&setTile(n.x,n.y,n.rtNestWater),!1})}}function spawn(x,y,{radius:radius=3,ambient:ambient=!1,name:name=
+622	LITERAL	1	&&(cost+=1)),cost}function applySkyMapEdict(){if(isSky(
+623	LITERAL	1	)}function addSkyWrecks(){if(!isSky(
+624	LITERAL	1	>${escapeHtml(e.name)}</span><br><span class=
+625	LITERAL	1	))}}function verdigrisEntity(e){if(!e||e.hull<=0)return;if(e.faction===
+626	LITERAL	1	;if(v.cleared)return'<br>铜绿汗：<span class=
+627	LITERAL	1	>已平息</span>';return`<br>铜绿汗：<span class=
+628	LITERAL	1	>第 ${v.phase} 程</span> · 净化 <span class=
+629	LITERAL	1	>${v.purge}</span>/12 · 疮口 <span class=
+630	LITERAL	1	;if(v.cutBerth)return'<br>朱红泊位：<span class=
+631	LITERAL	1	>已破泊位</span>';if(v.redGapBought&&!v.active)return'<br>朱红泊位：<span class=
+632	LITERAL	1	>红灯</span> · L <span class=
+633	LITERAL	1	>${v.lampsLeft||0}</span> · O <span class=
+634	LITERAL	1	>${v.chainsLeft||0}</span> · 废船 <span class=
+635	LITERAL	1	>${v.hulksLeft||0}</span> · 撞击 <span class=
+636	LITERAL	1	>${v.rams||0}</span>${v.gapTurns>0?` · 缺口 <span class=
+637	LITERAL	1	>${v.gapTurns}</span>`:v.gapPaid>0?` · 废料 <span class=
+638	LITERAL	1	 FEASTING","BLOOD FOR THE BREAD","SAINTS COMING LATE.","SAINTS COMING LATE.","HEADS FOR THE SORROW","TAILS FOR THE MARK","CROWNS FOR THE LOST ONES","CROWNS FOR THE DARK","LEFT HAND, RIGHT HAND","CIRCLE AND KNOCK","RED ON YOUR CHEEK","WE
+639	LITERAL	1	];function addLitany(text,x=player.x,y=player.y,tone=
+640	LITERAL	1	).toUpperCase(),x:x,y:y,tone:tone,ttl:ttl,age:0,dx:.018*(rnd()-.5),dy:-.018-rnd()*.016}),floatingLitany=floatingLitany.slice(-18)}function litanyBurst(lines,x=player.x,y=player.y,tone=
+641	LITERAL	1	,12)}function murderSetLure(x=player.x,y=player.y,power=5,label=
+642	LITERAL	1	s middle for FIRE to crack the shell from inside.","The Mud-Boiler
+643	LITERAL	1	s middle. Crack 
+644	LITERAL	1	;if(m.cleared)return'<br>以吾之名行戮：<span class=
+645	LITERAL	1	>已陨落</span>';if(!m.active)return`<br>以吾之名行戮：<span class=
+646	LITERAL	1	+(m.slaughterStain||0)}</span>`;return`<br>以吾之名行戮：<span class=
+647	LITERAL	1	>第 ${m.phase} 程</span> · 污痕 <span class=
+648	LITERAL	1	>${m.slaughterStain||0}</span>${m.trench?' · 海沟 <span class=
+649	LITERAL	1	)}};function triggerKavverFury(source,label=
+650	LITERAL	1	,foldAnomaly:!0})}function installFoldKeel(){foldKeel=!0,foldStride=0,instrumentFault={},faultGauge([
+651	LITERAL	1	)}function redBrineAt(x,y,age=5){inBounds(x,y)&&isSeaPassable(x,y)&&addHazard(x,y,
+652	LITERAL	1	,age)}function ruptureLivingFort(f){if(!f||f.ruptured)return;f.ruptured=!0,f.state=
+653	LITERAL	1	}function skyRefitSpark(){if(!isSky(
+654	LITERAL	1	)?1:2)}function crushHull(e){deedNoteOwnMedicine(
+655	LITERAL	1	),addLog(`被系索绊住，我们庞大的船体绕着 ${a.name} 猛然打转。索具 -${loss}。`)}function makeSludge(x,y,age=5){if(!inBounds(x,y)||!isSeaPassable(x,y))return!1;tileAt(x,y)===
+656	LITERAL	1	)}function redBrinePlayer(){faultGauge([
+657	LITERAL	2	),void render();killCrewLog(
+658	LITERAL	1	,port:port}})}function outlawRigTrade(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+659	LITERAL	1	,port:port}})}function outlawHullTrade(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+660	LITERAL	1	,port:port}})}function enterAbyssalEvent(site,opts={}){screenMode===
+661	LITERAL	1	;case 2:return
+662	LITERAL	1	;case 3:return
+663	LITERAL	1	;case 4:return
+664	LITERAL	1	;case 5:return
+665	LITERAL	1	);term.innerHTML=`<div id=
+666	LITERAL	1	>\n    <div class=
+667	LITERAL	1	>${escapeHtml(garble)}</div>\n    <div class=
+668	LITERAL	1	>${escapeHtml(data.log)}</div>\n    <div class=
+669	LITERAL	1	>${optsHtml}</div>\n    <div class=
+670	LITERAL	1	>${escapeHtml(abyssalBuffer)}<span class=
+671	LITERAL	1	);box&&abyssalActive&&!abyssalTransitioning?box.innerText=abyssalGarble(abyssalPhase):abyssalActive&&!abyssalTransitioning||(clearInterval(abyssalGarbleTimer),abyssalGarbleTimer=null)},220))}function shatterAbyssalTerminal(){abyssalGarbleTimer&&(clearInterval(abyssalGarbleTimer),abyssalGarbleTimer=null),abyssalActive=!1,abyssalBuffer=
+672	LITERAL	1	,void renderAbyssalTerminal();if(matched.cmd===
+673	LITERAL	1	,priority:68,ttl:20,once:!0}};function blankDossier(){return{title:
+674	LITERAL	1	<div class="dtitle">${escapeHtml(d.title)}</div><div class="dtext">${escapeHtml(d.body)}</div><div class="doverride">${escapeHtml(d.override)}</div>${ContactEncounter.passageHtml()}
+675	LITERAL	1	);throw e.name=
+676	LITERAL	1	?cloneState(raw.pactFleshPending):null,blackSunPending:raw.blackSunPending&&typeof raw.blackSunPending===
+677	LITERAL	1	)&&isPartInstance(item)&&new Set(deedWearTraces(item)).size>3&&unlockDeed(
+678	LITERAL	1	)}function deedNoteMoonConsequence(kind=
+679	LITERAL	1	);return!1}function deedNoteTidesConsequence(kind=
+680	LITERAL	1	);return!1}function deedNoteStarsConsequence(kind=
+681	LITERAL	1	);return!1}function deedNoteSaintFloodPrevented(source=
+682	LITERAL	1	)}function deedCheckWorldState(){deedCheckInventorySets(),deedCheckPactAftermath(),Personnel?.deedBunkingEligible?.()&&unlockDeed(
+683	LITERAL	1	}: “${escapeHtml(item.text)}”</div>`,positionCrewVoxPopup(),el.classList.add(
+684	LITERAL	1	${id}: source not installed ${v.sourceId}
+685	LITERAL	1	${id}/${v.sourceId}: unknown token ${token}
+686	LITERAL	1	${id}/${v.sourceId}: subject ${f.subject} absent
+687	LITERAL	1	${id}/${v.sourceId}: forbidden status label
+688	LITERAL	1	${id}/${v.sourceId}: banned punctuation
+689	LITERAL	1	?7200:5900}function ablNoticeBuildBody(el,family,variant,args,item){el.textContent=
+690	LITERAL	1	})}function ablWeaponFailureTags(){return[
+691	LITERAL	1	]}function ablCoreComponentLossTags(key){if(key===
+692	LITERAL	1	),popInquestSlip(d.name,d.desc),renderDeedArchive(),!0}function popInquestSlip(title,desc){inquestQueue.push({title:title,desc:desc}),inquestActive||renderNextInquest()}typeof window!==
+693	LITERAL	1	>${escapeHtml(slip.title)}</div><div class=
+694	LITERAL	1	&&!u)continue;if((d.hidden||d.waxUnbroken)&&!u){shelfHtml+='<div class=
+695	LITERAL	1	>[ ]</span><span class=
+696	LITERAL	1	>[火漆未破]</span></div>';continue}shelfHtml+=`<div class=
+697	LITERAL	2	}</span><span class=
+698	LITERAL	1	>${escapeHtml(d.name)}</span>${u?`<div class=
+699	LITERAL	1	>${deedTextHtml(d.desc)}</div>`:'<div class=
+700	LITERAL	1	))}function tickGhostWax(){if(!isSky(
+701	LITERAL	1	),deedRun.ghost_wax=null,deedRun.ghost_wax_done=!0)}function payCutLineCost(source=
+702	LITERAL	1	),!1}function tickDeedRun(){tickGhostWax(),isSky(
+703	LITERAL	1	),deedRun.ownSteamEnd&&turn>deedRun.ownSteamEnd&&(deedRun.ownSteamEnd=0)}function noteFurnaceWait(){hazardAt(player.x,player.y,
+704	LITERAL	1	)?1.6:1}function registerFloodStress(source=
+705	LITERAL	1	)}function registerLineStress(source=
+706	LITERAL	1	)}function trackStructuralScars(){player.heat>=90?scarCounters.boilerOverheat=(scarCounters.boilerOverheat||0)+1:scarCounters.boilerOverheat=0,scarCounters.boilerOverheat>=3&&addStructuralScar(
+707	LITERAL	1	>${escapeHtml(structuralScarDefs[k]?.tag||k)}</span> ${escapeHtml(structuralScarDefs[k]?.desc||
+708	LITERAL	3	):'<span class=
+709	LITERAL	1	+fi.weaponUid),1,fi.weaponUid||fi.partUid)}}function partTravelR25(distance,receipt){if(!(distance>0))return;operationalPartUsesR25(
+710	LITERAL	2	)}else if(key===
+711	LITERAL	2	);else if(key===
+712	LITERAL	1	})}function finishAshWritSalvage(s){maybeFindOblationScroll(s),hold.push({key:
+713	LITERAL	1	}),rnd()<.05&&installFoldKeel()}function placeLegacyWreck(){if(!legacyWreck)return;legacyWreck.legacy=!0,legacyWreck.hazard=legacyWreck.hazard||
+714	LITERAL	1	),spawnBlastGraveyard(legacyWreck),saveJSON(LEGACY_KEY,legacyWreck)}function deathLegacyFromCause(cause){if(cause=String(cause||
+715	LITERAL	1	+legacyLootSummary(legacy?.loot),glassStamp:turn}}function renderDeathWarrant(r,open=!1){if(!r)return
+716	LITERAL	1	>Uninstalled salvage aboard: '+r.loose.map(escapeHtml).join(
+717	LITERAL	1	).replace(/^Inheritance: /,
+718	LITERAL	1	);return`<details ${open?
+719	LITERAL	1	}><summary><b>${escapeHtml(r.title)}</b></summary><p><b class=
+720	LITERAL	1	>${escapeHtml(r.zone)} (${r.x}, ${r.y})</span><br><b class=
+721	LITERAL	1	>荒唐之因</b><br>&gt; ${escapeHtml(r.cause)}</p><p><b class=
+722	LITERAL	1	>热态</b> &gt; ${escapeHtml(r.thermo)}</p><p><b class=
+723	LITERAL	1	>末次泊地</b> &gt; ${escapeHtml(r.harborEdict||
+724	LITERAL	2	}<p><b class=
+725	LITERAL	1	>秃鹫之份</b> &gt; ${escapeHtml(legacyText)}<br><span class=
+726	LITERAL	1	),dleg&&addLog(`留下一星半点物件，给下一位命苦的后来者：${deathLegacyDefs[dleg].name}。`)}function findAdjacentLegacyWreck(){if(!legacyWreck||tileAt(legacyWreck.x,legacyWreck.y)!==
+727	LITERAL	1	),removeJSON(LEGACY_KEY),void(legacyWreck=null);stripped&&saveJSON(LEGACY_KEY,legacyWreck)}function legacyWreckTick(){if(!legacyWreck||tileAt(legacyWreck.x,legacyWreck.y)!==
+728	LITERAL	1	),removeJSON(LEGACY_KEY),legacyWreck=null,activeSalvage=null}function quayBoardPort(port){return{D:{name:
+729	LITERAL	1	>Our five rides on the '+t.name+
+730	LITERAL	1	>Take a look at that scrawl! The '+e.name+
+731	LITERAL	1	;return'<button onclick=
+732	LITERAL	1	>Wager five the '+e.name+
+733	LITERAL	1	)}function depositRegister(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+734	LITERAL	1	),void render();player.scrap-=5,startHarborWork(
+735	LITERAL	1	,1,{amount:5,port:port,mark:mark.id,name:mark.name,pay:5*quayBoardOdds(mark,port)})}function throwRegisterIntoSea(){if(crewCrisisGate(
+736	LITERAL	1	),HandFrameCursor.reload(450)}function newCaptain(){try{gameStorage.setItem(BOOT_REBOOT_KEY,
+737	LITERAL	1	,slot:slot,item:item};for(const[mount,item]of Object.entries(state.frameMounts||{}))if(isPartInstance(item)&&item.uid===uid)return{kind:
+738	LITERAL	1	}function etchMooringRegister(){if(crewCrisisGate(
+739	LITERAL	1	),void render();player.hull<=1&&player.scrap<=0&&unlockDeed(
+740	LITERAL	1	)}function ashLocksFormalService(){return!(!ashInterdictActive||portHere()!==
+741	LITERAL	1	)}function payAshToll(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+742	LITERAL	1	),void render();if(portHere()!==
+743	LITERAL	1	),void render();player.scrap-=n,startHarborWork(
+744	LITERAL	1	,1,{amount:n})}function submitAshEvidence(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+745	LITERAL	1	),void render();if(!ashInterdictActive||portHere()!==
+746	LITERAL	1	),void render();hold.splice(idx,1),startHarborWork(
+747	LITERAL	1	,2,{})}function clearAshInterdict(source){ashInterdictActive=!1,world.ashInterdictActive=!1,ashInterdict=null,ashPaid=0,addLog(
+748	LITERAL	1	,cooldown:8,aware:!1,chummed:0})}}function init(savedRun){if(globalThis.__mooringRestoredId=null,globalThis.MooringMarks?.beginVoyage(),runSubtitle=null,typeof ChainwaterCartography!==
+749	LITERAL	1	),renderAbyssalTerminal()}else render();if(ENABLE_1_0_GATES&&world.ashoreEntered===
+750	LITERAL	1	),skyEdict()&&addLog(skyEdict().edict),addLog(`${currentTrouble.title}.`),savedHandActive&&addLog(`真是讨人喜欢！船员 +1，恩典 +${savedHandActive.braceGrace||1}。`),ashInterdictActive&&addLog(
+751	LITERAL	1	),SeaTraffic.graph(!0),placeOuterHarborCutter(site,reach),!0}function addHarborFuelWrecks(){placeHarborFuelWreck(20,20,8101),placeHarborFuelWreck(24,16,8102)}function finishEarlyFuelSalvage(s){craftWitness(
+752	LITERAL	1	}}function chainwaterGenerateCity(){if(typeof ChainwaterCity===
+753	LITERAL	1	||!ChainwaterCity.active||ChainwaterCity.openWater(x,y,2)}function chainwaterFinalizeCity(){if(typeof ChainwaterCity===
+754	LITERAL	1	CV-
+755	LITERAL	2	TG-
+756	LITERAL	1	s guesswork... Spark a fuse in that smog and you risk igniting the surrounding fumes. Sound travels strangely under the Discordia weather, echoing for leagues. A captain running noisy in those conditions will draw predator almost immediately.","A jammed cannon will not fire at all. Letting the crew tinker with it during regular shifts takes ages, while waiting idle at port offers zero benefit. You
+757	LITERAL	1	s Skull-Seal, however, those parasites waive the toll entirely. Even so, etching your name upon the official roster costs five scrap regardless of whether you flash that glorious seal or wave your bare hands.","Hiring a fresh meatsack costs three bundles of iron and three hourglasses of waiting around the docks. Vermilion lanterns, cinder seals, or slack anchor chains can easily scare a prospective recruit away, but the Dastgerd seal bypasses every last obstacle, sweeps nonsense aside—plus keeps your scrap. Of course, if your hammocks overflow with snoring bodies, you cannot squeeze another soul aboard no matter how much metal you offer.","Captain
+758	LITERAL	1	).replace(/Tackle holds on the % wreck/g,
+759	LITERAL	1	)}function addLog(s){if(s=watchSlateWording(s),typeof RT!==
+760	LITERAL	1	&&RT.active&&typeof ContactCamera!==
+761	LITERAL	1	&&ContactCamera.isActive?.()&&/(\bfires( and hits)?\.?$|threw volley to the wind|^ship damaged port side|^slight damage by splinters)/i.test(String(s||
+762	LITERAL	1	),/sighted|\bfires\b|shooting at us|brace yourselves|damaged|\bhits\b|boarding|ambush|\bmarked\b|painted our silhouette|part failed|failed us|\bflood|breach|fire aboard|raider contact|\bprepare\b|hull -|volley|perish|\bdies\b|\bdied\b|\bdead\b|killed|the sea took|crew -\d|drown|casualt/i.test(t))return
+763	LITERAL	1	;if(/\+\d|^acquired:|aboard \u00b7|fish out of the gore|brings up|bob up|siphon hose|locker opens|winch recovered|dredged/i.test(t))return
+764	LITERAL	1	),store=/^\[ (ACQUIRED:|RATIONS \+)/.test(raw),text=store?raw.replace(/^\[\s*/,
+765	LITERAL	1	:watchSlateKind(text);return`<div class=
+766	LITERAL	1	>•</span> ${watchSlateKeys(escapeHtml(text))}</div>`}).join(
+767	LITERAL	1	&&harborSealed&&!sealAtDastgerd()}function portStoreBlockedByChains(){if(portHere()!==
+768	LITERAL	1	}function defaultHarborTemperState(){return{port:null,clock:4,repairTaxTTL:0,fuelBlockTTL:0,restraintBreakTTL:0,lastZone:null,rumorRemaining:null,rumorNextTurn:0}}function defaultHarborVoiceState(){return{type:
+769	LITERAL	1	)return!1;return!(harborTemperState.port===portHere()&&harborTemperState.restraintBreakTTL>0)}function harborTemperHtml(){if(portHere()!==
+770	LITERAL	1	>BERTH TEMPER ${
+771	LITERAL	1	.repeat(n)}</div>`}function harborVoiceVisible(){if(!harborVoiceState||harborVoiceState.ttl<=0)return!1;if(harborVoiceState.scope.startsWith(
+772	LITERAL	1	);el.hidden=!1,el.className=harborVoiceState.type,el.innerHTML=`<span class=
+773	LITERAL	1	):tiles[t]?.port&&addLog(`“阿布拉之猎”驶入 ${placeNames[t]}。`):(scarCounters.reefTrauma=(scarCounters.reefTrauma||0)+1,damagePlayer(4+rndi(6),
+774	LITERAL	1	,resolveContactMicroResult(ProductionCombat.stepContactTick())}function doContactMicroLay(side){if(gameOver)return!1;side=side===
+775	LITERAL	1	&&canvas.focus(),!!r.fired}function doAction(kind){if(onboardingBlocksInput())return!1;if(gameOver||triumphCascadeMode||archiveOpen||abyssalActive||manualOpen||warrantOpen)return;if(kind!==
+776	LITERAL	1	),void render();if(activeHarborWork&&kind!==
+777	LITERAL	1	),void render();if(kind===
+778	LITERAL	1	].includes(kind),dirIndex={north:0,east:1,south:2,west:3}[kind],beforePartial=partial?{x:player.x,y:player.y,dir:player.dir,held:(typeof clampHeldEnemies===
+779	LITERAL	1	);if(q.completed){applyContactCompletionMoveConsequences(beforePartial,null),contactTimeZoomWorldFold=!0;try{afterAction()}finally{contactTimeZoomWorldFold=!1}ProductionCombat.finalizeStrategicContactSession()}}else waitAction(),afterAction();return}savedHandActive.braceGrace--,actionStall=0,addLog(
+780	LITERAL	1	)}}function bindWithCorpus(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+781	LITERAL	1	):tiles[t].port&&addLog(`“阿布拉之猎”驶入 ${placeNames[t]}。`):(scarCounters.reefTrauma=(scarCounters.reefTrauma||0)+1,damagePlayer(4+rndi(6),
+782	LITERAL	1	;return` · 口粮： <span class=
+783	LITERAL	1	&&!/pilot|book/.test(k)});if(player.scrap>=DISTRESS.scrap)player.scrap-=DISTRESS.scrap,stamp=`Scrap -${DISTRESS.scrap}.`;else if(player.rope>0)player.rope--,stamp=
+784	LITERAL	1	);else if(!sound&&player.scrap>0)player.scrap--,addLog(
+785	LITERAL	1	);else if(!sound&&player.crew>1&&turn-(world.lastKindling??-99)>=8)world.lastKindling=turn,killCrewLog(
+786	LITERAL	1	))}}function collideWith(e){if(e.faction===
+787	LITERAL	2	,6),void addLog(
+788	LITERAL	1	),addHeat(9),void sinkEntity(e,!0,
+789	LITERAL	1	,5),addLog(`结结实实击中 ${e.name}。这一击够他受 ${dmg} 的苦头了。`),acousticParasite.active&&acousticParasite.targetType===
+790	LITERAL	1	})}function timedWorkExposure(kind,work){if(!work)return{heat:0,noise:0};if(kind===
+791	LITERAL	1	?.42:.28}function buildWreckSurvivors(e,cause=
+792	LITERAL	1	};if(s.survivors.shift(),raw.extractedTurn=turn,section&&(s.lastSurvivorExtracted&&typeof s.lastSurvivorExtracted===
+793	LITERAL	1	),!0}function finishSalvage(s,method=
+794	LITERAL	1	),void trySpeakingTubeCapture({company:
+795	LITERAL	1	),activeSalvage=null,void finishVerdigrisCask(s);if(s.deepChecked||(s.deepChecked=!0,maybeFindOblationScroll(s),maybeSeedVerdigrisFromSalvage(s)),method===
+796	LITERAL	1	);else if(addLog(
+797	LITERAL	1	)}else if(roll<.58)ProductionCombat.addAmmo(
+798	LITERAL	1	);else if(roll<.86)player.rope++,addLog(
+799	LITERAL	1	);else if(player.flare<player.maxFlare)player.flare++,addLog(
+800	LITERAL	1	),activeSalvage=null}function finishPlateSalvage(s,careful=!1){s.used=!0,warrantWreckExtraction(zoneAt(s.x,s.y),s),paintWreckSite(s,
+801	LITERAL	1	)),c+=typeof rc6HostSum===
+802	LITERAL	2	)&&(assemblyState.selectedId=null),invalidateAssemblyAll(),restoreCargo&&assemblyState.selectedId&&requestAnimationFrame(focusAssemblySelectionTarget)}function commitAssemblyWeldTarget(){if(crewCrisisGate(
+803	LITERAL	1	,assemblyState.selectedId=mountedId),invalidateAssemblyAll(),(accepted||mountedId)&&requestAnimationFrame(focusAssemblySelectionTarget),accepted}function handleAssemblyWeld(){if(crewCrisisGate(
+804	LITERAL	1	?obj.slot:null,progress:0,total:p.total,heatPerTurn:p.heatPerTurn,noisePerTurn:p.noisePerTurn,targetIntegrity:obj.meta.maxIntegrity,startIntegrity:obj.meta.integrity,scrapPaid:p.scrap,started:turn},addLog(`维修 // ${obj.meta.uid} // 废料 ${p.scrap} // 等待 ${p.total} 次`),autosaveVoyage(),invalidateAssemblyAll(),!0}function abortFrameWork(reason=
+805	LITERAL	1	&&invalidateAssemblyAll(),!0}function handleAssemblyRepair(){if(crewCrisisGate(
+806	LITERAL	1	+who.replace(/^The /,
+807	LITERAL	1	&&dist(e.x,e.y,at.x,at.y)<=3);victim&&(victim.chummed=16,addLog(`诱饵如今在 ${victim.name} 身上。`))}Personnel?.noteWorldStress?.({kind:
+808	LITERAL	1	,assemblyState.selectedId=cargoSelectionFallbackAfterRemoval(before,removedId),render(),assemblyState.selectedId&&requestAnimationFrame(focusAssemblySelectionTarget),!0}function handleAssemblyCut(){if(crewCrisisGate(
+809	LITERAL	1	}[key]);hurt?.fatal?(player.crew=Personnel.activeCrewCount(),addLog(`${hurt.name} 在加固 ${c.name} 时丧命。船员 -1。`),crewLossStressPulse(
+810	LITERAL	1	)):hurt?addLog(`${hurt.name} 负伤。`):killCrewLog(
+811	LITERAL	1	;addLog(periodLine?`${c.name} // ${periodLine}`:c.name+
+812	LITERAL	3	),void render();startHarborWork(
+813	LITERAL	1	,2,{region:region,cost:1})}function purchaseDeadMansBedding(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+814	LITERAL	1	,1,{region:region,cost:1,blanketType:offer.type})}function barterForeignTextiles(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+815	LITERAL	1	,2,{region:region,cost:3,blanketType:offer.type})}function personnelTextileButtons(region){if(!Personnel||!region)return
+816	LITERAL	1	S BEDDING // NO STOCK</button><br>",out+=foreign.available?
+817	LITERAL	1	<span class="warn">${escapeHtml(
+818	LITERAL	1	,dialog.innerHTML='<h2 id=
+819	LITERAL	1	></p><div><button type=
+820	LITERAL	1	 autofocus>放弃中断的作业</button> <button type=
+821	LITERAL	1	>重试港口作业</button> <button type=
+822	LITERAL	1	>打开系泊记录</button> <button type=
+823	LITERAL	1	>退出游戏</button></div><div hidden><button type=
+824	LITERAL	1	>立即退出</button> <button type=
+825	LITERAL	1	),r?.spoilName&&addLog(`[ 获得：${r.spoilName.toUpperCase()} ]`);break}case
+826	LITERAL	1	,5,{cost:cost})}function patchHull(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+827	LITERAL	1	,3,{cost:cost,amount:q[1]})}function mendRig(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+828	LITERAL	1	,2,{cost:cost,amount:q[1]})}function loadFuel(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+829	LITERAL	1	,1,{cost:q[0],amount:q[1]})}function loadShot(type=
+830	LITERAL	1	,1,{cost:1,ammo:type,amount:amounts[type]})}function takeDeckhand(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+831	LITERAL	1	,3,{cost:cost})}function satisfyHarborOrder(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+832	LITERAL	1	),void render();player.scrap-=harborOrder.need,startHarborWork(
+833	LITERAL	1	,2,{cost:harborOrder.need})}function commandHarbor(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(
+834	LITERAL	1	),void render();if(!fortCommand||portHere()!==
+835	LITERAL	1	,4,{})}function returnPlate(){if(crewCrisisGate(
+836	LITERAL	1	} // ${item.uid} // ${String(mountedDamageRoot(ref)||
+837	LITERAL	1	||/gunfire|sniper lead/i.test(String(cause||
+838	LITERAL	1	),void addLog(harborSealed?
+839	LITERAL	1	)}}function addToxicAt(x,y,age){inBounds(x,y)&&isSeaPassable(x,y)&&addHazard(x,y,
+840	LITERAL	1	&&dist(e.x,e.y,x,y)<=2);victim&&(victim.chummed=12,addLog(`诱饵如今在 ${victim.name} 身上。`))}function ventSteam(){if(!hasPart(
+841	LITERAL	1	)):addLog(steamEscaped?`${steamEscaped}. The Mud-Boiler vents ${h} heat into a brown killing fog.`:`The Mud-Boiler purges ${h} thermals in a vile cloud of brown vapor.`)}function findAdjacentStrippedWreck(){for(const[x,y]of[[player.x,player.y],[player.x+1,player.y],[player.x-1,player.y],[player.x,player.y+1],[player.x,player.y-1]])if(inBounds(x,y)&&tileAt(x,y)===
+842	LITERAL	1	)}}function addHazard(x,y,type,age,source=
+843	LITERAL	1	})}function igniteAt(x,y,age,source=
+844	LITERAL	1	,5),e.hull<=0&&sinkEntity(e,!1)}else if(h.type!==
+845	LITERAL	1	)}}function steamPlayer(){deedRun.ownSteamStart&&turn>deedRun.ownSteamStart&&turn<=deedRun.ownSteamEnd&&unlockDeed(
+846	LITERAL	1	))}function warrantWreckExtraction(zone,s){if(zone!==
+847	LITERAL	1	)return;pressureState.chainfieldStrips=(pressureState.chainfieldStrips||0)+1,pressureState.chainfieldStrips>=3&&!pressureState.dogsFamine&&triggerDogsFamine()}function triggerDogsFamine(){pressureState.dogsFamine=!0,world.noise+=4,addLog(
+848	LITERAL	1	&&(e.aware=!0)}function warrantBargeSunk(e){if(zoneAt(e.x,e.y)!==
+849	LITERAL	1	,cooldown:0,aware:!0,chummed:0})}}function resourcePressureTick(){if(pressureState.brassLock&&zoneAt(player.x,player.y)===
+850	LITERAL	1	),e.hull-=3+rndi(5),void flash(player.x,player.y,
+851	LITERAL	1	);kav&&kav.d<=5||dist(e.x,e.y,player.x,player.y)<=3||world.fishAlarm>0?stepAway(e,kav&&kav.d<=5?kav.x:player.x,kav&&kav.d<=5?kav.y:player.y):bait&&bait.d<=10&&rnd()<.75?stepToward(e,bait.x,bait.y):wander(e)}function moveKavver(e){if(e.rtFlockBorn===turn)return;if(fleshPacts?.moons&&moonFlockTurn(e))return;if(hasDeathLegacy(
+852	LITERAL	1	}，造成 ${dmg}。`)):addLog(hitTarget===player?
+853	LITERAL	1	:`Sullen Cord blasts ${hitTarget.name||
+854	LITERAL	1	} for ${dmg}.`),hitTarget===player?(damagePlayer(dmg,
+855	LITERAL	1	),void pushDossier(
+856	LITERAL	1	?e.dir=(e.dir+choice([-1,1])+4)%4:tryMoveEntity(e,nx,ny)}else e.dir=(e.dir+choice([-1,0,1])+4)%4}function tryMoveEntity(e,nx,ny){if(!inBounds(nx,ny)||!isSeaPassable(nx,ny)||entityAt(nx,ny))return!1;if(tileAt(nx,ny)===
+857	LITERAL	1	&&ProductionCombat?.releaseEntityPose&&ProductionCombat.releaseEntityPose(e,{fold:!1}),e.x=nx,e.y=ny,!0}function sinkEntity(e,byPlayer,cause=
+858	LITERAL	1	),e.rtDerelict&&(e.rtDerelict.byPlayer=!!byPlayer,e.rtDerelict.cause=cause,ContactDerelict.settle(e,e.rtDerelict))}function sinkEntityLegacy(e,byPlayer,cause=
+859	LITERAL	1	,8),void addLog(
+860	LITERAL	1	,e.name))}}function spawnBait(x,y){entities.push({glyph:
+861	LITERAL	1	),void stepAway(e,player.x,player.y);if(rammed&&triggerKavverFury(player,
+862	LITERAL	1	)}else world.fortAlert+=3,world.noise+=2,addLog(
+863	LITERAL	2	>\n<head>\n<meta charset=
+864	LITERAL	2	>\n<meta name=
+865	LITERAL	2	,choiceNodes=[],choiceReady=!1,choiceIndex=0,signatureMode=!1}function glyphize(el,text,beatId,fragmentIndex){el.textContent=
+866	LITERAL	2	,shadow)}word.appendChild(g),glyphIndex++}el.appendChild(word)}}function applyFragmentStyle(el,f,beatId,index,fast=!1){el.className=
+867	LITERAL	2	,wrap.innerHTML=\'<div id=
+868	LITERAL	2	>&gt;</span><input id=
+869	LITERAL	2	,window.dispatchEvent(new CustomEvent(
+870	LITERAL	1	)music(m.id);else if(m.narrPrologue===
+871	LITERAL	1	?fadeAway(4300):music(m.to);else if(m.narrPrologue===
+872	LITERAL	1	)}catch(_e){}else m.narrPrologue!==
+873	LITERAL	1	,onKey,!0)})}function finalizeTriumphCascade(){if(!triumphCascadeMode||!triumphPromptReady)return;triumphPromptReady=!1,triumphRaf&&(cancelAnimationFrame(triumphRaf),triumphRaf=null),closePactVoyage(!0),setPrologueLastEnd(
+874	LITERAL	1	),render()};runEnding(endingConfig()).then(close)}function renderTriumphDossier(){return'<div class=
+875	LITERAL	1	>海军统帅部巨兽遮天蔽日。</div>'+(triumphPromptReady?'<div class=
+876	LITERAL	1	;return'<div class=
+877	LITERAL	1	>&gt; ${escapeHtml(l)}</div>`).join(
+878	LITERAL	1	`}return`<span class=
+879	LITERAL	1	${sh} style=
+880	LITERAL	1	)},r.level);else try{riteFade&&clearTimeout(riteFade.t),riteFade=null,N.setVolume?.(
+881	LITERAL	1	);el.className=`${base} ${f.size||
+882	LITERAL	1	:`The hunger spits ${f.noun} out at your feet.`,x:15,y:40,size:
+883	LITERAL	1	))return;riteStyle(),typeof world!==
+884	LITERAL	1	)+`<div class=
+885	LITERAL	1	),fatalCascadeMode=!0,fatalCascadeAnimating=!1,fatalRaf&&(cancelAnimationFrame(fatalRaf),fatalRaf=null),void executeFatalOrder(
+886	LITERAL	1	,{poor:!0});render(),fatalRaf=requestAnimationFrame(frame)};fatalRaf=requestAnimationFrame(frame)}function enterFatalAnatomyOffer(){offerRevealDone?.(),enterAnatomyTheater()}function fatalAsset(command){if(command===
+887	LITERAL	1	)return(register.scrapPaid||0)>0;return!1}function rejectFatalInput(msg=
+888	LITERAL	1	,{poor:!0})):render()}function executeFatalOrder(command,opts={}){if(fatalCascadeAnimating||gameOver)return;if(command=String(command||
+889	LITERAL	1	&&executeBurn()}async function runFatalSequence(lines,finish){fatalCascadeAnimating=!0,fatalLines=[],fatalBuffer=
+890	LITERAL	1	)),!0}function executeFire(){ProductionCombat.removeAmmoAny(2),runFatalSequence([
+891	LITERAL	1	))}function executeBurn(){runFatalSequence([
+892	LITERAL	1	))}function finalizeFatalDeath(kind,opts={}){if(fatalRaf&&(cancelAnimationFrame(fatalRaf),fatalRaf=null),clearFatalGlitch(),fatalCascadeAnimating=!1,fatalCascadeMode=!1,gameOver=!0,victory=!1,player.hull=0,fatalDeathKind=kind,fatalBlastData=null,kind===
+893	LITERAL	1	,startedAt:now,step:1};else if(line.includes(
+894	LITERAL	1	,startedAt:now,step:2};else if(line.includes(
+895	LITERAL	2	,startedAt:now,step:3};else if(line.includes(
+896	LITERAL	1	,startedAt:now,step:2,barrel:pickFatalBarrelCell()};else if(line.includes(
+897	LITERAL	1	,startedAt:now,step:3,barrel:fatalVisual&&fatalVisual.barrel};else if(line.includes(
+898	LITERAL	1	)}else line.includes(
+899	LITERAL	1	doverride oblation-ink
+900	LITERAL	1	)}function checkGameOver(){player.hull<=0&&!gameOver&&!fatalCascadeMode&&(String(lastDamageCause||
+901	LITERAL	1	,blur:inSight?8:6}}function entityPresentationPriority(e){if(!e)return-1;if(e.faction===
+902	LITERAL	1	grayscale(${gray.toFixed(3)}) saturate(${sat.toFixed(3)}) contrast(${contrast.toFixed(3)}) brightness(${bright.toFixed(3)}) hue-rotate(${hue.toFixed(1)}deg)
+903	LITERAL	2	saturate(1.06) contrast(1.035) brightness(.98)
+904	LITERAL	2	saturate(1.12) contrast(1.05) brightness(1.015)
+905	LITERAL	1	saturate(1.28) contrast(1.15) brightness(1.02)
+906	LITERAL	1	saturate(1.18) contrast(1.10) brightness(.94)
+907	LITERAL	1	saturate(1.16) contrast(1.06) brightness(.94)
+908	LITERAL	1	saturate(1.16) contrast(1.08) brightness(1.03)
+909	LITERAL	1	saturate(1.18) contrast(1.10) brightness(1.04)
+910	LITERAL	1	700 19px ${CANVAS_FONT_STONE}
+911	LITERAL	1	700 ${contact?20:size}px ${CANVAS_FONT_MATRIX}
+912	LITERAL	1	:glyphGlowColor(glyph,fg),hot||fish)}function entityBurns(e){if(!e)return!1;if(e.faction===
+913	LITERAL	1	)||world.kavverMood>12))return!0;return!1}function afterimageThreat(e){return!(!e||!(e.faction===
+914	LITERAL	1	,ctx.fillRect(vx*TILE+7+(seed>>4)%5,vy*TILE+7+(seed>>7)%5,1.5,1.5),ctx.globalAlpha=1)}ctx.restore()}function drawStrategicFireControlOverlay(camX,camY){drawArcGuide(camX,camY,
+915	LITERAL	1	,ctx.font=`700 13px ${CANVAS_FONT_MATRIX}`,ctx.textAlign=
+916	LITERAL	1	,ctx.shadowBlur=11,ctx.lineWidth=2.05,trace(),ctx.restore()}function drawSoundMarks(soundMarks){setCanvasFont(22,CANVAS_FONT_STONE,
+917	LITERAL	1	:null,hot)}function drawDangerOverlay(camX,camY){setCanvasFont(19,CANVAS_FONT_STONE,
+918	LITERAL	1	]]);function drawTopSlate(){ctx.textAlign=
+919	LITERAL	1	+max;if(broken)return`<div class=
+920	LITERAL	2	>${escapeHtml(name)}</span><span class=
+921	LITERAL	1	>${escapeHtml(readout)}</span></div>`;return`<div class=
+922	LITERAL	1	} ${fatalTruth?
+923	LITERAL	1	stat-read ${fatalTruth?
+924	LITERAL	1	ship-body-value ${broken?
+925	LITERAL	1	<span class="ship-body-status ${k==="keel"?"blue":"bad"}">${escapeHtml(status.join(" · "))}</span>
+926	LITERAL	1	}</div>`}function refitProgressBar(){if(!activeRefit)return
+927	LITERAL	1	;return`[${verb}: ${
+928	LITERAL	1	:frameCutWord(item);return`[${verb}: ${
+929	LITERAL	1	>割下</button> <span class=
+930	LITERAL	1	>废料 +${refitScrapValue(item)}</span>`:'<span class=
+931	LITERAL	1	;return`<div style=
+932	LITERAL	1	>槽位已被 ${escapeHtml(partLabel(installed[p.slot]))} 占据</span>`:`<button onclick=
+933	LITERAL	1	><b>[部件]</b> ${escapeHtml(cargoUnknown(item))} ${cargoIdentified(item)?`<span class=
+934	LITERAL	1	)}${cargoCharred(item)?' <span class=
+935	LITERAL	1	>${escapeHtml(p.lure)} 将循焊缝猎杀而来</span>`:'<span class=
+936	LITERAL	1	>中</span>':'<span class=
+937	LITERAL	1	}function renderAutopsyDashboard(){return`<br><b>永久伤痕</b><br>${scarListHtml()}<br><br><b>船体阻力</b>: <span class=
+938	LITERAL	1	)?' <span class=
+939	LITERAL	1	}<br><b>漂流征兆</b>: ${riskWord(driftEstimate())}<br><b>龙骨征兆</b>: ${riskWord(floodEstimate())}<br><b>缆绳征兆</b>: ${riskWord(lineBreakEstimate())}<br><b>伤痕计数</b>: 过热 ${scarCounters.boilerOverheat||0} · 漫水压迫 ${scarCounters.keelFloodStress||0} · 礁石创伤 ${scarCounters.reefTrauma||0} · 缆绳创伤 ${scarCounters.lineTrauma||0}<br><span class=
+940	LITERAL	1	&&(h+=`<span class=
+941	LITERAL	1	>Dastgerd yard sign: ${harborAcceptsMooring()?
+942	LITERAL	1	>舱位空置</span>',h}function renderRefitTerminal(){return`<span class=
+943	LITERAL	1	)}function renderSurvivalManual(){return'<div class=
+944	LITERAL	1	>领航书 [?]</div>'}function renderPilotBookPage(){return`<div class=
+945	LITERAL	1	><section><b>掌舵</b><br><div class=
+946	LITERAL	1	><kbd>Q</kbd><span>左舷</span></span><span class=
+947	LITERAL	1	><kbd>E</kbd><span>右舷</span></span><span class=
+948	LITERAL	1	><kbd>G</kbd><span>挂钩 / 拖拽</span></span><span class=
+949	LITERAL	1	><kbd>V</kbd><span>派出船员</span></span><span class=
+950	LITERAL	1	><kbd>C</kbd><span>切断缆绳</span></span><span class=
+951	LITERAL	1	><kbd>B</kbd><span>稳住船身</span></span><span class=
+952	LITERAL	1	><kbd>T</kbd><span>排汽</span></span><span class=
+953	LITERAL	1	><kbd>O</kbd><span>投放诱饵</span></span></div></section><section><b>值更</b><br><div class=
+954	LITERAL	1	><kbd>Y</kbd><span>投放诱饵浮标</span></span><span class=
+955	LITERAL	1	><kbd>I</kbd><span>敲仪表</span></span><span class=
+956	LITERAL	1	><kbd>J</kbd><span>抛弃货物</span></span><span class=
+957	LITERAL	1	><kbd>H</kbd><span>系缆</span></span><span class=
+958	LITERAL	1	><kbd>L</kbd><span>发射信号弹</span></span><span class=
+959	LITERAL	1	><kbd>F</kbd><span>接触镜</span></span><span class=
+960	LITERAL	1	><kbd>R</kbd><span>船体检修台</span></span><span class=
+961	LITERAL	1	><kbd>Z</kbd><span>功绩</span></span></div></section><section class=
+962	LITERAL	1	).innerHTML}<button class=
+963	LITERAL	1	>阿布拉之猎航行手册</button></section></div>`}function renderWarrantSummary(r){if(!r)return
+964	LITERAL	1	).replace(/^Hull failed after /,
+965	LITERAL	1	).replace(/\. Flood mark:.*$/,
+966	LITERAL	1	);return`<div class=
+967	LITERAL	1	>${escapeHtml(r.title)}</div><div><b>末次方位</b> <span class=
+968	LITERAL	1	>${escapeHtml(r.zone)}</span></div><div><b>时长</b> ${r.turns} 沙漏</div><div><b>缘由</b> ${escapeHtml(cause)}</div>${r.deathLegacy?`<div><b>遗产</b> <span class=
+969	LITERAL	1	}</div>`}function renderCandleSeaLedger(){if(!candleSeaLedgerVisible())return
+970	LITERAL	1	><b>${escapeHtml(deathWarrant.title)}</b></div><div class=
+971	LITERAL	1	),html){typeof ContactCamera!==
+972	LITERAL	1	>X</span> 路障，或投喂 <span class=
+973	LITERAL	2	>50 废料</span> 给 <span class=
+974	LITERAL	1	>L</span> 航灯 ${v.lampsLeft}`),(v.chainsLeft||0)>0&&tasks.push(`<span class=
+975	LITERAL	1	>O</span> 链石 ${v.chainsLeft}`),(v.hulksLeft||0)>0&&tasks.push(`<span class=
+976	LITERAL	1	>红壳废船</span> ${v.hulksLeft}`),(v.rams||0)<3&&tasks.push(`<span class=
+977	LITERAL	1	}function helmPlateVisualState(action){if(action===
+978	LITERAL	2	):null;return(r===null||r===void 0?ProductionCombat.canFireSide(
+979	LITERAL	1	)),edge&&(g.strokeStyle=edge,g.lineWidth=w,g.stroke(p)),p}function line(g,d,col,w=.7){shape(g,d,null,col,w)}function box(g,x,y,w,h,fill,edge=
+980	LITERAL	1	in q&&(text+=q.ready?
+981	LITERAL	1	,updateReadout(lastState||snapshot())}function select(k=
+982	LITERAL	1	,updateReadout(lastState||snapshot())}function key(ev){if(![
+983	LITERAL	1	boiler\')" onblur="ContactSelfDoll.select()"></canvas><div id="rt-self-readout" aria-live="polite"></div></div>
+984	LITERAL	1	Fire-matrix <span class="warn">
+985	LITERAL	1	/5</span>. More shards rust away in the sunken wrecks. Maybe five of those will rouse the sea-forts?
+986	LITERAL	1	在新的 <span class="rust">%</span> 沉船旁按 <kbd>G</kbd>.
+987	LITERAL	1	<br><span class="warn">铁钩已咬住。</span> G 起吊 · V 派人 · C 断缆
+988	LITERAL	1	).innerHTML=`<b>目标</b><br>${mainGoal}${salvageText}<br><span class=
+989	LITERAL	1	>${currentTrouble.title}: ${currentTrouble.short}</span><br><span class=
+990	LITERAL	1	>王城敕令： ${harborOrder.paid?
+991	LITERAL	1	}</span><br>阶段： <span class=
+992	LITERAL	1	>${phase}</span>${crisisHelp}${player.fuel<=DISTRESS.below&&player.flare>0&&!distressPending()?`<br><span class=
+993	LITERAL	1	),stats+=`<span class=
+994	LITERAL	1	>废料： <span class=
+995	LITERAL	1	>${player.scrap}</span> · 绳索： <span class=
+996	LITERAL	1	>${player.rope}</span> · 信号弹： <span class=
+997	LITERAL	1	>${captiveN}</span>${over?` · <span class=
+998	LITERAL	1	}<br>`:over?`<span class=
+999	LITERAL	1	>迷茫</span>'),player.plate&&statusBits.push('物件：<span class=
+1000	LITERAL	2	)+'<div class=
+1001	LITERAL	1	);centerAlert&&(gameOver?centerAlert.firstElementChild||(centerAlert.innerHTML='<button onclick=
+1002	LITERAL	1	><span>已安装</span></div>${activeRefit?`<span class=
+1003	LITERAL	1	}${activeFrameWork?`<span class=
+1004	LITERAL	1	}${activeHarborWork?`<span class=
+1005	LITERAL	1	}${foldKeel?'<span class=
+1006	LITERAL	1	>Fold-keel fixed under hull · stride '+foldStride+
+1007	LITERAL	1	><span>货舱</span></div>散件 <span class=
+1008	LITERAL	1	}<br>${cargoBench?`工作台 <span class=
+1009	LITERAL	1	).innerHTML=`<div class=
+1010	LITERAL	1	><span>船体</span><span class=
+1011	LITERAL	1	}${player.kills?`<span>击沉 <b class=
+1012	LITERAL	1	)}</div>${ContactSelfDoll.markup()}<div class=
+1013	LITERAL	1	,harborHourglassActive()||(dock+=PortWorkFeedback.html()),harborHourglassActive()&&(dock+=`<span class=
+1014	LITERAL	1	>${escapeHtml(harborWorkProgressBar())}</span><br>`),!harborHourglassActive()&&harborWorkBusy()?dock+='<span class=
+1015	LITERAL	1	>请从舵位完成作业 // 港口作业暂不可用</span><br>':vermilionBlocksDastgerdService()?dock+='<span class=
+1016	LITERAL	1	&&!sealAtDastgerd()?(dock+='<span class=
+1017	LITERAL	1	:'<button onclick=
+1018	LITERAL	1	<button onclick="dockOverhaul()">加固船身 / 废料 \${repairBodyCost} / 5 沙漏</button><br>
+1019	LITERAL	1	<button onclick="patchHull()">修补船壳 +\${prices.hull[1]} / 废料 \${repairHullCost} / 3 沙漏</button><br>
+1020	LITERAL	1	<button onclick="mendRig()">修整索具 +\${prices.rig[1]} / 废料 \${repairRigCost} / 2 沙漏</button><br>
+1021	LITERAL	1	<button disabled>装填燃料 // 泊位已锁</button><br>
+1022	LITERAL	1	<button onclick="loadFuel()">装填燃料 +\${prices.fuel[1]} / 废料 \${prices.fuel[0]} / 2 沙漏</button><br>
+1023	LITERAL	1	<button onclick="loadShot()">实心弹 +\${prices.ball} / 废料 1 / 1 沙漏</button><br><button onclick="loadShot('CHAIN')">链弹 +\${prices.chain} / 废料 1 / 1 沙漏</button><br><button onclick="loadShot('GRAPE')">霰弹 +\${prices.grape} / 废料 1 / 1 沙漏</button><br><button onclick="buyRope()">向织绳匠购买缆绳 +\${prices.rope[1]} / 废料 \${prices.rope[0]} / 1 沙漏</button><br>
+1024	LITERAL	1	<button onclick="takeDeckhand()">招募水手 +1 / 废料 \${prices.hand} / 3 沙漏</button><br>
+1025	LITERAL	1	<button onclick="hoistPersonnelRations()">吊装口粮 +20 / 废料 1 / 2 沙漏</button><br>
+1026	LITERAL	1	<button onclick="etchMooringRegister()">刻下系泊标记</button><br>
+1027	LITERAL	1	<button onclick="submitAshEvidence()">呈递余烬印饼 / 2 沙漏</button><br>
+1028	LITERAL	1	<button onclick="satisfyHarborOrder()">履行王城敕令 / 废料 \${harborOrder.need} / \${sealAtDastgerd()?1:2} 沙漏</button><br>
+1029	LITERAL	1	<button onclick="returnPlate()">携发火风向标登岸</button><br>
+1030	LITERAL	1	<button onclick="commandHarbor()">令海堡炮口转向王城：强行修船 / 4 沙漏</button><br>
+1031	LITERAL	1	<button onclick="outlawCrewTrade()">交出水手 / 船员 -1 / 2 沙漏</button><br>
+1032	LITERAL	1	<button onclick="outlawRigTrade()">割断主索 / 索具上限 -10 / 2 沙漏</button><br>
+1033	LITERAL	1	<button onclick="outlawHullTrade()">削减船壳尺度 / 船体上限 -15 / 3 沙漏</button><br>
+1034	LITERAL	1	).innerHTML=`<b>海域</b>: <span class=
+1035	LITERAL	1	>${zoneNow}</span><br><span class=
+1036	LITERAL	1	>${escapeHtml(companyDisplayNames.get(n) ?? n)}</span>: ${world.pactSore?.includes(n)?PACT_LINES.grudge:companyDefs[n].habit}${companyPressureR25(n)}`).join(
+1037	LITERAL	1	>在船</span> · 恩典 ${savedHandActive.braceGrace||0}`:
+1038	LITERAL	1	).innerHTML=skyEdictHtml()+verdigrisWorldHtml()+vermilionWorldHtml()+murderWorldHtml()+`<div class=
+1039	LITERAL	1	><b>水域状态</b>${harborTemperHtml()}<div class=
+1040	LITERAL	1	><span>卡弗鸟</span><span class=
+1041	LITERAL	1	>${kav}</span><span>躁动</span><span class=
+1042	LITERAL	1	>${world.kavverMood}</span><span>鸟巢</span><span class=
+1043	LITERAL	1	>${fish}</span><span>警觉</span><span class=
+1044	LITERAL	1	>${world.fishAlarm}</span><span>噪声</span><span class=
+1045	LITERAL	1	>${world.noise}</span><span>标记</span><span class=
+1046	LITERAL	1	>${world.marked}</span><span>视野</span><span class=
+1047	LITERAL	1	>海堡： <span class=
+1048	LITERAL	1	)}</span><br>诱饵： <span class=
+1049	LITERAL	1	>${decoys}</span>${legacyLine}${dlegLine}${handLine}<br>码头登记： <span class=
+1050	LITERAL	1	}${quayBoardFetch()?` · to fetch <span class=
+1051	LITERAL	1	}<br>${ashInterdictActive?`余烬令状：<span class=
+1052	LITERAL	1	}${(pressureState.warrantPressure||0)>=12?`<span class=
+1053	LITERAL	1	}<span class=
+1054	LITERAL	1	>朱红</span> <span class=
+1055	LITERAL	1	>L</span> 航灯 · <span class=
+1056	LITERAL	1	>O</span> 链石 · <span class=
+1057	LITERAL	1	>M</span> 泊位吊篮 · <span class=
+1058	LITERAL	1	>X</span> barricade':
+1059	LITERAL	1	>杀戮</span> <span class=
+1060	LITERAL	1	>U</span> seized winning hull':
+1061	LITERAL	1	>▲▶▼◀ / ◭ / ◬ / ▰ / ◆</span><span class=
+1062	LITERAL	1	>本舰</span></div><div class=
+1063	LITERAL	1	>r</span> 袭击舰 · <span class=
+1064	LITERAL	1	>m</span> 渔驳 · <span class=
+1065	LITERAL	1	>o</span> 运油驳 · <span class=
+1066	LITERAL	1	>s</span> 小艇</div><div class=
+1067	LITERAL	1	>B</span> 黄铜肢 · S 愠索 · <span class=
+1068	LITERAL	1	>V</span> 旋羽之人<br>W 赤足之犬 · <span class=
+1069	LITERAL	1	>f</span> 鱼群 · <span class=
+1070	LITERAL	1	>k</span> 卡弗鸟 · <span class=
+1071	LITERAL	1	>n</span> 鸟巢 · <span class=
+1072	LITERAL	1	>¤</span> 诱饵 · <span class=
+1073	LITERAL	1	>x</span> 燃烧诱饵</div><div class=
+1074	LITERAL	1	>≈</span> 碎浪 · <span class=
+1075	LITERAL	1	>#</span> 礁石 · <span class=
+1076	LITERAL	1	>%</span> 新沉船</div>${armamentariumConditionHtml()}<div class=
+1077	LITERAL	1	,manualOpen),helpEl.innerHTML=renderSurvivalManual(),renderCenterPage(),fitPrimaryPanelDensity(),typeof ContactCamera!==
+1078	LITERAL	1	)}function cutTerminalPower(){document.body.classList.add(
+1079	LITERAL	2	&&typeof ContactCamera!==
+1080	LITERAL	1	||acceptOnboardingTutorial());if(typeof ContactCamera!==
+1081	LITERAL	1	))}function contactControlKeyupHandler(ev){if(onboardingBlocksInput()||typeof ContactCamera===
+1082	LITERAL	1	]},HIGH:{NUMB:['You watch them stare through you for more than a minute before their chest resumes rising.\n\nWhen they blink, their eyes are bloodshot and unfocused.\n\n
+1083	LITERAL	1	t it?... I think I need to break the pressure valves. No. Wait. What were we doing? ...Do touch me. The chewing... is too loud."
+1084	LITERAL	2	**> CUT FOR SCRAP** They offer a pitying smile. “Cut me? With what? I took your scalpels, Captain. Now give me your wrists before you hurt yourself.”
+1085	LITERAL	1	**> CUT FOR SCRAP** They laugh, stepping between you and the console. “Scrap me? Oh, Captain... you really are exhausted. Look at the nonsense you're brawling! Let's get you secured.”
+1086	LITERAL	1	**> CUT FOR SCRAP** Their face goes completely dead. The devotion in their eyes hardens. “You still want to put me on the table. After everything. ...I see. I will have to make sure you can never walk to that table again.”
+1087	LITERAL	1	\"You still want to cut me apart? You've forced yourself to be the monster for so long you've forgotten how to stop. It's all right. I shattered the cutting table an hour ago. You don't have to make these ugly choices anymore. I'll make them for you.\"
+1088	LITERAL	2	`[ ERROR: TARGET CONTROLS BAY. COMMAND REJECTED. ]`
+1089	LITERAL	1	A whimper takes place from behind the empty oil drums.\n\nThe intruder buries their face in the grime. They weep openly and cling to a corroded steam pipe.\n\n"Do not throw me overboard! I eat rats! Hide me from the crew! I take up zero space!"
+1090	LITERAL	1	They wipe water from their cheek and look at you with profound sorrow.\n\n"I learned recently that courage requires a form of constancy. I did offer my loyalty to you. You throw it to the flames. After this, all your other betrayals will arrive easily."
+1091	LITERAL	1	,p),!0}function snapInward(p,events){bumpNerve(p,
+1092	LITERAL	1	}function usurperDialogueRole(p){return[
+1093	LITERAL	1	ve said!”","“Your cage is smaller than your mistake. Fill it. I can smell you through the slats.”","“I hear the helm from this stall! It will not grow kinder because you hid me! Neither will I. Put your hand through if you miss my teeth...”","“Alright Captain, come closer. I want you to hear the no from this side.”","“Listen, Captain, I already spent my yes. If you want another sound from me, you know how to wring sound from a body.”\n\n“Lock the grate, I won
+1094	LITERAL	1	m afraid not. Ablahshikar, ignite to greet me over the void—”\n\nThe ship groans through the deck.\n\nA hull lurch jars them into coughing, bile rises at the tongue, and their arm draws you away from the hatch."],DISINHIBITED:["You touch your shirt and the subject laughs, walks to the hatch, plants their backside over the Pact-fed weld, thigh draped over the barricade as though they have nested the best chair in a tavern.\n\n“Go on, Captain, seduce the ship through my arse, I’m curious whether Ablahshikar has any standard. The famous verse, alas, your beloved iron is under me, what a tragedy, come ask nicely.”\n\nThey snort at your expression.\n\nYou pull the shirt aside, “Behold, Ablahshikar, servant exalted upon the drowned sea, thou whose iron drank from my living seal, thou shalt rise at the voice of thy present master—”\n\n“Louder, Captain, the ship may be distracted.”\n\nYou come near, and they spread their knees in a show of guarding the weld.\n\n“Come fetch your vessel.”\n\nYour chest reaches the seam beside their hip.\n\nThe ship takes you.\n\nTheir laughter dies as a brutal draw morphs your breath into a helpless sound, amber glare floods the lamps, and the hatch jumps under their body.\n\n“Stars above, that
+1095	LITERAL	1	}function resolutionHardwareMeta(componentUid,mode=
+1096	LITERAL	1	).trim()}function canonicalNaturePick(bank,p,fallback=
+1097	LITERAL	1	S NAME]。”\n\n他步步逼近。\n\n“[THE SUBJECT
+1098	LITERAL	1	t want to die.”","“You aren
+1099	LITERAL	1	s too much... ahh...”","“Fuck... ngh... give me a second...”","“There... ngh, there... ahh, fuck...!”","“There, that
+1100	LITERAL	1	ll do anything. I mean it... anything...”","“Please... I
+1101	LITERAL	1	m sorry! I
+1102	LITERAL	1	ll remember that.”"],DEF_LOW_FATIGUE:["“That
+1103	LITERAL	1	ve had your share.”","“I really can
+1104	LITERAL	1	re putting that on me...? You bastard... aaah!”","“With that thing? On me? Fuck you... ahh!”"],DISINHIBITED_CONTACT:["“If this is what giving in feels like... maybe I don
+1105	LITERAL	1	t have to be so restrained with me...”","“You can be rougher than that... if you want.”"],STAMMER:["The subject tries to answer, but the words keep snagging into a stammer.","Their answer comes out broken and halting."],ANCHORAGE_TOUCH:["The subject presses their cheek into your palm and takes their time with the touch.","Their cheek rubs softly against your hand.\n\nThey do it again.","The subject sneaks a worried glance at your face.","The subject peers at your expression, suddenly unsure of themself."],POLYP_DRAINING:["“Ah... it sucked so much out of me...”\n\n“Why does something like this even exist...?”","“Ngh... there
+1106	LITERAL	1	t so bad.”","“Mm... I could get used to having it there.”"],ERODED_REPEAT:["“Ah... every damned day, this again...”\n\n“Captain... what are you turning me into...?”","“Again...?”\n\n“Ngh... how many days are you planning to keep doing this to me...?”"],AVERSION_REPEAT:["“A-again...? No... I hate that thing...!”","“Again? Ngh... get it away from me.”"],DREAD_PAIN:["“No... please, no... don
+1107	LITERAL	1	ll stay still. Just don
+1108	LITERAL	1	t just leave me like this!”","“Captain! Please... help me...!”"],RESTRAINT_GENERIC:["“Is this... so I can
+1109	LITERAL	1	d be quiet... didn
+1110	LITERAL	1	re not going to hang me up like this, are you? Please don
+1111	LITERAL	1	ll kill you!”\n\n“Nnh... mm... ah...”"],CLEANING_SETTLED:["“Mm... I could really use a bath.”\n\n“Would that be too extravagant?”"],REVENGE_GENERAL:["“You remember me.”\n\n“Whatever you do to me, I
+1112	LITERAL	1	ll be my turn.”"],REVENGE_HEADSTRONG:["“Someday... I
+1113	LITERAL	1	m exhausted.”","“Ngh... enough. I need to lie down.”"],FATIGUE_NUMB:["“...I... don
+1114	LITERAL	1	t they?”"],ARROGANT_ABOARD:["“You idiots ought to be grateful you got someone like me aboard!”","“Fools. Having someone like me aboard is a privilege!”"],SPECIMEN_CURSE:["“Turn me into a specimen and I
+1115	LITERAL	1	t you?”"],DEF_HIGH_THROW:["The subject hurls whatever they were holding at you."],SENTIMENTAL_ANCH_HIGH:["“Honestly... who do you think I
+1116	LITERAL	1	t want your face anywhere near me!”"],ANCH_SENTIMENTAL:["“Ah... mm... you don
+1117	LITERAL	1	t need this to make me... ngh...”\n\n“Forget it. Keep going.”"],COWARDLY_PAIN:["“That
+1118	LITERAL	1	s really cruel...”","“Why... why do you have to hurt me like this...?”"],HEADSTRONG_PAIN:["“Ngh... I
+1119	LITERAL	1	s you, all right.”\n\n“The welt you gave me hasn
+1120	LITERAL	1	t gone down yet.”"],DEF_HIGH_DIS_FAN:["“If you want me that badly... sew my eyes shut.”\n\n“Stitch my hands to my feet. Go on.”\n\n“You can
+1121	LITERAL	1	m not crying. I
+1122	LITERAL	1	t move it! Don
+1123	LITERAL	1	t... aaagh!”"],ARROGANT_PAIN_HIGH:["“Ah... aah! That doesn
+1124	LITERAL	1	t... ngh... fuck...!”","“Pain? This?”\n\n“Hah... ngh... aaah! Shut up!”"],CAPTAIN_SHRUG:["The subject curses you without pause. You shrug.","You shrug while the subject curses you."],TONGUE_RESTRAINT:["“Ngh... c-can
+1125	LITERAL	1	t mind being the one you lean on.”","“Look at that. Captain needs somewhere to rest too.”"],COMFORT_REWARD_BARGAINING:["“Put something in my hand afterward and I might try harder next time I feel generous.”","“If that
+1126	LITERAL	1	t read over my shoulder.”\n\nThey shift the book toward the space beside them.\n\n“Move closer if you
+1127	LITERAL	1	CAPTAIN, HOW LONG HAVE YOU BEEN STANDING IN MY FUCKING ROOM.”'],PREDATORY_APPROACH:[
+1128	LITERAL	1	).trim().toLowerCase()).filter(Boolean))]}function pickHeadpatText(pool,channel,avoid=
+1129	LITERAL	1	}:{nature:x,natureVariant:null}}function randomSomaticTags(){if(rand()>=.28)return[];return[pick([
+1130	LITERAL	1	?`${p.status} // CONTAINED`:p.status;if(p.status===
+1131	LITERAL	1	)}function detentionDisplay(p){if(!p?.detention)return
+1132	LITERAL	1	?t.carriage:null,t.purring=t.purring&&typeof t.purring===
+1133	LITERAL	1	?t.purring:null,t.pride=t.pride&&typeof t.pride===
+1134	LITERAL	1	,render(),!0}function deedPerformanceCurioAboard(){return[
+1135	LITERAL	1	))}function deedCowardlyNearRequest(text){return/stay close|closer[.!?]|come distract/i.test(String(text||
+1136	LITERAL	1	),!0}function personnelTemplateTokens(text){return[...String(text||
+1137	LITERAL	1	||!b.id||typeof b.text!==
+1138	LITERAL	1	||!r.id||typeof r.text!==
+1139	LITERAL	1	;else if(kind===
+1140	LITERAL	1	);else if(kind===
+1141	LITERAL	1	,{key:beat.id,values:values}),beat.id}function personnelLifeEventText(e){if(!e||e.type!==
+1142	LITERAL	1	]),FANATIC:new Set([
+1143	LITERAL	1	]),ARROGANT:new Set([
+1144	LITERAL	1	]),SENTIMENTAL:new Set([
+1145	LITERAL	1	]),NUMB:new Set([
+1146	LITERAL	1	]),DISINHIBITED:new Set([
+1147	LITERAL	1	;if(!opts.entrySource)throw new Error(
+1148	LITERAL	1	)&&!opts.marks)throw new Error(
+1149	LITERAL	1	)&&!opts.status)throw new Error(
+1150	LITERAL	1	?db.stores:{},db.stores.textileCooldownUntil=Number.isFinite(db.stores.textileCooldownUntil)?db.stores.textileCooldownUntil:0,db.stores.rareLoss=db.stores.rareLoss&&typeof db.stores.rareLoss===
+1151	LITERAL	1	?db.stores.rareLoss:{},db.stores.wreckSpoilRolls=db.stores.wreckSpoilRolls&&typeof db.stores.wreckSpoilRolls===
+1152	LITERAL	1	))}function blanketDisposition(p,b,salt=
+1153	LITERAL	1	,blanketId:b.id,type:b.type,stowed:!1,locked:blanketLocked(b)||h&&blanketAllocationLocked(h),label:`${blanketTypeName(b.type)}  [ 已配发：${b.issuedTo}${h?` ${h.name.toUpperCase()}`:
+1154	LITERAL	1	,blanketId:b.id,type:b.type,stowed:!0,fungible:!1,locked:blanketLocked(b),label:`${blanketTypeName(b.type)}  [ 已入舱${tag} ]`})}return[...stowed,...issued]}function reclaimBlanketFromTarget(p,command=
+1155	LITERAL	1	),changes:numericChangeSummary(before,p)}),!0}function issueBlanketToTarget(target,blanketId,command=
+1156	LITERAL	1	;if(c.bankKey)scene=c.stableText||pick(BLANKET_TEXT_BANK[c.bankKey]);else if((c.sceneKey||c.key)===
+1157	LITERAL	1	&&rand()<.2)?pick(hard):pick(soft)}else scene=pick(ARRIVAL_SCENE_BANK[c.sceneKey||c.key]);if(c.allowPlayerSound&&rand()<.26)if(rand()<.42)scene=[scene,pick(ARRIVAL_SCENE_BANK.PLAYER_SOUND)].join(
+1158	LITERAL	1	,.95),out}function chooseSharedReaction(action,p,avoid=
+1159	LITERAL	1	}function contextualComfort(p,avoid=
+1160	LITERAL	1	}function hungerMemoryWeight(p){if([
+1161	LITERAL	1	S NAME]",String(p.name||"").toUpperCase()).replaceAll("[Subject
+1162	LITERAL	1	}function earContactReaction(p,avoid=
+1163	LITERAL	1	&&liquid&&!solid)return!1;return!0}function resolveFeedText(p,form,avoidText=
+1164	LITERAL	1	,{from:from,to:to}),!0}function grantProtectiveBypass(p,source){if(!p||p.status!==
+1165	LITERAL	1	)},!0}function loyalCrewIntervention(p,events){if(!p||p.status!==
+1166	LITERAL	1	)}}}function worldActionFamily(kind){if([
+1167	LITERAL	1	)}function worldBlockLog(p,phase){if(p?.status===
+1168	LITERAL	1	)}function onsetCrisisText(p,ev){if((ev?.type||p.status)===
+1169	LITERAL	1	))}function protectiveCutScene(p,from,to){if(from===
+1170	LITERAL	1	))}function forcedCrisisSceneText(p,ev){if(!p||!ev)return
+1171	LITERAL	1	).replace(/^You reached for the venting controls, but their hand slammed down over yours\.\s*/i,
+1172	LITERAL	1	}function crisisCutCommitScene(p){if(p.status===
+1173	LITERAL	1	}function crisisCutSetupPool(p){if(p.status===
+1174	LITERAL	1	)}}function beginCrisisIntercept(p,ev,sceneOverride=null,{main:main=
+1175	LITERAL	1	,release)}function handleCrisisEnter(e){if(e.key!==
+1176	LITERAL	1	).toUpperCase(),cue=`[ STOWAWAY DISCOVERED ABOARD // ${zone} ]`,scene=canonicalClean([cue,forcedCrisisSceneText(p,ev)].filter(Boolean).join(
+1177	LITERAL	1	}),!0}function presentDeedDossier(p,forced,{autoReturn:autoReturn=!1}={}){if(!p||!forced)return!1;ui.selectedUid=p.uid,ui.view=
+1178	LITERAL	1	,from:from,to:to,reason:reason}),{from:from,to:to}}function protectiveCutIntercept(p,command){if(p.crisis?.phase===
+1179	LITERAL	1	].includes(kind)}function protectiveBlockFor(p,kind){if(!p||!p.alive||p.status!==
+1180	LITERAL	1	,uid:p.uid,text:p.pendingContactRequest})}}function tickZoneEffects(events,preserveZone=null){for(const[z,e]of Object.entries(db.zoneEffects)){if(z===preserveZone)continue;(e.stallTurns||0)>0&&(e.stallTurns--,events.push({type:
+1181	LITERAL	1	s vibration through your palm.","Fittings engulf the wrist stump, and your palm passes over them, as the nails whisper on the plate in a frail scraping cadence that ends as the joints slacken.","A caress along the palm wakes a cramped contraction in the exposed joints."],"RH-P02-L":["The ocular tissue shivers. Though detached from its skull, the pupil dilates softly under your shadow.","It looks at you. It
+1182	LITERAL	1	s trying to convey.","Slicks the floorboards, purgatorial fluid leaking from the severed stem in a parody of tears. Swamps distorting the glassy cornea with your touch.","Caressing the disconnected globe soils your skin with jelly escaping the severed stem. Swells the deceased pupil to swallow your shadow.","Coats the grating corrupted fluid to lubricate the tissue under your inspection. Distorting the cornea with your touch flushes the crushed vessels crimson.","Detached from its skull, the pupil dilates under the dimness, black eating iris while the severed stalk puckers, puckers, puckers..."],"RH-P02-M":["Embedded within the Ablahshikar, commands bearing down upon the cornea with your palm the iris to constrict to a black pinprick.","Expelling steam, rattle adjacent valves the deceased jelly cradled inside the socket.","Smothering the grafted membrane with your palm incites a flutter from the deceased iris. Sucks the bruised socket at your skin to weep a milky tear. Pulses the engine
+1183	LITERAL	1	s motion reaches the bone.","Bows the grafted bone to acknowledge the caress upon the calcified strut, transmitting the ship
+1184	LITERAL	1	)return`condenser drip // ${pick(FLUFF.VESSEL)}`;if(action===
+1185	LITERAL	1	])} // ${pick(FLUFF.VESSEL)}`;if(action===
+1186	LITERAL	1	),out}function maybeSilverEvent(p,events){if(p.laborCycles<=180||p.somatic.tags.includes(
+1187	LITERAL	1	]);function polypAmbient(p,action,main=
+1188	LITERAL	1	]);function actionConsumesTurn(action){return!LIGHT_INTERACTIONS.includes(action)}function captainActionRuptureEligible(action,profile){if([
+1189	LITERAL	1	,{PERSON:p.name},{force:!0,semanticKey:`SICK_LIST|${p.uid}|${db.worldTurn}`,deferUntilCentralClosed:!0,sourceEvent:sourceEvent})}function actionProfileAndEffects(action,p,events){if(action===
+1190	LITERAL	1	}function fallbackHeadpatSpeech(p,avoid=
+1191	LITERAL	1	}function basicActionScene(action,p,ctx={}){if(action===
+1192	LITERAL	1	)return`你递上 ${ctx.feedItem?.name||
+1193	LITERAL	1	)return`你将 ${ctx.feedItem?.name||
+1194	LITERAL	1	)return`你用 ${pick(FLUFF.CLEANING_MEDIUM)} 替那人擦洗。`;if(action===
+1195	LITERAL	1	,d.textContent=m[1],out.appendChild(d)}function rc6WritePersonnelResponseBase(out,full){if(!out)return;if(full=String(full||
+1196	LITERAL	1	}function responseText(r){if(!r)return
+1197	LITERAL	1	;return[r.command?`> ${r.command}`:
+1198	LITERAL	1	)}function addContactHistory(p,r){if(!p||!r)return;r.command===
+1199	LITERAL	1	})}function presentResponse(p,r,{record:record=!0,animate:animate=!0,onTypewriterComplete:onTypewriterComplete=null,profile:profile=
+1200	LITERAL	1	,void render();if(p.pendingTermination&&action!==
+1201	LITERAL	1	,void render();if(action===
+1202	LITERAL	1	].includes(action)&&(dt.purring.valid=!1),ui.lastEvents=events,void presentResponse(p,{turn:actionTurn,command:ctx.command||commandNameForAction(action),scene:repeatedActionScene(action,ctx),main:
+1203	LITERAL	1	||ctx.feedItem||(ctx.feedItem=/black oil/i.test(main||
+1204	LITERAL	1	)}deedNonwordProgress(p,action,before,main),actionConsumesTurn(action)&&advanceTurn(events,p.uid),ui.lastEvents=events,presentResponse(p,{turn:actionTurn,command:ctx.command||commandNameForAction(action),scene:scene,main:main,ambient:ambient,changes:numericChangeSummary(before,p)})}function actionToCounter(a){return{HEADPAT:
+1205	LITERAL	1	,ambient:USURPER_GUARD_AMBIENT,changes:numericChangeSummary(before,p)})}function executeCut(p,command=
+1206	LITERAL	1	,void render()}if(p.status===
+1207	LITERAL	1	,{crisis:!0}),advanceTurn(events,p.uid),ui.lastEvents=events,void presentResponse(p,{turn:actionTurn,command:command,scene:preview,main:
+1208	LITERAL	1	,ambient:r?`${r.displayName}\n${r.partType} // RECOVERED TO CARGO`:
+1209	LITERAL	1	,render()}function cancelCut(command=
+1210	LITERAL	1	,p),refused=p.marks.defiance>=2;for(const[k,v]of Object.entries(profile.nerve)){if(refused&&k===
+1211	LITERAL	1	,p,before);positive&&registerPositiveCaptainContact(p,positive)}return{ok:!0,refused:refused,item:item.name,changes:numericChangeSummary(before,p),events:events}}function executeSpoilFeed(spoilId,command=
+1212	LITERAL	1	,void render();rememberReaction(p,
+1213	LITERAL	1	:silenceAmbient(p),changes:result.changes})}function remnantPartState(r){if(!r?.c3PartUid)return
+1214	LITERAL	1	,ui.lastResponse=null,render(),!0}function appendixCombatPlace(zone){if(typeof zone!==
+1215	LITERAL	1	}function formatAppendix(e){if(e.type===
+1216	LITERAL	1	)return`${e.mark.toUpperCase()} ${markLabel(e.mark,e.to)}`;if(e.type===
+1217	LITERAL	1	)return`${e.from} → ${e.to}`;if(e.type===
+1218	LITERAL	1	)return`${e.title} // ${e.zone}`;if(e.type===
+1219	LITERAL	2	)return`generation ${e.generation}`;if(e.type===
+1220	LITERAL	1	)return`${e.from} → CREW`;if(e.type===
+1221	LITERAL	1	)return`RELEASED // ${e.zone}`;if(e.type===
+1222	LITERAL	1	)return`${e.from} → ${e.to}`;return
+1223	LITERAL	1	,b.dataset.uid=p.uid,b.innerHTML=`<span class=
+1224	LITERAL	1	>${selector}</span><span>${p.uid}</span><span class=
+1225	LITERAL	1	},!0}function deedPrivateVisitQualifies(p){return!!(p&&p.alive&&p.status===
+1226	LITERAL	1	&&!isDetained(p)&&!p.pendingTermination&&crewOffDutyNow(p)&&p.integrity>=55&&p.nerve.panic<75&&p.nerve.hostility<70)}function deedNotePrivateVisit(p){if(deedUnlocked(
+1227	LITERAL	1	).innerHTML=`<span class=
+1228	LITERAL	1	>来源</span><span>${p.origin}</span><span class=
+1229	LITERAL	1	>条目</span><span>${ENTRY_LABEL[p.entry.source]}</span><span class=
+1230	LITERAL	1	>性质</span><span>${p.nature}</span><span class=
+1231	LITERAL	1	,row.innerHTML=`<span>${k.toUpperCase()}</span><span class=
+1232	LITERAL	1	><i style=
+1233	LITERAL	1	}))}function assignCrewPost(p,zone,command=
+1234	LITERAL	1	,ambient:periodPost?`${periodPost} // ${zone.replaceAll(
+1235	LITERAL	1	)}`:`POST ASSIGNED // ${zone.replaceAll(
+1236	LITERAL	1	),out}function availableHelper(p){if(p.pendingTermination)return
+1237	LITERAL	1	)}else menu.textContent=
+1238	LITERAL	1	);stamp.textContent=`第 ${e.turn} 回合`,type.className=
+1239	LITERAL	1	,blanketId:b.id,type:type,label:blanketTypeName(type),meta:`[ ISSUED: ${b.issuedTo}${h?` ${h.name.toUpperCase()}`:
+1240	LITERAL	1	,`${x.sourcePersonName||x.sourcePersonUid||x.uid}${x.entry?.source?` // ${ENTRY_LABEL[x.entry.source]||x.entry.source}`:
+1241	LITERAL	1	,`LABOR CYCLES ${x.laborCycles||0}\nZONE CYCLES ${x.zoneCycles||0}`),cargoDossierSection(body,
+1242	LITERAL	1	,`DEFIANCE ${markLabel(
+1243	LITERAL	1	,x.imprint.defiance)}\nEROSION ${markLabel(
+1244	LITERAL	1	,x.imprint.erosion)}\nANCHORAGE ${markLabel(
+1245	LITERAL	1	,x.imprint.anchorage)}\nDREAD ${markLabel(
+1246	LITERAL	1	),void cargoDossierSection(body,
+1247	LITERAL	2	),row.innerHTML=`<span class=
+1248	LITERAL	2	>${i+1}</span><span><span class=
+1249	LITERAL	1	,list.appendChild(none)}renderCargoDossier(selected.entry)}function render(){showView(ui.view),renderTop(),ui.view===
+1250	LITERAL	1	);box&&(box.scrollTop=box.scrollHeight)}function resetTypewriterState(){typewriter.active=!1,typewriter.unskippable=!1,typewriter.token++,clearTypewriterTimers(),typewriter.full=
+1251	LITERAL	1	),input.focus()),cb&&cb({natural:!1}),queueMicrotask(forceNextQueuedDeedScene)}function typewriterDelay(ch,profile=typewriter.profile){if(profile===
+1252	LITERAL	1	});for(const[id,item]of Object.entries(SPOIL_LIBRARY))(db.spoils[id]||0)>0&&out.push({kind:
+1253	LITERAL	1	,input.focus())}function runFeedSelection(choice,parent=
+1254	LITERAL	1	,{command:`${prompt.parent}\n> ${i}`,object:choice.label}):prompt.type===
+1255	LITERAL	1	?issueBlanketToTarget(p,choice.blanketId,`${prompt.parent}\n> ${i}`):prompt.type===
+1256	LITERAL	1	?containCrisisPerson(p,choice,`${prompt.parent}\n> ${i}`):prompt.type===
+1257	LITERAL	1	,void render()}if([
+1258	LITERAL	1	,void render();if(cmd===
+1259	LITERAL	1	,void render();if([
+1260	LITERAL	1	,uid:p.uid,zone:r.zone}],void presentResponse(p,{turn:actionTurn,command:cmd,scene:scene,main:main,object:r.detention.componentUid||
+1261	LITERAL	1	),input.dispatchEvent(new Event(
+1262	LITERAL	1	,void render();if(e.key===
+1263	LITERAL	1	),t.fiveStarConfined=!0),!0}function transferDetention(uid,mode=
+1264	LITERAL	1	);return{secure:secure?deepClone(secure):null,improvised:improvised?deepClone(improvised):null}}function releaseDetention(p){if(!p||!p.alive||p.status!==
+1265	LITERAL	1	,{mode:old.mode,componentUid:old.componentUid,componentLabel:meta.label,detentionLabel:meta.label,zone:returnZone}),syncHostCrew(),{ok:!0,zone:returnZone,detention:old,componentLabel:meta.label,detentionLabel:meta.label}}function applyImprovisedRestraintWear(p,events){if(!p||!isDetained(p)||p.detention.mode!==
+1266	LITERAL	1	,events);continue}applyImprovisedRestraintWear(p,events)}}}function containmentOptions(p){if(!p||!p.alive||!CRISIS_STATUSES.includes(p.status)||isDetained(p)||crisisControl(p)===
+1267	LITERAL	1	} // 稳固`,sublabel:h.zone||
+1268	LITERAL	1	} // TEMPORARY`,componentUid:h.uid,mode:
+1269	LITERAL	1	))return{integrity:68,pain:10,panic:46,tags:[],severity:3};return{integrity:76,pain:18,panic:28,tags:[],severity:2}}function maybeBringBlanketAboard(p){if(!p||p.status!==
+1270	LITERAL	1	,void render();if(ui.dossierLock?.type===
+1271	LITERAL	2	),void finishTypewriter({preserveInput:!0});if(e.key===
+1272	LITERAL	1	),finishTypewriter({preserveInput:!0});else if(e.key===
+1273	LITERAL	1	),void finishTypewriter({preserveInput:!0})}if(e.key===
+1274	LITERAL	1	,void render();ui.view=
+1275	LITERAL	1	});else if(!alreadyWounded&&(severity===
+1276	LITERAL	1	,ttl:3,turn:ruptureTurn}),applied}function applyWorldCrewInjury(cause=
+1277	LITERAL	1	,dossierLock:null},syncHostCrew(),render(),!0}function recruitCrew({source:source=
+1278	LITERAL	1	,origin:raw.origin||void 0,zone:slot.zone||
+1279	LITERAL	1	),syncHostCrew(),render(),!0}function syncExternalRelics(){if(!host?.countCargo)return;db.relics.DORMANT_FILTER_POLYPS=host.countCargo(
+1280	LITERAL	1	<b>接触 // E2.21 · 镂空铁甲舰 · 静默</b><label>清水 <select id="rt-scene"><option value="world">世界水域 · 开阔水面</option><option value="hairpin">沉船急弯</option><option value="hairpin_drive">急弯 · 出口畅通</option><option value="drive">开阔水域</option><option value="traffic">航运区 · 三道锁链</option></select></label><label>主体 <select id="rt-fit"><option value="bare">无装备</option><option value="plate">海堡装甲板</option><option value="wedge">板甲 + 刀锋撞角</option></select></label><button id="rt-pause">Ⅱ 暂停</button><button id="rt-reset">重开 · R</button><small>WASD · SHIFT · 鼠标瞄准 · 左键主炮 · 右键散射</small><span id="rt-track-status"></span><span id="rt-performance"></span>
+1281	LITERAL	1	INPUT
+1282	LITERAL	1	SELECT
+1283	LITERAL	1	BUTTON
+1284	LITERAL	1	,{after(){A.music.clearHighCut(.05)}}),typeof root.playStrikeGlassKnock===
+1285	LITERAL	1	)),typeof root.playSpeakingTubeHowl===
+1286	LITERAL	1	&&typeof root.stopSpeakingTubeAudio===
+1287	LITERAL	1	)}else missing.push(
+1288	LITERAL	1	])typeof root[name]===
+1289	LITERAL	1	));if(typeof Personnel!==
+1290	LITERAL	1	),token=bootSequenceToken;function onInput(ev){if(ev.type===
+1291	LITERAL	1	,el.innerHTML='<div class=
+1292	LITERAL	1	>按任意键</span><span class=
+1293	LITERAL	1	in r)&&typeof r.signature===
+1294	LITERAL	1	}}else RETURNING&&RETURNING.mode===
+1295	LITERAL	1	)},1520))}function end(how,signature){if(ended)return;ended=!0,clearTimeout(switchTimer),window.removeEventListener(
+1296	LITERAL	1	+e.message}function failureMessage(error,mode=
+1297	LITERAL	1	}function normalizeAshoreMeta(meta){meta=meta&&typeof meta===
+1298	LITERAL	1	)}:typeof meta.lodging===
+1299	LITERAL	2	?(await A.preload(
+1300	LITERAL	1	||(await A.preload(
+1301	LITERAL	1	><head><meta charset=
+1302	LITERAL	1	><meta name=
+1303	LITERAL	1	><section id=
+1304	LITERAL	1	><svg xmlns=
+1305	LITERAL	1	>\n<defs>\n<pattern class=
+1306	LITERAL	10	><use href=
+1307	LITERAL	2	><image class=
+1308	LITERAL	6	><g transform=
+1309	LITERAL	1	><use id=
+1310	LITERAL	1	><header class=
+1311	LITERAL	1	><div><p class=
+1312	LITERAL	1	><button class=
+1313	LITERAL	1	>倒转沙漏</button><span class=
+1314	LITERAL	1	></span><button class=
+1315	LITERAL	1	>蚀刻</button></nav></header>\r\n<div id=
+1316	LITERAL	1	></div>\r\n<article id=
+1317	LITERAL	1	><p class=
+1318	LITERAL	1	></h2><div class=
+1319	LITERAL	1	></div><dl class=
+1320	LITERAL	1	></span><small>沙漏</small></dd></div><div class=
+1321	LITERAL	1	></span></dd></div><div class=
+1322	LITERAL	1	></span></dd><div class=
+1323	LITERAL	1	></span></div></div><div class=
+1324	LITERAL	1	 hidden>\r\n<div class=
+1325	LITERAL	1	></span> <span id=
+1326	LITERAL	1	> / 7</span></dd></div>\r\n</dl>\r\n<button class=
+1327	LITERAL	1	><svg viewBox=
+1328	LITERAL	1	>翻转沙漏</span></button></article></div>\r\n<button id=
+1329	LITERAL	1	>返航</button><p id=
+1330	LITERAL	1	 hidden><section class=
+1331	LITERAL	4	><svg class=
+1332	LITERAL	1	></p><div class=
+1333	LITERAL	1	><button id=
+1334	LITERAL	1	>取消</span></button><button id=
+1335	LITERAL	1	>倒转沙漏</span></span></button></div></section></div>\r\n<img id=
+1336	LITERAL	1	>\r\n</section></main>\n<svg width=
+1337	LITERAL	1	><defs><filter id=
+1338	LITERAL	1	><feTurbulence type=
+1339	LITERAL	1	}function status(s){by(
+1340	LITERAL	1	),b.dataset.index=i,b.innerHTML=rowFrame+\'<span class=
+1341	LITERAL	1	>\'+roman[i]+\'</span><span><span class=
+1342	LITERAL	1	></span></span><span class=
+1343	LITERAL	1	).children[selected].focus({preventScroll:!0})}function setMode(value){if(pending||mode===value||value===
+1344	LITERAL	1	+next).focus({preventScroll:!0})}});function dismiss(force=!1){if(pending?.committing&&!force)return;pending?.animation?.cancel(),pending=null,by(
+1345	LITERAL	1	,fit),new ResizeObserver(fit).observe(by(
+1346	LITERAL	1	).innerHTML=\'<svg viewBox=
+1347	LITERAL	1	in window?requestIdleCallback(prepareFramePlate,{timeout:700}):setTimeout(prepareFramePlate,0)),document.fonts.ready.then(positionDetailRules),Promise.all([document.fonts.ready,by(
+1348	LITERAL	1	)}function close(loaded=!1){if(!opened||busy)return!1;openingToken++,curtain.cancel(),frame?.contentWindow.MooringView?.hide(),frame&&(frame.hidden=!0),opened=!1,document.body.classList.remove(
+1349	LITERAL	1	),render()}}function presentation(){SeaTraffic.migrate(),loadRegister(),loadMooringRegister(),loadCandleSeaLedger(),loadDeathWarrant(),loadUsurperAnchor(),ensureRunSubtitle(),renderRunSubtitle(),screenMode=
+1350	LITERAL	1	,ChainwaterCartography.observeWorld?.(),ProductionCombat.refreshMacroPresentationCache?.({observe:!1}),ContactEncounter.bootstrap(),render(),RT.paused=!0}async function commit(mode,index){if(!opened||busy||!Number.isInteger(index)||index<0||index>3)throw new Error(
+1351	LITERAL	3	))throw new Error(
+1352	LITERAL	1	};if(ended[s.mooringVoyageId])throw new Error(
+1353	LITERAL	1	,await transaction([
+1354	LITERAL	1	,ended[s.mooringVoyageId])throw await purge(s.mooringVoyageId),new Error(
+1355	LITERAL	1	);try{result=await model(
+1356	LITERAL	2	?raw?.voyageState:raw;if(!raw||!s||ended[idOf(s)])throw new Error(
+1357	LITERAL	2	&&(!raw.ashoreSnapshot||typeof raw.ashoreSnapshot!==
+1358	LITERAL	2	);if(typeof idOf(s)!==
+1359	LITERAL	2	||!idOf(s)||s.version!==26||s.gameOver||!s.player||!s.map||!s.productionCombat||!readableSavedFrame(s))throw new Error(
+1360	LITERAL	2	),previousId=activeId;try{if(!restoreVoyageState(s))throw new Error(
+1361	LITERAL	1	),presentation()}catch(error){if(!rollback)throw location.reload(),error;throw stopHarborAutoWork(),nativeRestore(rollback),activeId=previousId,RT.paused=!0,render(),error}kind===
+1362	LITERAL	1	)?.remove()),await VoyageAutosave.settle(),typeof RT!==
+1363	LITERAL	2	+state.mooringVoyageId)})}async function purge(id){await transaction([
+1364	LITERAL	1	);if(gameOver||victory)throw new Error(
+1365	LITERAL	1	);if(!ashoreSnapshot||typeof ashoreSnapshot!==
+1366	LITERAL	1	)throw new Error(
+1367	LITERAL	1	}),ended[voyageState.mooringVoyageId])throw new Error(
+1368	LITERAL	1	,mooringVoyageId:voyageState.mooringVoyageId,voyageState:voyageState,ashoreSnapshot:ashoreSnapshot,ashoreMeta:ashoreMeta,savedAt:ashoreMeta.savedAt};if(await transaction([
+1369	LITERAL	1	).put(label,index)}),ended[voyageState.mooringVoyageId])throw await purge(voyageState.mooringVoyageId),new Error(
+1370	LITERAL	1	,index:index,label:label,slots:await labels()}}catch(error){throw recordFailure(
+1371	LITERAL	1	,error),error}finally{busy=!1,finishCommit()}}async function loadSlot(index,opts={}){if(busy||!Number.isInteger(index)||index<0||index>3)throw new Error(
+1372	LITERAL	1	),presentation()}catch(error){throw stopHarborAutoWork(),nativeRestore(rollback),activeId=previousId,RT.paused=!0,render(),error}if(kind===
+1373	LITERAL	1	,index:index,ashoreSnapshot:raw.ashoreSnapshot,ashoreMeta:raw.ashoreMeta||null,slots:await labels()};if(clearAshoreSaveSnapshot(),typeof opts.beforeThaw===
+1374	LITERAL	1	)try{await opts.beforeThaw()}catch(_e){}ashoreOverlayOpen&&thawSeaFromAshore(!0),typeof RT!==
+1375	LITERAL	1	,index:index,slots:await labels()}}catch(error){throw recordFailure(
+1376	LITERAL	1	in globalThis?requestIdleCallback(warm,{timeout:5e3}):setTimeout(warm,1800)})();</script>\n\n\n<style id=
+1377	LITERAL	2	mast mast
+1378	LITERAL	1	]{color:#e3b08c;}.refit-view-controls button[aria-pressed=
+1379	LITERAL	1	] kbd::before{left:0;border-left:1px solid #987657;}\n#assembly-screen .refit-action[data-refit-key=
+1380	LITERAL	1	] kbd::after{right:0;border-right:1px solid #987657;}\n#assembly-screen .refit-order:has([data-refit-key=
+1381	LITERAL	1	hand-frame-piece hand-deeds-replace
+1382	LITERAL	19	><img class=
+1383	LITERAL	15	><img alt=
+1384	LITERAL	1	).append(captainAlert),harborVoice&&(new MutationObserver(fitCaptainAlert).observe(harborVoice,{childList:!0,attributes:!0,attributeFilter:[
+1385	LITERAL	1	);harborBar&&(new MutationObserver(fitCaptainAlert).observe(harborBar,{childList:!0,attributes:!0,attributeFilter:[
+1386	LITERAL	1	]}),new ResizeObserver(fitCaptainAlert).observe(harborBar)),captainAlert&&new MutationObserver(fitCaptainAlert).observe(captainAlert,{childList:!0,attributes:!0,attributeFilter:[
+1387	LITERAL	2	,svg('<svg xmlns=
+1388	LITERAL	1	><circle cx=
+1389	LITERAL	1	).append(slate),slate.innerHTML='<div class=
+1390	LITERAL	1	><svg data-width=
+1391	LITERAL	2	><defs>\n<linearGradient id=
+1392	LITERAL	13	><stop stop-color=
+1393	LITERAL	2	><use class=
+1394	LITERAL	2	><g clip-path=
+1395	LITERAL	9	><g class=
+1396	LITERAL	1	><defs><linearGradient id=
+1397	LITERAL	1	><ellipse cy=
+1398	LITERAL	1	);function fitTopNotices(){if(wrap.classList.contains(
+1399	LITERAL	1	)}deedNotice&&(new MutationObserver(fitTopNotices).observe(deedNotice,{childList:!0,attributes:!0,attributeFilter:[
+1400	LITERAL	1	,`translate(${ex},${ey}) rotate(${clamp(.8*-x+vx*.035,-13,13)})`)}function stopPull(){raf&&cancelAnimationFrame(raf),raf=0,lastFrame=0}function spring(now){if(raf=0,drag)return;if(document.hidden||screenMode!==
+1401	LITERAL	1	));raf=requestAnimationFrame(spring)}function settle(){pull.classList.add(
+1402	LITERAL	1	)}}new MutationObserver(watchColumnEdges).observe(wrap,{attributes:!0,attributeFilter:[
+1403	LITERAL	1	,fitWatchSlate,{passive:!0})),new MutationObserver(fitWatchSlate).observe(wrap,{attributes:!0,attributeFilter:[
+1404	LITERAL	1	&&ContactDispersion.inspect().enabled&&ContactDispersion.prewarm(),typeof ShotArt!==
+1405	LITERAL	1	),fitQuote(),fitWatchSlate()}function visibility(){document.documentElement.classList.toggle(
+1406	LITERAL	1	;function syncCargo(){screen.classList.toggle(
+1407	LITERAL	1	&&handleAssemblyKey(new KeyboardEvent(
+1408	LITERAL	1	),s=getComputedStyle(board);c.font=`${s.fontWeight} 100px ${s.fontFamily}`,ratio=c.measureText(
+1409	LITERAL	1	><defs><g id=
+1410	DATA:medium	4	手绘 Canvas 矢量几何
+1411	DATA:COOL	3	HOLD
+1412	DATA:terminal	112	SEALED
+1413	DATA:surface	144	OPEN
+1414	DATA:DEEP	2	BRIDGE
+1415	DATA:TRUE_BLACKWATER	2	BLACKWATER
+1416	DATA:water	1	black water
+1417	DATA:qid	2	WN-LM-
+1418	DATA:qid	2	WN-LD-
+1419	DATA:key	2	WN-CITY
+1420	DATA:key	1	WN-UNDER
+1421	DATA:key	2	WN-LM
+1422	DATA:method	2	GET
+1423	DATA:panningModel	1	HRTF
+1424	DATA:POSITION	3	PASSING
+1425	DATA:NEW_CONTACT	1	STEADYING
+1426	DATA:PAUSED	1	HULL 
+1427	DATA:room	1	starboard gun room
+1428	DATA:bed	1	midship machinery bay
+1429	DATA:LOST	2	HULL BELOW 15%
+1430	DATA:EJECTION	1	SINKING
+1431	DATA:FLIGHT	2	SUBMERGE
+1432	DATA:PATROL	2	RAIDER
+1433	DATA:ENT	1	+q.id===r.targetId){e=q;break}e&&(e.rtHitAt=RT.seconds),e&&typeof FleetForms!==
+1434	DATA:LINE	1	FOLLOWING
+1435	DATA:PASS	1	TACTICAL LEG
+1436	DATA:projectileId	3	FORT-ORB-
+1437	DATA:id	2	FORT
+1438	DATA:D	1	Dastgerd Harbor
+1439	DATA:base	1	a crew hand
+1440	DATA:membrane_heat_injury	1	heat injury
+1441	DATA:failure	1	Ablahshikar's tether whip
+1442	DATA:collision	1	Ablahshikar's collision load
+1443	DATA:escape	1	ESC
+1444	DATA:caught	1	blow caught
+1445	DATA:LOOSE	2	MISSING
+1446	DATA:reason	2	SEVER
+1447	DATA:ALREADY_LINKED	1	CLAIMED
+1448	DATA:status	1	HOOKED
+1449	DATA:via	1	ENGORGE
+1450	DATA:GRAFTED	1	WELDED
+1451	DATA:GUN	1	STARBOARD GUN
+1452	DATA:MAIN	1	BR
+1453	DATA:DISENGAGING	1	SECURING
+1454	DATA:COMPLETE	1	WATCH COMPLETE
+1455	DATA:ACQUIRING	1	NO TARGET
+1456	DATA:status	1	ABORTED
+1457	DATA:FLOCK	1	BIO
+1458	DATA:FIX	1	RETURN
+1459	DATA:RESUME	1	Ⅱ PAUSE
+1460	DATA:shot	3	reckoning lost
+1461	DATA:boiler	1	senses fled
+1462	DATA:wreck	1	wreck mass
+1463	DATA:status	203	SAFE
+1464	DATA:template	1	released by a competent authority
+1465	DATA:template	1	Opened fire
+1466	DATA:template	1	Ceased fire
+1467	DATA:template	1	已确认 {VESSELS} 隶属 {FACTION}
+1468	DATA:template	1	Slight damage by splinters
+1469	DATA:subject	4	PART
+1470	DATA:template	1	{PERSON} 重返 {SHIP}。
+1471	DATA:template	1	{PERSON} 负伤。
+1472	DATA:template	1	{PERSON} 晋升为 {RANK}。
+1473	DATA:template	1	{MACHINERY} 暂时停机。
+1474	DATA:template	1	{MACHINERY} 受损。
+1475	DATA:template	1	{MACHINERY} 发生故障。
+1476	DATA:template	1	{MACHINERY} 彻底抛锚。
+1477	DATA:template	1	{MACHINERY} 已修复。
+1478	DATA:template	1	{MACHINERY} 运转如常。
+1479	DATA:subject	3	ZONE
+1480	DATA:subject	2	VESSEL
+1481	DATA:SERIOUS	1	MINOR
+1482	DATA:REFIT	1	FRAME WORK
+1483	DATA:PART	1	PARTS
+1484	DATA:part	1	The 
+1485	DATA:GRAFT	1	WELD
+1486	DATA:HOURGLASS	1	HOURGLASSES
+1487	DATA:corpse	1	fresh corpse
+1488	DATA:h	1	STAR
+1489	DATA:h	1	VOID
+1490	DATA:flesh	1	HEAD
+1491	DATA:scuttle	1	flood-cock scuttle
+1492	DATA:trigger	58	TURN
+1493	DATA:cargoReturn	3	ROSTER
+1494	DATA:CONFISCATED	1	RECLAIMED
+1495	DATA:CONFISCATED	1	REPLACED
+1496	DATA:ARRIVAL	1	CRAVING
+1497	DATA:to	4	RESTRAINT
+1498	DATA:profile	1	CRISIS
+1499	DATA:ARRIVAL	3	NORMAL
+1500	DATA:profile	1	ARRIVAL
+1501	DATA:CHAIN_WRAP	1	chain shot
+1502	DATA:cause	1	 in action
+1503	DATA:APPENDIX	1	CARGO
+1504	DATA:FORCED_CLEANING	1	FORCED CLEANING
+1505	DATA:WORK_CONTACT	1	WORK CONTACT
+1506	DATA:PRESSURE	2	PRESSURE
+1507	DATA:TRAUMA_PROBING	1	TRAUMA PROBING
+1508	DATA:RESPIRATORY_RESTRAINT	1	RESPIRATORY RESTRAINT
+1509	DATA:SUBMERSION	1	SUBMERSION
+1510	DATA:POLYP_GRAFT	1	POLYP GRAFT
+1511	DATA:FOUL_FEED	2	FOUL DOSE
+1512	DATA:GLASS_THROAT	2	GLASS THROAT
+1513	DATA:SENSORY_INFECTION	1	SENSORY INFECTION
+1514	DATA:CUT_FOR_SCRAP	1	CUT FOR SCRAP
+1515	DATA:LOWER_HOLD	1	KEEL
+1516	DATA:cls	4	rigid italic
+1517	DATA:cls	2	rigid italic red
+1518	DATA:MARK	1	INVERT THE HOURGLASS
+1519	DATA:INVERT	1	ETCH

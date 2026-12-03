@@ -1,12 +1,12 @@
 id	kind	count	en	zh
 1	LITERAL	2	,.49),edge:g.mix(g.P.shell,g.P.bone,.14),ridge:ridge,highlight:g.P.rim});function viscera(g,x,y,rx,ry,a=0,o={}){g.sac(x,y,rx,ry,a,{kind:	
 2	LITERAL	4	CHELICERAL RAM	螯肢撞角
-3	LITERAL	33	TRILOBITE	三叶虫
+3	CODE	33	TRILOBITE	三叶虫
 4	LITERAL	4	MALLEO / shield monitor	锤骨／巨盾监舰
-5	LITERAL	47	DREADNOUGHT	无畏舰
+5	CODE	47	DREADNOUGHT	无畏舰
 6	LITERAL	4	STYLON / stilt frigate	柱肢／高脚护卫舰
 7	LITERAL	4	SCHISMA / crescent hull	裂肢鲎／月形船
-8	LITERAL	39	RAY	鳐形舰
+8	CODE	39	RAY	鳐形舰
 9	LITERAL	4	TRICYST / brood carrier	三囊／孵化母舰
 10	LITERAL	4	PTERYGOT / claw battery	翼肢鲎／利爪炮列
 11	LITERAL	52	use strict	
@@ -16,11 +16,11 @@ id	kind	count	en	zh
 15	LITERAL	6	CERATAL INTERCEPTOR	角枝拦截舰
 16	LITERAL	8	SULPHUR NEXUS	硫磺枢纽
 17	LITERAL	6	PELAGIC HAMMER	远洋锤骨
-18	LITERAL	34	SQUID	乌贼舰
+18	CODE	34	SQUID	乌贼舰
 19	LITERAL	6	RETICULATE SEAMOTH	网纹海蛾
 20	LITERAL	6	VITREOUS SIPHON	玻璃虹吸管
 21	LITERAL	6	CHROMATIC MANTLE	幻彩外套膜
-22	LITERAL	40	CARAPACE	甲壳
+22	CODE	40	CARAPACE	甲壳
 23	LITERAL	6	SILICATE VAULT	石英穹窖
 24	LITERAL	6	CROOKED EURYPTER	曲肢广翅鲎
 25	LITERAL	2	],113]];for(const[d,b,cols,seed]of shields)film(g,d,b,cols,seed,.22),pores(g,d,b,	
@@ -34,15 +34,15 @@ id	kind	count	en	zh
 33	LITERAL	2	?map(fill):fill;if(thin&&typeof fs0===	
 34	LITERAL	2	contrast(3) brightness(0.7) blur(${r.toFixed(1)}px)	
 35	LITERAL	2	contrast(3) brightness(0.7) blur(${(r*3.4).toFixed(1)}px)	
-36	LITERAL	10	MADDER	茜草红
-37	LITERAL	10	PLUM	梅紫
-38	LITERAL	10	GRAPHITE	石墨灰
-39	LITERAL	10	INK	墨黑
+36	CODE	10	MADDER	茜草红
+37	CODE	10	PLUM	梅紫
+38	CODE	10	GRAPHITE	石墨灰
+39	CODE	10	INK	墨黑
 40	LITERAL	4	PTERYGOT / MEGARACHNE	翼肢鲎／巨蛛
 41	LITERAL	4	PTERYGOT / MIXOPTERUS	翼肢鲎／混足鲎
 42	LITERAL	4	PTERYGOT / STYLONURUS	翼肢鲎／柱肢鲎
 43	LITERAL	1	worker failed	
-44	LITERAL	19	CHAIN	铁链
+44	CODE	19	CHAIN	铁链
 45	LITERAL	2	v2 multi-source	
 46	LITERAL	1	width=device-width, initial-scale=1.0	
 47	LITERAL	3	Cinzel	
@@ -52,11 +52,11 @@ id	kind	count	en	zh
 51	LITERAL	2	Palatino Linotype	
 52	LITERAL	6	IBM Plex Mono	
 53	LITERAL	2	) format(	
-54	LITERAL	3	frame dossier	船架卷宗
-55	LITERAL	2	loose dossier	散件卷宗
+54	CODE	3	frame dossier	船架卷宗
+55	CODE	2	loose dossier	散件卷宗
 56	LITERAL	1	].helm-locked,#controls button[data-helm-action=	
 57	LITERAL	1	].helm-locked:hover,#controls button[data-helm-action=	
-58	LITERAL	70	BALL	实心圆弹
+58	CODE	70	BALL	实心圆弹
 59	LITERAL	16	CLEARED	已扫清
 60	LITERAL	9	SLAG	熔渣
 61	LITERAL	3	DAMAGED	受损
@@ -66,21 +66,21 @@ id	kind	count	en	zh
 65	LITERAL	1	Harbor repair cannot alter an active contact	港内修缮无法改动交战中的目标
 66	LITERAL	4	BASE-PORT-BATTERY	
 67	LITERAL	7	BASE-STARBOARD-BATTERY	
-68	LITERAL	29	Sullen Cord	愠索
-69	LITERAL	1	STYLONURUS	柱肢鲎
-70	LITERAL	1	OCELLAR	单眼
-71	LITERAL	34	Men of the Vane	旋羽之人
-72	LITERAL	1	INTERDICTOR	封锁舰
-73	LITERAL	41	Dogs Without Shoes	赤足之犬
-74	LITERAL	1	BROODKEEPER	育巢者
-75	LITERAL	31	Fourth Free	第四自由佣兵团
-76	LITERAL	1	HAMMER	锤骨
-77	LITERAL	1	NEXUS	枢纽
-78	LITERAL	2	LATTICE	栅格
-79	LITERAL	2	CORALCROWN	珊瑚冠
-80	LITERAL	2	TRICYST	三囊
-81	LITERAL	2	SEAMOTH	海蛾
-82	LITERAL	8	COMMANDER	指挥官
+68	COMPANY	29	Sullen Cord	愠索
+69	CODE	1	STYLONURUS	柱肢鲎
+70	CODE	1	OCELLAR	单眼
+71	COMPANY	34	Men of the Vane	旋羽之人
+72	CODE	1	INTERDICTOR	封锁舰
+73	COMPANY	41	Dogs Without Shoes	赤足之犬
+74	CODE	1	BROODKEEPER	育巢者
+75	COMPANY	31	Fourth Free	第四自由佣兵团
+76	CODE	1	HAMMER	锤骨
+77	CODE	1	NEXUS	枢纽
+78	CODE	2	LATTICE	栅格
+79	CODE	2	CORALCROWN	珊瑚冠
+80	CODE	2	TRICYST	三囊
+81	CODE	2	SEAMOTH	海蛾
+82	CODE	8	COMMANDER	指挥官
 83	LITERAL	1	Vanguard only belongs on a fresh departure	先锋编制仅适用于全新启航
 84	LITERAL	1	COMMAND	指挥
 85	LITERAL	3	Vitreous crown	玻璃之冠
@@ -101,7 +101,7 @@ id	kind	count	en	zh
 100	LITERAL	3	Jet black structural cuticle with saturated cyan, magenta and orange/yellow structural bands. No sandy or olive background colours. Patterns must follow plates and limb hinges, not evenly spread confetti.	漆黑结构几丁质外壳配以高饱和青、品红与橙黄色结构条带。禁用沙色或橄榄色底调。纹样须顺着甲板与肢节铰链延展，不可画成均匀撒落的彩纸屑。
 101	LITERAL	3	Olive silicate	橄榄石英
 102	LITERAL	3	Olive-clear mineral membrane held by ivory branch spars; fine white porosity. Use warm yellow-green only for the inner mass, reserve bright shell edges for the thick load paths.	橄榄清透矿物薄膜由象牙色分支桁条撑起，带有细腻白色孔隙。暖黄绿色仅用于内部质块，明亮壳缘留给主承重路径。
-103	LITERAL	16	ABLAHSHIKAR	阿布拉之猎
+103	CODE	16	ABLAHSHIKAR	阿布拉之猎
 104	LITERAL	14	DECORATIVE	装饰性
 105	LITERAL	3	FS-	
 106	LITERAL	1	FLEET	舰队
@@ -141,7 +141,7 @@ id	kind	count	en	zh
 140	LITERAL	1	});</script>\n<script id=	
 141	LITERAL	1	]}});</script>\n<script id=	
 142	LITERAL	12	DROWNED	沉溺
-143	LITERAL	7	HARBOR	港湾
+143	CODE	7	HARBOR	港湾
 144	LITERAL	2	&&module.exports&&(module.exports=api)}(typeof globalThis!==	
 145	LITERAL	22	BELFRY	钟楼
 146	LITERAL	6	LIGHT	灯火
@@ -178,7 +178,7 @@ id	kind	count	en	zh
 177	LITERAL	9	Void	虚空
 178	LITERAL	4	DOME	穹顶
 179	LITERAL	4	ARCADE	拱廊
-180	LITERAL	13	TOWER	高塔
+180	CODE	13	TOWER	高塔
 181	LITERAL	2	JUNCTION	交汇处
 182	LITERAL	14	STAIR	阶梯
 183	LITERAL	2	PIER	栈桥
@@ -327,27 +327,27 @@ id	kind	count	en	zh
 326	LITERAL	3	><div id=	
 327	LITERAL	1	><div aria-live=	
 328	LITERAL	1	></div><img alt=	
-329	LITERAL	1	>SHALL THE TALE CEASE HERE?</div><div class=	
+329	LITERAL	1	>SHALL THE TALE CEASE HERE?</div><div class=	>要退出游戏吗？</div><div class=
 330	LITERAL	1	>Y / N</div></div><div id=	
 331	LITERAL	2	></div><div id=	
 332	LITERAL	5	></div>\n<div class=	
 333	LITERAL	5	>\n<div id=	
 334	LITERAL	15	></div>\n<div id=	
-335	LITERAL	1	>\n<b>HELM PLATES</b>\n<div class=	
+335	LITERAL	1	>\n<b>HELM PLATES</b>\n<div class=	>\n<b>操舵面板</b>\n<div class=
 336	LITERAL	1	>\n<button class=	
-337	LITERAL	1	 hidden>Improvise Restraint</button>\n<button class=	
+337	LITERAL	1	 hidden>Improvise Restraint</button>\n<button class=	 hidden>权宜捆缚</button>\n<button class=
 338	LITERAL	1	>\n<figure id=	
 339	LITERAL	1	><blockquote class=	
-340	LITERAL	1	>I don't sleep, I don't dream, I whisper the scheme. We burn what we take and we take what we burn. I'll hew what you love and leave you the urn.</blockquote><cite class=	
-341	LITERAL	1	>Song of the Pure-Blood</cite></figure>\n<div id=	
+340	LITERAL	1	>I don't sleep, I don't dream, I whisper the scheme. We burn what we take and we take what we burn. I'll hew what you love and leave you the urn.</blockquote><cite class=	>吾不眠，亦不梦，唯低语计谋。吾等焚尽所掠，亦掠尽所焚。吾必斩断汝所钟爱，独留骨灰瓮予汝。</blockquote><cite class=
+341	LITERAL	1	>Song of the Pure-Blood</cite></figure>\n<div id=	>纯血之歌</cite></figure>\n<div id=
 342	LITERAL	1	><canvas height=	
 343	LITERAL	4	></canvas><canvas height=	
 344	LITERAL	1	></canvas><canvas aria-hidden=	
 345	LITERAL	1	></canvas><div aria-labelledby=	
 346	LITERAL	1	 hidden id=	
-347	LITERAL	1	>WELCOME TO THE CANDLE SEA</div><div class=	
-348	LITERAL	1	><p>From this watch you may steer where you please, trade with the harbors, and decide which quarrels merit powder. Scrap makes the voyage alive and may satisfy the city of Dastgerd, who wants twelve scrap by the date on the Watch Slate. Captains unwilling to pay may discover less courteous arrangements.</p><p>The Chainwater is crowded with armed powers pursuing fortunes of their own. A weak rival can end as salvage, while survivors may join the crew. A harbor welcoming Ablahshikar today may fear it tomorrow.</p><p>WASD or the arrows change course, Q/E fire the batteries, G lowers the hook beside wreckage, and Space spends an hourglass.</p><p>A fixed nearby contact unlocks F for the bridge. Q/E still fire from the chart; closing enemies warn before forcing contact. P opens Personnel, where the crew becomes far less anonymous. R opens the Frame Table.</p><p>When in doubt, open the Pilot Book [?]. When still in doubt, make a decision anyway.</p></div><button class=	
-349	LITERAL	1	>[ TAKE COMMAND ]</button></div><div aria-live=	
+347	LITERAL	1	>WELCOME TO THE CANDLE SEA</div><div class=	>欢迎来到万烛海</div><div class=
+348	LITERAL	1	><p>From this watch you may steer where you please, trade with the harbors, and decide which quarrels merit powder. Scrap makes the voyage alive and may satisfy the city of Dastgerd, who wants twelve scrap by the date on the Watch Slate. Captains unwilling to pay may discover less courteous arrangements.</p><p>The Chainwater is crowded with armed powers pursuing fortunes of their own. A weak rival can end as salvage, while survivors may join the crew. A harbor welcoming Ablahshikar today may fear it tomorrow.</p><p>WASD or the arrows change course, Q/E fire the batteries, G lowers the hook beside wreckage, and Space spends an hourglass.</p><p>A fixed nearby contact unlocks F for the bridge. Q/E still fire from the chart; closing enemies warn before forcing contact. P opens Personnel, where the crew becomes far less anonymous. R opens the Frame Table.</p><p>When in doubt, open the Pilot Book [?]. When still in doubt, make a decision anyway.</p></div><button class=	><p>自此更起，你可随心掌舵驶向四方，与各处港口通商，并自行决断哪场争端值得动用火药。废料维系着航程生机，亦可用于满足王城之索求——依更次石板所示期限，王城索要十二份废料。不愿缴付的船长，或许会领教到不那么客气的规矩。</p><p>链水之上遍布武装势力，各自追逐前程。弱小的对手可沦为打捞残骸，生还者或可收入麾下。今日敞门迎候“阿布拉之猎”的港口，明日或许便会对她心生畏惧。</p><p>WASD 或方向键转向，Q／E 两侧炮列开火，G 于残骸旁下钩，空格键消耗一具沙漏。</p><p>近旁固定目标可按 F 启用舰桥接舷。海图上仍可按 Q／E 开炮；逼近的敌舰在强行接舷前会发出警示。按 P 打开船员名录，船员于此不再只是无名之辈。按 R 打开船架台。</p><p>拿不准时，翻开领航书 [?]。仍拿不准，那就自己拿个主意吧。</p></div><button class=
+349	LITERAL	1	>[ TAKE COMMAND ]</button></div><div aria-live=	>[ 接掌船舵 ]</button></div><div aria-live=
 350	LITERAL	1	></div></div>\n<div hidden=	
 351	LITERAL	4	></div>\n<div aria-live=	
 352	LITERAL	1	>\n<div aria-live=	
@@ -361,57 +361,57 @@ id	kind	count	en	zh
 360	LITERAL	1	></div></div>\n<div aria-hidden=	
 361	LITERAL	6	>\n<div class=	
 362	LITERAL	21	><span class=	
-363	LITERAL	1	>PERSONNEL</span><span id=	
+363	LITERAL	1	>PERSONNEL</span><span id=	>船员</span><span id=
 364	LITERAL	27	></span><span class=	
 365	LITERAL	2	></span><span id=	
 366	LITERAL	1	></span></div>\n<main>\n<section class=	
-367	LITERAL	1	><span></span><span></span><span>NAME</span><span>STATE</span><span>ZONE</span></div>\n<div class=	
+367	LITERAL	1	><span></span><span></span><span>NAME</span><span>STATE</span><span>ZONE</span></div>\n<div class=	><span></span><span></span><span>姓名</span><span>状态</span><span>舱区</span></div>\n<div class=
 368	LITERAL	7	><span id=	
 369	LITERAL	2	></span><div><button id=	
-370	LITERAL	2	>[←] PAGE</button> <button id=	
-371	LITERAL	1	>[→] PAGE</button> <button id=	
-372	LITERAL	1	>[C] CARGO</button></div></div>\n</div></section>\n<section class=	
+370	LITERAL	2	>[←] PAGE</button> <button id=	>[←] 上一页</button> <button id=
+371	LITERAL	1	>[→] PAGE</button> <button id=	>[→] 下一页</button> <button id=
+372	LITERAL	1	>[C] CARGO</button></div></div>\n</div></section>\n<section class=	>[C] 货舱</button></div></div>\n</div></section>\n<section class=
 373	LITERAL	1	>\n<div><div class=	
 374	LITERAL	8	></div><div class=	
 375	LITERAL	3	></div></div>\n<div class=	
 376	LITERAL	4	><div><div class=	
-377	LITERAL	1	>KNOWN</div><div class=	
+377	LITERAL	1	>KNOWN</div><div class=	>已知</span><div class=
 378	LITERAL	1	></div></div><div id=	
 379	LITERAL	1	 hidden><div class=	
-380	LITERAL	1	>RATING</div><div class=	
+380	LITERAL	1	>RATING</div><div class=	>评定</span><div class=
 381	LITERAL	1	></div></div></div>\n<div>\n<div class=	
-382	LITERAL	1	>NERVE RESPONSE</div><div class=	
-383	LITERAL	1	>PERMANENT</div><div class=	
-384	LITERAL	1	>SOMATIC / CONDITION</div><div class=	
+382	LITERAL	1	>NERVE RESPONSE</div><div class=	>神经反应</span><div class=
+383	LITERAL	1	>PERMANENT</div><div class=	>永久伤痕</span><div class=
+384	LITERAL	1	>SOMATIC / CONDITION</div><div class=	>躯体／状况</span><div class=
 385	LITERAL	1	> <button id=	
-386	LITERAL	1	>APPENDIX</button> <button id=	
-387	LITERAL	1	>CARGO</button></div>\n</div>\n<div class=	
+386	LITERAL	1	>APPENDIX</button> <button id=	>附录</button> <button id=
+387	LITERAL	1	>CARGO</button></div>\n</div>\n<div class=	>货舱</button></div>\n</div>\n<div class=
 388	LITERAL	3	></div></div><div class=	
-389	LITERAL	1	>INTERVENTION</span><span id=	
+389	LITERAL	1	>INTERVENTION</span><span id=	>处置</span><span id=
 390	LITERAL	1	></span></div><div class=	
 391	LITERAL	1	><span>&gt;</span><span class=	
 392	LITERAL	1	><input aria-label=	
 393	LITERAL	1	>_</span></span></div><div class=	
 394	LITERAL	1	></div></div>\n</div>\n</div></section>\n<section class=	
-395	LITERAL	1	>KNOWN / HISTORY // Significant changes only.</div></div><div class=	
+395	LITERAL	1	>KNOWN / HISTORY // Significant changes only.</div></div><div class=	>已知／履历 // 仅记重大变动。</div></div><div class=
 396	LITERAL	1	 hidden></div><div class=	
-397	LITERAL	1	>[→] PAGE</button> </div></div></div></section>\n<section class=	
-398	LITERAL	1	>SHIP STORES // ALLOCATION</div></div><div class=	
-399	LITERAL	1	>OBJECT DOSSIER</div><div class=	
+397	LITERAL	1	>[→] PAGE</button> </div></div></div></section>\n<section class=	>[→] 下一页</button> </div></div></div></section>\n<section class=
+398	LITERAL	1	>SHIP STORES // ALLOCATION</div></div><div class=	>船用物资 // 配给</div></div><div class=
+399	LITERAL	1	>OBJECT DOSSIER</div><div class=	>物件档案</div><div class=
 400	LITERAL	1	></div></div>\n</div><div class=	
-401	LITERAL	1	><span>[↑/↓] SELECT // [1-9,0] INDEX</span></div></section>\n</main>\n<div class=	
-402	LITERAL	1	>[1-9,0] OPEN // [←/→] PAGE // [C] CARGO</span><span id=	
+401	LITERAL	1	><span>[↑/↓] SELECT // [1-9,0] INDEX</span></div></section>\n</main>\n<div class=	><span>[↑/↓] 选择 // [1-9,0] 索引</span></div></section>\n</main>\n<div class=
+402	LITERAL	1	>[1-9,0] OPEN // [←/→] PAGE // [C] CARGO</span><span id=	>[1-9,0] 打开 // [←/→] 翻页 // [C] 货舱</span><span id=
 403	LITERAL	1	></span></div>\n</div></div>\n</div>\n<div aria-hidden=	
 404	LITERAL	1	>\n<header id=	
-405	LITERAL	1	><strong>Frame Table</strong></div><nav class=	
+405	LITERAL	1	><strong>Frame Table</strong></div><nav class=	><strong>船架台</strong></div><nav class=
 406	LITERAL	2	><button type=	
-407	LITERAL	1	>Whole vessel</button><button type=	
-408	LITERAL	1	>Inspect part</button></nav><button type=	
-409	LITERAL	1	><kbd>R</kbd> Return to the helm <span aria-hidden=	
+407	LITERAL	1	>Whole vessel</button><button type=	>全舰概览</button><button type=
+408	LITERAL	1	>Inspect part</button></nav><button type=	>检视部件</button></nav><button type=
+409	LITERAL	1	><kbd>R</kbd> Return to the helm <span aria-hidden=	><kbd>R</kbd> 返回舵位 <span aria-hidden=
 410	LITERAL	1	>↗</span></button></header>\n<div id=	
 411	LITERAL	1	><pre id=	
 412	LITERAL	1	 hidden></pre><div class=	
-413	LITERAL	1	><span><kbd>↑ ↓ ← →</kbd> Inspect the frame</span><span><kbd>TAB</kbd> Frame / cargo</span></div>\n<div id=	
+413	LITERAL	1	><span><kbd>↑ ↓ ← →</kbd> Inspect the frame</span><span><kbd>TAB</kbd> Frame / cargo</span></div>\n<div id=	><span><kbd>↑ ↓ ← →</kbd> 检视船架</span><span><kbd>TAB</kbd> 船架／货舱</span></div>\n<div id=
 414	LITERAL	1	>\n<pre aria-hidden=	
 415	LITERAL	1	></pre>\n<div aria-hidden=	
 416	LITERAL	1	,c.font=`700 11px ${CANVAS_FONT_MATRIX}`,c.textAlign=	
@@ -468,9 +468,9 @@ id	kind	count	en	zh
 467	LITERAL	1	))return!0}return!1}function cutSystems(e,s){if(s.combatStatus=	
 468	LITERAL	1	,byPlayer:!!RT.active,seen:typeof canSeeEntity===	
 469	LITERAL	1	&&raiderHead(c,L,B),c.restore()}function joints(){}function paintFins(c,family,L,B,key=	
-470	LITERAL	33	Brass Limb	黄铜肢
+470	COMPANY	33	Brass Limb	黄铜肢
 471	LITERAL	1	BASE-AUX-	
-472	LITERAL	32	GRAPE	葡萄弹
+472	CODE	32	GRAPE	葡萄弹
 473	LITERAL	8	COMMIT	投入交战
 474	LITERAL	8	SALVO	齐射
 475	LITERAL	4	STERN	船尾
@@ -481,12 +481,12 @@ id	kind	count	en	zh
 480	LITERAL	3	SCOUT	侦察
 481	LITERAL	4	PICKET	哨戒
 482	LITERAL	4	BREAK	脱离
-483	LITERAL	7	RETREAT	撤退
+483	CODE	7	RETREAT	撤退
 484	LITERAL	3	FORMATION	编队
 485	LITERAL	1	ALIGN	对齐
 486	LITERAL	1	command signal skipped	已跳过指挥信号
 487	LITERAL	8	PORT	左舷
-488	LITERAL	4	ACQUIRE	捕获目标
+488	CODE	4	ACQUIRE	捕获目标
 489	LITERAL	4	OBSERVING	观察中
 490	LITERAL	8	SEARCH	搜索
 491	LITERAL	1	),void phase(a,	
@@ -566,24 +566,24 @@ id	kind	count	en	zh
 565	LITERAL	1	)return`Replacement pins crowd ${region}; later load has ovalled the older holes.`;if(def.repairStyle===	
 566	LITERAL	1	)return`Layered patch work covers warped edges from earlier repairs at ${region}.`;if(def.repairStyle===	
 567	LITERAL	1	)return`Repair work covers an older load fracture at ${region}.`;return`Repair work covers older load distortion at ${region}.`}if(def.vulnerability===	
-568	LITERAL	1	Impact craters crowd ${region} after repeated gunfire.	反复炮击之后，${region} 密布弹坑。
-569	LITERAL	1	Heat scale has thickened over ${region} after repeated overheating.	反复过热之后，${region} 的热垢增厚了。
-570	LITERAL	1	Salt pitting has deepened at ${region} under repeated flooding.	反复进水之后，${region} 的盐蚀坑加深了。
-571	LITERAL	1	Repeated collision load has crumpled ${region}.	反复撞击，把 ${region} 挤皱了。
-572	LITERAL	1	Repeated tether load has cut several grooves into ${region}.	反复的系索拉力，在 ${region} 上勒出了几道槽。
-573	LITERAL	1	Steam scorching has darkened ${region} after repeated exposure.	反复蒸汽灼烧之后，${region} 发黑了。
-574	LITERAL	1	Chemical injury has ragged ${region} after repeated toxic contact.	反复接触毒物，化学损伤把 ${region} 啃得参差不齐。
-575	LITERAL	1	Repeated toxic contact has roughened ${region}.	反复接触毒物，${region} 变得粗糙。
-576	LITERAL	1	Repeated injury has widened the laceration at ${region}.	反复受伤，${region} 的裂口变宽了。
-577	LITERAL	1	Repeated injury has opened several narrow tears at ${region}.	反复受伤，${region} 裂开了几道窄口。
-578	LITERAL	1	Branching fractures cross ${region} after repeated damage.	反复损伤之后，枝状裂纹横贯 ${region}。
-579	LITERAL	1	Repeated scalding has roughened ${region}.	反复烫灼之后，${region} 变得粗糙不堪。
-580	LITERAL	1	Repeated heat injury has damaged ${region}.	反复受热损伤之后，${region} 已经破损。
-581	LITERAL	1	Repeated heating has damaged ${region}.	反复受热之后，${region} 已经破损。
-582	LITERAL	1	Repeated load has distorted ${region}.	反复承压之后，${region} 已经扭曲变形。
-583	LITERAL	1	Repeated damage has distorted ${region}.	反复受创之后，${region} 已经扭曲变形。
-584	LITERAL	1	Deep pitting runs under thick green corrosion crust at ${region}.	${region} 厚厚的绿色锈壳下，是深深的蚀坑。
-585	LITERAL	1	Shallow pitting runs under green corrosion crust at ${region}.	${region} 绿锈壳下，是浅浅的蚀坑。
+568	UI	1	Impact craters crowd {{1}} after repeated gunfire.	反复炮击之后，{{1}} 密布弹坑。
+569	UI	1	Heat scale has thickened over {{1}} after repeated overheating.	反复过热之后，{{1}} 的热垢增厚了。
+570	UI	1	Salt pitting has deepened at {{1}} under repeated flooding.	反复进水之后，{{1}} 的盐蚀坑加深了。
+571	UI	1	Repeated collision load has crumpled {{1}}.	反复撞击，把 {{1}} 挤皱了。
+572	UI	1	Repeated tether load has cut several grooves into {{1}}.	反复的系索拉力，在 {{1}} 上勒出了几道槽。
+573	UI	1	Steam scorching has darkened {{1}} after repeated exposure.	反复蒸汽灼烧之后，{{1}} 发黑了。
+574	UI	1	Chemical injury has ragged {{1}} after repeated toxic contact.	反复接触毒物，化学损伤把 {{1}} 啃得参差不齐。
+575	UI	1	Repeated toxic contact has roughened {{1}}.	反复接触毒物，{{1}} 变得粗糙。
+576	UI	1	Repeated injury has widened the laceration at {{1}}.	反复受伤，{{1}} 的裂口变宽了。
+577	UI	1	Repeated injury has opened several narrow tears at {{1}}.	反复受伤，{{1}} 裂开了几道窄口。
+578	UI	1	Branching fractures cross {{1}} after repeated damage.	反复损伤之后，枝状裂纹横贯 {{1}}。
+579	UI	1	Repeated scalding has roughened {{1}}.	反复烫灼之后，{{1}} 变得粗糙不堪。
+580	UI	1	Repeated heat injury has damaged {{1}}.	反复受热损伤之后，{{1}} 已经破损。
+581	UI	1	Repeated heating has damaged {{1}}.	反复受热之后，{{1}} 已经破损。
+582	UI	1	Repeated load has distorted {{1}}.	反复承压之后，{{1}} 已经扭曲变形。
+583	UI	1	Repeated damage has distorted {{1}}.	反复受创之后，{{1}} 已经扭曲变形。
+584	UI	1	Deep pitting runs under thick green corrosion crust at {{1}}.	{{1}} 厚厚的绿色锈壳下，是深深的蚀坑。
+585	UI	1	Shallow pitting runs under green corrosion crust at {{1}}.	{{1}} 绿锈壳下，是浅浅的蚀坑。
 586	LITERAL	1	).toLowerCase().replace(/[^a-z' ]+/g,	
 587	LITERAL	1	?item.key:item}function cargoCharred(item){return!(!item||typeof item!==	
 588	LITERAL	1	||!item.charred)}function cargoIllicit(item){return!(!item||typeof item!==	
@@ -616,14 +616,14 @@ id	kind	count	en	zh
 615	LITERAL	1	Crew	船员
 616	LITERAL	1	<span class="stat-fill" style="--fill:${whole}"></span>	
 617	LITERAL	1	class="stat-line stat-fuse"	
-618	LITERAL	1	SWORN // ${n}	已立誓 // ${n}
-619	LITERAL	1	SPARK STRUCK // ${n}	火星迸现 // ${n}
-620	LITERAL	1	SPARK QUENCHED // ${n}	火星熄灭 // ${n}
-621	LITERAL	1	SWALLOWED IT // ${n}	一口吞下 // ${n}
-622	LITERAL	1	UNMOORED // ${n}	已解缆 // ${n}
-623	LITERAL	1	HOLLOW // ${n}	空洞 // ${n}
-624	LITERAL	1	LOST // ${n}	失落 // ${n}
-625	LITERAL	1	${s.title} STRIPPED // ${n}	${s.title} 已剥除 // ${n}
+618	UI	1	SWORN // {{1}}	已立誓 // {{1}}
+619	UI	1	SPARK STRUCK // {{1}}	火星迸现 // {{1}}
+620	UI	1	SPARK QUENCHED // {{1}}	火星熄灭 // {{1}}
+621	UI	1	SWALLOWED IT // {{1}}	一口吞下 // {{1}}
+622	UI	1	UNMOORED // {{1}}	已解缆 // {{1}}
+623	UI	1	HOLLOW // {{1}}	空洞 // {{1}}
+624	UI	1	LOST // {{1}}	失落 // {{1}}
+625	UI	1	{{1}} STRIPPED // {{2}}	{{1}} 已剥除 // {{2}}
 626	LITERAL	1	t it?",VIGIL:"Lucidity returns to those posted near it. Quite the soothing little trinket!",REACH:"The hook can be cast a cell wider than the common tackle.",APPLAUSE:"Oh, everyone loves a grand show! The wretches stationed nearby forget all about their pride.",CHOIR:"The manifold sings away the crew	
 627	LITERAL	1	${name} // ${PART_RULE_TEXT[rule]}	
 628	LITERAL	3	TANKAGE	储油舱
@@ -676,7 +676,7 @@ id	kind	count	en	zh
 675	LITERAL	2	;else rec.reason=	
 676	LITERAL	2	FIELD CAPACITY / GROUP INACTIVE	战地容量 / 班组未激活
 677	LITERAL	2	FIELD CAPACITY	战地容量
-678	LITERAL	5	VALID	有效
+678	CODE	5	VALID	有效
 679	LITERAL	2	CORE	核心
 680	LITERAL	6	SPALL	碎裂飞片
 681	LITERAL	3	EMPTY	空置
@@ -698,7 +698,7 @@ id	kind	count	en	zh
 697	LITERAL	1	P-GRAPE-PLATE	
 698	LITERAL	1	P-GRAPE-IN	
 699	LITERAL	4	STRUCTURE	结构
-700	LITERAL	45	CREW	船员
+700	CODE	45	CREW	船员
 701	LITERAL	3	TARGET	目标
 702	LITERAL	2	GRAPE-FIXTURE	
 703	LITERAL	2	GRAPE-GUN	
@@ -722,23 +722,23 @@ id	kind	count	en	zh
 721	LITERAL	1	;return`\n\nThere is a little script scrawled into the surface. It reads ${n}${/[.!?\u2026]$/.test(n)?	
 722	LITERAL	1	)return`Etched-Bone Passage Compact / Founder’s Skull-Seal\n\nDastgerd’s winchmen heed exactly 2 currencies: murder and older murder. You're holding the severed crown of the Ablahshikar's first master. A winch cable drew it from a sunken crypt by the hinder skull, laying bare cuts graven through the bone, graven with laws predating the outer harbor walls.${founderSealScript()}\n\nSlam the skull onto a trading slab, would you please? Those insatiable wharf rats will cast their eyes downward the second they catch sight of the etchings. Sluice gates will grind open and the crew will load your ammunition trembling.`;if(key===	
 723	LITERAL	1	;return`OPTIC NERVE LOADED\n\nThe cup gapes excessively wide by engineering standards. Splicing a human optic nerve into the cup requires handfuls of whale blubber and asbestos.\n\nThe makers built this socket awaiting a meat photoreceptor of these exact dimensions. The cup suits light-taking flesh of near human bulk whose form departs from human anatomy. Strands of carbonized tissue are fused to the innermost walls, relics of multiple corpses previously fed into the hollow. ${ending}`}if(key===	
-724	LITERAL	1	>Object under glass</div><div class=	
-725	LITERAL	1	>◇</span><h2>No object selected</h2><p>Choose a part on the frame, or select a loose part below.</p><p class=	
-726	LITERAL	1	><kbd>TAB</kbd> Frame / cargo<br><kbd>↑ ↓ ← →</kbd> Move between parts</p></div>');if(part.kind===	
+724	LITERAL	1	>Object under glass</div><div class=	>窥镜下的物件</div><div class=
+725	LITERAL	1	>◇</span><h2>No object selected</h2><p>Choose a part on the frame, or select a loose part below.</p><p class=	>◇</span><h2>未选中物件</h2><p>请在船架上择一部件，或于下方挑选散件。</p><p class=
+726	LITERAL	1	><kbd>TAB</kbd> Frame / cargo<br><kbd>↑ ↓ ← →</kbd> Move between parts</p></div>');if(part.kind===	><kbd>TAB</kbd> 船架／货舱<br><kbd>↑ ↓ ← →</kbd> 在部件间移动</p></div>');if(part.kind===
 727	LITERAL	1	).toUpperCase(),parentLine=dm?`<br><span class=	
-728	LITERAL	1	>PARENT // ${escapeHtml(dm.parentUid)}</span>`:	
+728	LITERAL	1	>PARENT // ${escapeHtml(dm.parentUid)}</span>`:	>母体 // ${escapeHtml(dm.parentUid)}</span>`:
 729	LITERAL	1	>${workWord.toLowerCase()} position</span><h2>${escapeHtml(cutName)}</h2>${dm?`<span class=	
-730	LITERAL	1	>On ${escapeHtml(dm.parentUid)}</span>`:	
+730	LITERAL	1	>On ${escapeHtml(dm.parentUid)}</span>`:	>位于 ${escapeHtml(dm.parentUid)}</span>`:
 731	LITERAL	1	}</header><section class=	
-732	LITERAL	1	><h3>${workWord} load</h3><p>${cargoVisual?escapeHtml(cargoVisual.label):	
+732	LITERAL	1	><h3>${workWord} load</h3><p>${cargoVisual?escapeHtml(cargoVisual.label):	><h3>${workWord} 载荷</h3><p>${cargoVisual?escapeHtml(cargoVisual.label):
 733	LITERAL	1	}</p></section><p class=	
-734	LITERAL	1	>Use the arrow keys to choose a position on the frame.</p><div class=	
-735	LITERAL	1	><kbd>ENTER</kbd><span>Begin ${workWord.toLowerCase()}</span></button><button type=	
+734	LITERAL	1	>Use the arrow keys to choose a position on the frame.</p><div class=	>使用方向键在船架上选定位置。</p><div class=
+735	LITERAL	1	><kbd>ENTER</kbd><span>Begin ${workWord.toLowerCase()}</span></button><button type=	><kbd>ENTER</kbd><span>开始${workWord.toLowerCase()}</span></button><button type=
 736	LITERAL	1	)station=actions.onBench?`WORK BENCH // ${activeRefit?.progress||0}/${activeRefit?.total||0}`:	
 737	LITERAL	2	;else if(part.kind===	
 738	LITERAL	1	).toUpperCase()} // ${refitIsFlesh(meta)?	
 739	LITERAL	1	}`}else station=`${String(part.slot||	
-740	LITERAL	1	;conditionText=`<span>Integrity <strong>${meta.integrity}<small> / ${meta.maxIntegrity}</small></strong></span>${status!==	
+740	LITERAL	1	;conditionText=`<span>Integrity <strong>${meta.integrity}<small> / ${meta.maxIntegrity}</small></strong></span>${status!==	;conditionText=`<span>完好度 <strong>${meta.integrity}<small> / ${meta.maxIntegrity}</small></strong></span>${status!==
 741	LITERAL	1	?`<span class=	
 742	LITERAL	1	}</span> ${escapeHtml(historyEventLabel(meta,h))}`).join(	
 743	LITERAL	1	))}else if(part.kind===	
@@ -746,17 +746,17 @@ id	kind	count	en	zh
 745	LITERAL	1	))} receiving family // loose`}else frameText=	
 746	LITERAL	1	)):'<span class=	
 747	LITERAL	1	;return`${escapeHtml(safeFrameMountName(m))}:${dm?.index||0} [${child?escapeHtml(child.uid):	
-748	LITERAL	1	}]${support}`});createdText=`<br><br><b>CREATES</b><br><span class=	
+748	LITERAL	1	}]${support}`});createdText=`<br><br><b>CREATES</b><br><span class=	}]${support}`});createdText=`<br><br><b>生成切口</b><br><span class=
 749	LITERAL	1	refit-order-title refit-action	
 750	LITERAL	1	}><kbd>${key}</kbd><span>${escapeHtml(label.toLowerCase())}</span></button>${bill?`<div class=	
 751	LITERAL	1	}${reason?`<p class=	
-752	LITERAL	1	>At the shipwright’s</div><div class=	
-753	LITERAL	1	,label,!0,`<span>${activeFrameWork.progress||0} of ${activeFrameWork.total||0} hourglasses</span>`))}else if(part.kind===	
-754	LITERAL	1	,actions.render.enabled,`<span>Fuel <strong>+${actions.render.fuel}</strong></span><span>Heat <strong>+10</strong></span>`,actions.render.reason)),actionRows.push(order(	
-755	LITERAL	1	,!0,`<span>Yield <strong>${actions.cut.scrap||refitScrapValue(part.meta)}</strong> scrap</span>`)):actions.cut.reason&&actionRows.push(`<p class=	
+752	LITERAL	1	>At the shipwright’s</div><div class=	>在船匠处</div><div class=
+753	LITERAL	1	,label,!0,`<span>${activeFrameWork.progress||0} of ${activeFrameWork.total||0} hourglasses</span>`))}else if(part.kind===	,label,!0,`<span>${activeFrameWork.progress||0} / ${activeFrameWork.total||0} 沙漏</span>`))}else if(part.kind===
+754	LITERAL	1	,actions.render.enabled,`<span>Fuel <strong>+${actions.render.fuel}</strong></span><span>Heat <strong>+10</strong></span>`,actions.render.reason)),actionRows.push(order(	,actions.render.enabled,`<span>燃料 <strong>+${actions.render.fuel}</strong></span><span>热量 <strong>+10</strong></span>`,actions.render.reason)),actionRows.push(order(
+755	LITERAL	1	,!0,`<span>Yield <strong>${actions.cut.scrap||refitScrapValue(part.meta)}</strong> scrap</span>`)):actions.cut.reason&&actionRows.push(`<p class=	,!0,`<span>产出 <strong>${actions.cut.scrap||refitScrapValue(part.meta)}</strong> 废料</span>`)):actions.cut.reason&&actionRows.push(`<p class=
 756	LITERAL	1	>${workReason(actions.cut.reason)}</p>`)}else part.kind!==	
 757	LITERAL	1	?actionRows.push('<p class=	
-758	LITERAL	1	>No repairs needed.</p>'):actionRows.push(order(	
+758	LITERAL	1	>No repairs needed.</p>'):actionRows.push(order(	>无需修缮。</p>'):actionRows.push(order(
 759	LITERAL	1	>---<\/span>)\s*$/.test(body)?`<section class=	
 760	LITERAL	1	?'<p class=	
 761	LITERAL	1	;pane.innerHTML=`<header class=	
@@ -881,7 +881,7 @@ id	kind	count	en	zh
 880	LITERAL	2	+q.id===ship.id);if(rec.destroyed||rec.stale||ContactDerelict.is(ship)||ContactDerelict.is(e)||!ContactVesselIdentity.biological(e)||typeof FleetForms!==	
 881	LITERAL	1	,c.drawImage(target.buffer.canvas,0,0,target.size,target.size,target.x,target.y,target.size,target.size),c.restore()),typeof FireLight!==	
 882	LITERAL	1	,drawLogicalArt(c,key,p,rot,alpha,cp,self?null:ink),void c.restore();drawLogicalArt(c,key,{x:p.x+1.4,y:p.y+1.4},rot,alpha*.26,cp,self?	
-883	LITERAL	1	LIGHTER	驳船
+883	CODE	1	LIGHTER	驳船
 884	LITERAL	2	,c.font=`700 8px ${CANVAS_FONT_MATRIX}`,c.textAlign=	
 885	LITERAL	1	${displayReason(q.reason,null,snap)} // DISCHARGE	
 886	LITERAL	1	700 8px ${CANVAS_FONT_MATRIX}	
@@ -910,7 +910,7 @@ id	kind	count	en	zh
 909	LITERAL	2	Starboard gun	右舷炮
 910	LITERAL	1	,selected=String(rec.ship.id)===String(target?.ship.id);return`<button type=	
 911	LITERAL	1	LIVE	实时
-912	LITERAL	1	<div class="rt-no-returns">NO CONTACT RETURN</div>	
+912	LITERAL	1	<div class="rt-no-returns">NO CONTACT RETURN</div>	<div class="rt-no-returns">无接触回波</div>
 913	LITERAL	1	FRAME / MAIN	船架 / 主体
 914	LITERAL	1	FRAME / SENSOR	船架 / 感测
 915	LITERAL	1	FRAME / INSTRUMENTS	船架 / 仪表
@@ -992,7 +992,7 @@ id	kind	count	en	zh
 991	LITERAL	1	||typeof closePersonnel!==	
 992	LITERAL	1	,redbrine:`Red brine drags ${hand} through the scupper line. Crew -1.`,underwharf:`The under-wharf gate admits ${hand}. Crew -1.`,refit:	
 993	LITERAL	1	,toxic:`Toxic line-fog gets under ${hand}'s scarf. Crew -1.`,boiler:`The Heretic Mud-Boiler scalds ${hand} down to bone in brown steam. Crew -1.`,save:	
-994	LITERAL	1	Year ${n} of the Pact.	契约第 ${n} 年。
+994	UI	1	Year {{1}} of the Pact.	契约第 {{1}} 年。
 995	LITERAL	2	Make no mistake, for the vengeful bastard remembers the <i>Ablahshikar.</i>	休要心存侥幸，那记仇的杂种可牢牢记着 <i>阿布拉之猎</i>。
 996	LITERAL	1	<span class="warn">${names.map(escapeHtml).join(" · ")}</span><br>	
 997	LITERAL	1	)+`<span class=	
@@ -1013,8 +1013,8 @@ id	kind	count	en	zh
 1012	LITERAL	1	}),clearAshoreSaveSnapshot(),thawSeaFromAshore(!0),autosaveVoyage(),render(),{bucket:1,kind:kind,via:via,persisted:!0}}function abortAshoreUnavailable(token){if(token!==ashoreOpenToken)return;thawSeaFromAshore(!0),world.ashoreEntered=!1,persistAshoreVoyageSync(),autosaveVoyage(),addLog(	
 1013	LITERAL	1	,ashoreOnKey,!0),!0}function enterDastgerdAshore(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(	
 1014	LITERAL	1	,clearAshoreSaveSnapshot(),persistAshoreVoyageSync(),openAshoreOverlay({resume:!1}),!0}function resumeAshoreOverlay(){if(!ENABLE_1_0_GATES||world.ashoreEntered!==	
-1015	LITERAL	1	>The Captain craves a night of unholy errands ashore. Go on, we won’t pry about the details.</span><br><button onclick=	
-1016	LITERAL	1	>Rent a flophouse cot / 8 hourglasses</button><br>':	
+1015	LITERAL	1	>The Captain craves a night of unholy errands ashore. Go on, we won’t pry about the details.</span><br><button onclick=	>船长渴望上岸办一晚见不得光的差事。去吧，细枝末节我们不会打听。</span><br><button onclick=
+1016	LITERAL	1	>Rent a flophouse cot / 8 hourglasses</button><br>':	>租下等客舍床铺 / 8 沙漏</button><br>':
 1017	LITERAL	1	}function craftNight(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(	
 1018	LITERAL	1	&&setTile(n.x,n.y,n.rtNestWater),!1})}}function spawn(x,y,{radius:radius=3,ambient:ambient=!1,name:name=	
 1019	LITERAL	1	&&(cost+=1)),cost}function applySkyMapEdict(){if(isSky(	
@@ -1030,31 +1030,31 @@ id	kind	count	en	zh
 1029	LITERAL	1	We bust open a tepid wine cask. Scrap +4, fuel +18.	砸开一桶温酒。废料 +4，燃料 +18。
 1030	LITERAL	1	Steam scalds verdigris off the dials.	蒸汽把表盘上的铜绿烫掉了。
 1031	LITERAL	1	High steam flushes down the quarantine line and strips the copper-green sweat off it in sheets. Purge +${gain}.	高压蒸汽沿隔离线冲刷而下，将铜绿汗整片剥落。净化 +${gain}。
-1032	LITERAL	1	Boiling exhaust cooks the rot right off ${hand} but something necessary drops into the gutter. Crew -1.	滚沸的废气将腐烂从 ${hand} 身上连皮带肉熟透剥离，却也有什么紧要之物随之坠入排水沟。船员 -1。
+1032	UI	1	Boiling exhaust cooks the rot right off {{1}} but something necessary drops into the gutter. Crew -1.	滚沸的废气将腐烂从 {{1}} 身上连皮带肉熟透剥离，却也有什么紧要之物随之坠入排水沟。船员 -1。
 1033	LITERAL	1	))}}function verdigrisEntity(e){if(!e||e.hull<=0)return;if(e.faction===	
-1034	LITERAL	1	;if(v.cleared)return'<br>Verdigris Sweat: <span class=	
-1035	LITERAL	1	>quenched</span>';return`<br>Verdigris Sweat: <span class=	
-1036	LITERAL	1	>course ${v.phase}</span> · purge <span class=	
-1037	LITERAL	1	>${v.purge}</span>/12 · sores <span class=	
-1038	LITERAL	1	;if(v.cutBerth)return'<br>Vermilion Berth: <span class=	
-1039	LITERAL	1	>cut berth</span>';if(v.redGapBought&&!v.active)return'<br>Vermilion Berth: <span class=	
-1040	LITERAL	1	>red gap spent</span>';return`<br>Vermilion Berth: <span class=	
-1041	LITERAL	1	>red lamps</span> · L <span class=	
+1034	LITERAL	1	;if(v.cleared)return'<br>Verdigris Sweat: <span class=	;if(v.cleared)return'<br>铜绿汗：<span class=
+1035	LITERAL	1	>quenched</span>';return`<br>Verdigris Sweat: <span class=	>已平息</span>';return`<br>铜绿汗：<span class=
+1036	LITERAL	1	>course ${v.phase}</span> · purge <span class=	>第 ${v.phase} 程</span> · 净化 <span class=
+1037	LITERAL	1	>${v.purge}</span>/12 · sores <span class=	>${v.purge}</span>/12 · 疮口 <span class=
+1038	LITERAL	1	;if(v.cutBerth)return'<br>Vermilion Berth: <span class=	;if(v.cutBerth)return'<br>朱红泊位：<span class=
+1039	LITERAL	1	>cut berth</span>';if(v.redGapBought&&!v.active)return'<br>Vermilion Berth: <span class=	>已破泊位</span>';if(v.redGapBought&&!v.active)return'<br>朱红泊位：<span class=
+1040	LITERAL	1	>red gap spent</span>';return`<br>Vermilion Berth: <span class=	>朱红缺口已耗</span>';return`<br>朱红泊位：<span class=
+1041	LITERAL	1	>red lamps</span> · L <span class=	>红灯</span> · L <span class=
 1042	LITERAL	1	>${v.lampsLeft||0}</span> · O <span class=	
-1043	LITERAL	1	>${v.chainsLeft||0}</span> · hulks <span class=	
-1044	LITERAL	1	>${v.hulksLeft||0}</span> · rams <span class=	
-1045	LITERAL	1	>${v.rams||0}</span>${v.gapTurns>0?` · gap <span class=	
-1046	LITERAL	1	>${v.gapTurns}</span>`:v.gapPaid>0?` · scrap <span class=	
+1043	LITERAL	1	>${v.chainsLeft||0}</span> · hulks <span class=	>${v.chainsLeft||0}</span> · 废船 <span class=
+1044	LITERAL	1	>${v.hulksLeft||0}</span> · rams <span class=	>${v.hulksLeft||0}</span> · 撞击 <span class=
+1045	LITERAL	1	>${v.rams||0}</span>${v.gapTurns>0?` · gap <span class=	>${v.rams||0}</span>${v.gapTurns>0?` · 缺口 <span class=
+1046	LITERAL	1	>${v.gapTurns}</span>`:v.gapPaid>0?` · scrap <span class=	>${v.gapTurns}</span>`:v.gapPaid>0?` · 废料 <span class=
 1047	LITERAL	1	];function addLitany(text,x=player.x,y=player.y,tone=	
 1048	LITERAL	1	).toUpperCase(),x:x,y:y,tone:tone,ttl:ttl,age:0,dx:.018*(rnd()-.5),dy:-.018-rnd()*.016}),floatingLitany=floatingLitany.slice(-18)}function litanyBurst(lines,x=player.x,y=player.y,tone=	
 1049	LITERAL	1	,12)}function murderSetLure(x=player.x,y=player.y,power=5,label=	
 1050	LITERAL	1	s middle for FIRE to crack the shell from inside.","The Mud-Boiler	
 1051	LITERAL	1	s middle. Crack 	
-1052	LITERAL	1	;if(m.cleared)return'<br>Murder By My Name: <span class=	
-1053	LITERAL	1	>fallen</span>';if(!m.active)return`<br>Murder By My Name: <span class=	
-1054	LITERAL	1	+(m.slaughterStain||0)}</span>`;return`<br>Murder By My Name: <span class=	
-1055	LITERAL	1	>course ${m.phase}</span> · stain <span class=	
-1056	LITERAL	1	>${m.slaughterStain||0}</span>${m.trench?' · trench <span class=	
+1052	LITERAL	1	;if(m.cleared)return'<br>Murder By My Name: <span class=	;if(m.cleared)return'<br>以吾之名行戮：<span class=
+1053	LITERAL	1	>fallen</span>';if(!m.active)return`<br>Murder By My Name: <span class=	>已陨落</span>';if(!m.active)return`<br>以吾之名行戮：<span class=
+1054	LITERAL	1	+(m.slaughterStain||0)}</span>`;return`<br>Murder By My Name: <span class=	+(m.slaughterStain||0)}</span>`;return`<br>以吾之名行戮：<span class=
+1055	LITERAL	1	>course ${m.phase}</span> · stain <span class=	>第 ${m.phase} 程</span> · 污痕 <span class=
+1056	LITERAL	1	>${m.slaughterStain||0}</span>${m.trench?' · trench <span class=	>${m.slaughterStain||0}</span>${m.trench?' · 海沟 <span class=
 1057	LITERAL	1	)}};function triggerKavverFury(source,label=	
 1058	LITERAL	1	,foldAnomaly:!0})}function installFoldKeel(){foldKeel=!0,foldStride=0,instrumentFault={},faultGauge([	
 1059	LITERAL	1	)}function redBrineAt(x,y,age=5){inBounds(x,y)&&isSeaPassable(x,y)&&addHazard(x,y,	
@@ -1075,12 +1075,12 @@ id	kind	count	en	zh
 1074	LITERAL	1	>${optsHtml}</div>\n    <div class=	
 1075	LITERAL	1	>${escapeHtml(abyssalBuffer)}<span class=	
 1076	LITERAL	1	);box&&abyssalActive&&!abyssalTransitioning?box.innerText=abyssalGarble(abyssalPhase):abyssalActive&&!abyssalTransitioning||(clearInterval(abyssalGarbleTimer),abyssalGarbleTimer=null)},220))}function shatterAbyssalTerminal(){abyssalGarbleTimer&&(clearInterval(abyssalGarbleTimer),abyssalGarbleTimer=null),abyssalActive=!1,abyssalBuffer=	
-1077	LITERAL	1	>Rīfaþ þæt ēage!</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his sprǣce þǣm Drencedan Hālgan.<br>Fæðm be fæðme, se gārsecg dranc.<br>Tunge forcorfen to inseglianne þone Hālgan.<br><span style=	
-1078	LITERAL	1	>Ceorfaþ þā tungan! Ceorfaþ þā tungan!</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his fingras þǣm Twi-Mōnan.<br>Fæðm be fæðme, se gārsecg dranc.<br>Fingras gecwysed to wealdanne þā Mōnan.<br><span style=	
-1079	LITERAL	1	>Nīðer. Nīðer. Nīðer.</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his lioðan þǣm Ȳðum.<br>Fæðm be fæðme, se gārsecg dranc.<br>Lioð-bān āscrafen to rīdanne þā Ȳða.<br><span style=	
-1080	LITERAL	1	>Ȳða Begeondan! Ȳða Begeondan! Scrafaþ þæt bān!</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his hneccan þǣm Steorrum.<br>Fæðm be fæðme, se gārsecg dranc.<br>Heafod-fell beflean to bārianne mōd þǣm Steorrum.<br><span style=	
-1081	LITERAL	1	>Steorrum Ufan! Steorrum Ufan! Flēaþ þæt hēafod!</span><br>Fæðm be fæðme, se gārsecg dranc.<br>Hrycg-mearh asyndred to grētanne þā Endelīcan Þēostru.<br><span style=	
-1082	LITERAL	1	>Nīðer. Nīðer. Nīðer.</span>','<span style=	
+1077	LITERAL	1	>Rīfaþ þæt ēage!</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his sprǣce þǣm Drencedan Hālgan.<br>Fæðm be fæðme, se gārsecg dranc.<br>Tunge forcorfen to inseglianne þone Hālgan.<br><span style=	>裂其目！</span>','彼步入幽暗深处，<br>渊薮之牧者夺其言以奉溺圣。<br>一寻复一寻，沧溟痛饮。<br>断其三寸舌，以缄圣者之口。<br><span style=
+1078	LITERAL	1	>Ceorfaþ þā tungan! Ceorfaþ þā tungan!</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his fingras þǣm Twi-Mōnan.<br>Fæðm be fæðme, se gārsecg dranc.<br>Fingras gecwysed to wealdanne þā Mōnan.<br><span style=	>断其舌！断其舌！</span>','彼步入幽暗深处，<br>渊薮之牧者夺其指以奉双月。<br>一寻复一寻，沧溟痛饮。<br>碎其十指，以御双月之轮。<br><span style=
+1079	LITERAL	1	>Nīðer. Nīðer. Nīðer.</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his lioðan þǣm Ȳðum.<br>Fæðm be fæðme, se gārsecg dranc.<br>Lioð-bān āscrafen to rīdanne þā Ȳða.<br><span style=	>沉沦。沉沦。沉沦。</span>','彼步入幽暗深处，<br>渊薮之牧者夺其肢以奉怒涛。<br>一寻复一寻，沧溟痛饮。<br>刮其肢骨，以乘万里之浪。<br><span style=
+1080	LITERAL	1	>Ȳða Begeondan! Ȳða Begeondan! Scrafaþ þæt bān!</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his hneccan þǣm Steorrum.<br>Fæðm be fæðme, se gārsecg dranc.<br>Heafod-fell beflean to bārianne mōd þǣm Steorrum.<br><span style=	>彼岸之涛！彼岸之涛！刮其骨！</span>','彼步入幽暗深处，<br>渊薮之牧者夺其颈以奉众星。<br>一寻复一寻，沧溟痛饮。<br>剥其颅皮，令心智赤裸以对星辰。<br><span style=
+1081	LITERAL	1	>Steorrum Ufan! Steorrum Ufan! Flēaþ þæt hēafod!</span><br>Fæðm be fæðme, se gārsecg dranc.<br>Hrycg-mearh asyndred to grētanne þā Endelīcan Þēostru.<br><span style=	>天上众星！天上众星！剥其首！</span><br>一寻复一寻，沧溟痛饮。<br>裂其脊髓，以迎终末之长夜。<br><span style=
+1082	LITERAL	1	>Nīðer. Nīðer. Nīðer.</span>','<span style=	>沉沦。沉沦。沉沦。</span>','<span style=
 1083	LITERAL	1	,void renderAbyssalTerminal();if(matched.cmd===	
 1084	LITERAL	1	s dragging chains and the ugly knock of a clipped engine...",body:"Limb cutters are closing the angle with boarding planks ready.",override:"Ram the throttle to cross the lane! Alternatively, launch a flare while we	
 1085	LITERAL	1	t we?" The local lords will surely invent a heroic tale for their archives.	
@@ -1118,8 +1118,8 @@ id	kind	count	en	zh
 1117	LITERAL	1	s orifice, forcing your hull deep in its bowels and lighting the powder there. Rotten flesh fused with bronze in a geyser, hardening into a deformed premature tomb for this dead sea. Later hands will enjoy standing on your skull to dredge the inheritance."},all_the_way_down:{shelf:"taste",name:"ALL THE WAY DOWN",hidden:!1,waxUnbroken:!0,desc:"They boarded as personnel, became enemy and became prisoner, crew again, corpse and cargo, then joined Ablahshikar	
 1118	LITERAL	1	s merely the first step, my favorite."	
 1119	LITERAL	2	THEIR OWN MEDICINE	以彼之道
-1120	LITERAL	2	Cooking was mostly recipes from people the cook would not have liked, yeah. Just between you and me, if we objectively evaluate the output of these factions... it is irredeemably vulgar. When the 4FC or the Limb or the Dogs or the Vane or the Cord inflict their derivative, repulsive, aesthetically barren, artisanally putrid abortions of unmitigated trash-fire upon the sensory plane, when they deploy this uncultured filth against you, the Captain of Ablahshikar won't endure the assault. The sub-literate troglodytes who hammer-forged this aggressively stupid dreck should be flayed before a tribunal and prosecuted for crimes against industrial design. You are actively punishing horrific craftsmanship, you embed this intellectually destitute, hackneyed, monotonous excuse for artillery they spent months sweating over into their collective esophagus and so on, and so on, a tradition we honor by serving diarrhea to its makers. 	厨子做的多半都是他平素最讨厌之人的拿手菜。说句掏心窝子的话，若论起这帮势力的手艺……简直俗不可耐。每当第四自由佣兵团、黄铜肢、赤足之犬、旋羽之人或愠索把他们那套拾人牙慧、令人作呕、审美贫瘠、手艺腐臭的垃圾火炮端上感官台面，拿这种毫无教养的腌臜货色来招呼你时，“阿布拉之猎”的船长绝不能忍气吞声。那些目不识丁、锤打出这堆蠢透了的破烂玩意儿的穴居野人，活该在法庭前被剥皮示众，以反工业设计罪论处。你这正是在替天行道、惩戒劣质工艺——将他们费尽几个月汗水才捣鼓出的、匮乏而陈腐的所谓火炮塞回他们集体的食道里去，如此循环往复，恰如以腹泻款待厨师的古老传统。
-1121	LITERAL	2	BELOW-THE-BELT	
+1120	LITERAL	2	Cooking was mostly recipes from people the cook would not have liked, yeah. Just between you and me, if we objectively evaluate the output of these factions... it is irredeemably vulgar. When the 4FC or the Limb or the Dogs or the Vane or the Cord inflict their derivative, repulsive, aesthetically barren, artisanally putrid abortions of unmitigated trash-fire upon the sensory plane, when they deploy this uncultured filth against you, the Captain of Ablahshikar won't endure the assault. The sub-literate troglodytes who hammer-forged this aggressively stupid dreck should be flayed before a tribunal and prosecuted for crimes against industrial design. You are actively punishing horrific craftsmanship, you embed this intellectually destitute, hackneyed, monotonous excuse for artillery they spent months sweating over into their collective esophagus and so on, and so on, a tradition we honor by serving diarrhea to its makers. 	厨子做的多半都是他平素最厌恶之人的拿手菜。若论起这帮势力的手艺……简直俗不可耐。每当第四自由佣兵团、黄铜肢、赤足之犬、旋羽之人或愠索将他们那套拾人牙慧、令人作呕、审美贫瘠、手艺腐臭的垃圾火炮端上感官台面，拿这种毫无教养的腌臜货色来招呼你时，“阿布拉之猎”的船长绝不可忍气吞声。那些目不识丁、锤打出这堆蠢透了的破烂物件的穴居野人，活该在法庭前被剥皮示众，以造物之罪论处。你这正是在替天行道、惩戒劣质工艺——将他们费尽数月汗水才捣鼓出的、匮乏而陈腐的所谓火炮塞回他们集体的食道里去，如此循环往复，恰如以腹泻款待厨师的古老传统。
+1121	UI	1	BELOW-THE-BELT	腰带之下
 1122	LITERAL	2	The Homo Sapiens is a species driven almost entirely by the friction of its reproductive organs. Pack a handful of them into a tin can, the friction inflates an awful lot of glands. But not on your watch. You have curated a sanctuary for the shameful and the oozing, your crew can nurse the itchy consequences of shore leave and chew their morning-after herbs in unquestioned secrecy, provided the gunner doesn't accidentally load a contraceptive sponge into the swivel piece, which would compromise an otherwise exemplary standard of hygiene.  	智人这种生物，几乎全靠生殖器官的摩擦驱动前行。把一撮智人塞进铁皮罐头里，那股摩擦更是会把无数腺体胀得发疼。但在你的值更期间绝不至此。你为羞耻与渗液者开辟了一方圣所，船员们得以在绝对保密中照料登岸放风惹来的瘙痒后患，嚼着事后草药——只要炮手别一时手滑将避孕海绵塞进旋转炮里，破坏了原本堪称典范的卫生水准就行。
 1123	LITERAL	2	AFTERCARE	善后照拂
 1124	LITERAL	2	You sent a subordinate to the disemboweling saw, watched them hiss and piss and thrash as the steel parted their meat, and then — once the bone stopped rattling — you picked up the bleeding finger recovered and stroked the knuckle with considerably grander tenderness. Couldn't you give them this affection when they had vocal cords to thank you? Unfortunately, living folks are complicated, loud, needy and rebellious. A severed piece of meat, however, is wholly yours! You don't really need relations when you can collect the pieces you like.	你把一名下属送上开膛锯，冷眼看着他们在钢刃剖开皮肉时嘶叫、失禁、挣扎；随后——等骨头不再咯咯作响——你捡起回收的断指，以远胜往日的温柔轻抚指节。当年他们还长着声带能向你道谢时，你怎么偏偏吝于施舍这份温情呢？可惜活人实在太过复杂、吵闹、索求无度又爱反抗。而一块割下来的肉，却彻彻底底归你所有！既然能随心收藏喜欢的零件，又何必费神与人周旋呢。
@@ -1147,7 +1147,7 @@ id	kind	count	en	zh
 1146	LITERAL	2	LONG SENTENCE	漫长刑期
 1147	LITERAL	2	The blade was right there. It would have been a matter of seconds—a flash of agony, and the freedom of finality. But no. You’re a connoisseur of the long game. You put them to the ultimate horror: *living*. A hundred and twenty labor cycles, waking up every day under the stare of the captain who almost chopped them into chum, which is far more exquisite than a severing of the spine.	刀锋明明就在手边。原不过是几秒钟的事——一道剧痛闪过，便是终结带来的自由。可你不。你是懂得细水长流的行家。你判给了他们世间最极致的恐怖：*活下去*。整整一百二十个劳作轮次，每日在那个差点把他们剁成鱼饵的船长注视下醒来——这可比一刀斩断脊梁精妙太多了。
 1148	LITERAL	2	GRUEL FOR TWO	二人份稀粥
-1149	LITERAL	2	Hours ago, they were strapped beneath the screeching harvesting machinery, rattling off their pathetic apologies to the void. Today? You two are sharing a doubtful paste that vaguely resembles grain. No one mentions the whirring thingy. No one mentions the blood that *wasn't* spilled. Nor the giant execution blade hovering over your shared history. To be candid, it's no more than a meal between a Captain and the person they almost butchered... You chew. And swallow. And stare. 	几小时前，他们还被绑在尖啸的收割机械底下，对着虚空仓皇念叨着可悲的忏悔。今天呢？你们俩正分食着一碗勉强能看作谷物的可疑糊糊。谁也不提那台嗡嗡作响的玩意儿，谁也不提那些 *没流出来* 的血，也不提悬在你们共同过往之上的巨大处决刃。坦率地说，这不过是一顿船长与险些被他宰杀之人共进的饭食……你咀嚼。咽下。然后对视。
+1149	LITERAL	2	Hours ago, they were strapped beneath the screeching harvesting machinery, rattling off their pathetic apologies to the void. Today? You two are sharing a doubtful paste that vaguely resembles grain. No one mentions the whirring thingy. No one mentions the blood that *wasn't* spilled. Nor the giant execution blade hovering over your shared history. To be candid, it's no more than a meal between a Captain and the person they almost butchered... You chew. And swallow. And stare. 	几小时前，他们还被绑在尖啸的收割机械底下，对着虚空仓皇念叨着可悲的忏悔。今日呢？你们俩正分食着一碗勉强能看作谷物的可疑糊糊。谁也不提那台嗡嗡作响的器械，谁也不提那些 *未曾流下* 的血，也不提悬在你们共同过往之上的巨大处决刃。这不过是一顿船长与险些被他宰杀之人共进的饭食……你咀嚼，咽下，然后对视。
 1150	LITERAL	2	PASSIONS READ	洞悉情愫
 1151	LITERAL	2	You turned the saw off, but their nervous system didn't get the memo. You could walk away -- you spared their life, isn't that enough? Maybe you saw the terror ripping through their frail monkey-brain, so you stayed and held them through the aftershocks. Again and again you cradled their trembling form until the panic recede. Aha, look at you developing empathy! I wonder if there is an actual human being un-flayed under that captain's uniform of yours. Who would've thought? Hope it's not terminal.	你关掉了锯子，可他们的神经系统还没收到通知。你原可以转身走开——你已经饶了他们一命，还不够吗？或许你看见惊骇正撕扯着那颗脆弱的猴脑，于是留下来抱着他们熬过余震。你一遍又一遍轻拥着那具颤抖的躯壳，直到恐慌退去。啊哈，瞧瞧你竟生出了同理心！真教人好奇，你那身船长制服底下，是不是还藏着个没被剥皮的活人。谁能料到呢？但愿这毛病不至于致命。
 1152	LITERAL	2	SNEER OF COLD COMMAND	冷峻号令之蔑笑
@@ -1155,7 +1155,7 @@ id	kind	count	en	zh
 1154	LITERAL	2	CAGECRAFT	牢笼技艺
 1155	LITERAL	2	Splintered boards, weak lamplight and fading guard boots become practical knowledge in detention, and the newcomer even receives the less damp side of the sleeping mat. It's a cozy ecosystem of misery down there, and they are the veteran tour guide. Saints are in their saint-place. Everything is normal in the brig.	裂开的木板、昏暗的灯光与渐行渐远的卫兵靴声，在禁闭室里都化作了实用常识，甚至连新来的也能分到睡席上没那么潮湿的那一侧。底舱下早已自成一派舒适的苦难生态，而他们正是经验老到的导游。诸圣各安圣位，禁闭室里一切照常。
 1156	LITERAL	2	PRIDE OF PLACE	显赫席位
-1157	LITERAL	2	You need that component to survive. The only thing in the way is the prisoner you tied to it. You *could* untie them, it might be the logical thing to do. But you'd rather sail this rig into the abyss than loosening the restraint, so you steer around the prisoner, steer through the jaws of annihilation with crippled tech, and somehow make it through!	你非要那件部件才能活命，唯一的阻碍便是你绑在上面的囚犯。你 *本可以* 替他松绑，这兴许是合乎逻辑的做法。但你宁可把这艘破船开进深渊，也不肯解开半道绳索——于是你绕开囚犯操舵，驾着残缺不全的器械穿过毁灭的巨口，居然还真让你混过去了！
+1157	LITERAL	2	You need that component to survive. The only thing in the way is the prisoner you tied to it. You *could* untie them, it might be the logical thing to do. But you'd rather sail this rig into the abyss than loosening the restraint, so you steer around the prisoner, steer through the jaws of annihilation with crippled tech, and somehow make it through!	你非要那件部件才能活命，唯一的阻碍便是你绑在上面的囚犯。你 *本可以* 替他松绑，这兴许是合乎常理的做法。可你宁可驾着这艘破船直冲深渊，也不肯解开半道绳索——于是你绕开囚犯操舵，驾着残缺不全的器械穿过毁灭的巨口，居然还真让你混过去了！
 1158	LITERAL	2	MORE PRISONERS THAN PRISON	囚徒多过牢房
 1159	LITERAL	2	Business is booming! When the next lunatic snaps, you have nowhere to put them. So you strap them to a carriage or a crane. Surely engineers didn't design the artillery to discipline mammals, but you're nothing if not adaptable. A little rope goes a long way.	生意真是兴隆！下一个疯子发作时，你已经没地方关他了。于是你把他绑在炮架或吊杆上。工程师设计火炮时多半没想过用来管教哺乳动物，可你偏偏最擅长随机应变。一根短短的绳子，大有用处。
 1160	LITERAL	2	AGAIN, CAPTAIN?	又来这套，船长？
@@ -1163,7 +1163,7 @@ id	kind	count	en	zh
 1162	LITERAL	2	FIVE-STAR ACCOMMODATION	五星级下榻处
 1163	LITERAL	2	Look who's back, darling, it's the troublemaker, locked in the same box. You really have to admire the commitment to the bit. They couldn't stay away from the rustic charm of the brig. Welcome back to the suite, though the bucket has not been upgraded.	瞧谁回来了，亲爱的，又是那个惹事精，关在同一只箱子里。这份敬业精神实在教人佩服。他们实在舍不得禁闭室那股质朴的乡野风情。欢迎重返套房，尽管便桶并没有跟着升级。
 1164	LITERAL	2	THE HEART THAT FED	供养之心
-1165	LITERAL	2	They loved you. Then they died. You harvested out a piece of them and put it in a box in the cargo hold. And there it sits. You won't throw it away, but you won't plug it into the ship either. Maybe if you don't use it, it means they aren't really gone. As if keeping it in a box through storms and shortages will un-stop their heart. 	他们曾爱过你，然后死了。你从他们身上剖下一块，放进货舱的箱子里。它就那样静静躺在那儿。你既舍不得丢掉，也不肯装回船上。兴许只要不拿来用，就意味着他们并未真正离去——仿佛熬过风暴与短缺把它供在箱子里，就能让那颗心脏重新跳动似的。
+1165	LITERAL	2	They loved you. Then they died. You harvested out a piece of them and put it in a box in the cargo hold. And there it sits. You won't throw it away, but you won't plug it into the ship either. Maybe if you don't use it, it means they aren't really gone. As if keeping it in a box through storms and shortages will un-stop their heart. 	他们曾爱过你，然后死了。你从他们身上剖下一块，放进货舱的箱子里。它就那样静静躺在那儿。你既舍不得丢掉，也不肯装回船上。兴许只要不拿来用，就意味着他们并未真正离去——仿佛熬过风暴与短缺将它供在箱子里，就能让那颗心脏重新跳动似的。
 1166	LITERAL	2	FOUND THE SWITCH	摸着开关了
 1167	LITERAL	2	A bit late to tell ya it's a two-way street. The subject has begun requesting the behavior. You are no longer certain who trained whom.	现在才告诉你这事原是双向的，怕是有些晚了。那人如今已经开始主动讨要这套对待。你再也分不清究竟是谁驯化了谁。
 1168	LITERAL	2	SCANDALOUSLY INCONSISTENT	荒唐的矛盾
@@ -1200,9 +1200,9 @@ id	kind	count	en	zh
 1199	LITERAL	2	CHORUS OF SCUM	渣滓大合唱
 1200	LITERAL	2	Aye, sire, you've tapped into the great gurgling sewer-pipe of the world. Various frequencies of humanoid garbage are pouring into your cerebral cortex. You thought the choir of voices inside your skull was a burden, so you fancied the coordinated premier cutthroats over the wire. It’s a symphony of maritime extortion, punctuated by phlegm with clinking stolen coin, and what profound truth has this granted you? Only that everyone out there is as compromised, greedy, and fundamentally broken as you are. You are a parasite on the airwaves, a swollen tick gorging on the encrypted armadas. You're intimately familiar with the mediocrity of your slugging enemies, and you have front-row tickets to the opera. 	是啊，大人，您已成功接入了这世上咕噜作响的巨大排污总管。各路人形垃圾的频段正源源不断涌入您的脑皮层。您原以为颅内那群声音的合唱已够折磨人了，于是便迷上了电波里那群配合默契的头号割喉贼。这是一曲海上勒索交响乐，其间夹杂着痰声与赃款叮当响；而它究竟赐予了您什么高深真理？不过是让你看清，外头每个人跟您一样妥协、贪婪，且从根子上烂透了。您成了电波上的寄生虫，一只吸饱加密舰队血汁的肿胀蜱虫。您对那帮笨拙死敌的平庸再熟悉不过，而且手里还攥着歌剧院的前排门票。
 1201	LITERAL	2	THE BAZAAR OF FOLLY	愚行集市
-1202	LITERAL	2	That’s a victory, right? Your vessel is no longer a trickster of war or commerce. It’s nothing but sprezzatura applied to naval survival and it is making everyone around you incredibly nauseous. Hey, you own things, bizarre and shiny and completely useless things. I'm jealous of you.	这也算一场胜利，对吧？您的船再也不是战争或商贸的欺诈利器了，而纯粹是把贵族式的漫不经心硬生生套用在了海上求生上，看得周遭所有人直犯恶心。嘿，您倒是攒下了一大堆奇奇怪怪、亮晶晶却毫无用处的玩意儿。真教我嫉妒呢。
+1202	LITERAL	2	That’s a victory, right? Your vessel is no longer a trickster of war or commerce. It’s nothing but sprezzatura applied to naval survival and it is making everyone around you incredibly nauseous. Hey, you own things, bizarre and shiny and completely useless things. I'm jealous of you.	这也算一场胜利，对吧？您的船再也不是战争或商贸的欺诈利器了，而纯粹是将贵族式的漫不经心硬生生套用在了海上求生上，看得周遭所有人直犯恶心。嘿，您倒是攒下了一大堆奇奇怪怪、亮晶晶却毫无用处的物事。真教我嫉妒呢。
 1203	LITERAL	2	PANOPTICON OF MALICE	恶意全景监狱
-1204	LITERAL	2	How is it still holding together? It shouldn't be. You stare at the battered strut and the battered strut stares back. It is a mirror reflecting your soul, Captain. Corroded, scorched, pitted, tasty and ugly as sin.	这玩意儿究竟怎么还没散架？按理说早该垮了。你凝视着那根伤痕累累的支柱，支柱也回望着你。它就是一面照见你灵魂的镜子，船长——锈蚀、焦黑、坑洼、味美，且丑陋如罪孽。
+1204	LITERAL	2	How is it still holding together? It shouldn't be. You stare at the battered strut and the battered strut stares back. It is a mirror reflecting your soul, Captain. Corroded, scorched, pitted, tasty and ugly as sin.	这东西究竟怎么还没散架？按理说早该垮了。你凝视着那根伤痕累累的支柱，支柱也回望着你。它就是一面照见你灵魂的镜子，船长——锈蚀、焦黑、坑洼、味美，且丑陋如罪孽。
 1205	LITERAL	2	OMNISCIENCE	全知
 1206	LITERAL	2	What was taken in pairs returned in pairs. Two by two, two beaks, two moons. There is no singularity anymore. 	成双夺走之物，亦成双归还。成双成对，两只鸟喙，两轮明月。世间再无孤单单一之物。
 1207	LITERAL	3	THE IMBECILE BLACK SUN	愚昧黑日
@@ -1229,7 +1229,7 @@ id	kind	count	en	zh
 1228	LITERAL	1	);return!1}function deedNoteStarsConsequence(kind=	
 1229	LITERAL	1	);return!1}function deedNoteSaintFloodPrevented(source=	
 1230	LITERAL	1	)}function deedCheckWorldState(){deedCheckInventorySets(),deedCheckPactAftermath(),Personnel?.deedBunkingEligible?.()&&unlockDeed(	
-1231	LITERAL	1	>FORE-DECK VOX</div><div class=	
+1231	LITERAL	1	>FORE-DECK VOX</div><div class=	>前甲板传声</span><div class=
 1232	LITERAL	1	}: “${escapeHtml(item.text)}”</div>`,positionCrewVoxPopup(),el.classList.add(	
 1233	LITERAL	1	s Staff",status:"CONTEXT",source:"S29",section:"06 Weapons: firing, ammunition, damage, failure"},{id:"B201",family:"WEAPON_DAMAGE",role:"NOTICE_SOURCE",text:	
 1234	LITERAL	1	Princess Royal\'s	长公主号
@@ -1519,16 +1519,16 @@ id	kind	count	en	zh
 1518	LITERAL	1	})}function ablWeaponFailureTags(){return[	
 1519	LITERAL	1	]}function ablCoreComponentLossTags(key){if(key===	
 1520	LITERAL	1	),popInquestSlip(d.name,d.desc),renderDeedArchive(),!0}function popInquestSlip(title,desc){inquestQueue.push({title:title,desc:desc}),inquestActive||renderNextInquest()}typeof window!==	
-1521	LITERAL	1	>DEED ETCHED</div><div class=	
+1521	LITERAL	1	>DEED ETCHED</div><div class=	>契书已铭刻</div><div class=
 1522	LITERAL	1	>${escapeHtml(slip.title)}</div><div class=	
-1523	LITERAL	1	><b>DEEDS OF THAL-DRAYEM, THE CANDLE SEA</b></div><div class=	
+1523	LITERAL	1	><b>DEEDS OF THAL-DRAYEM, THE CANDLE SEA</b></div><div class=	><b>萨尔—德拉耶姆（万烛海）契约录</b></div><div class=
 1524	LITERAL	1	&&!u)continue;if((d.hidden||d.waxUnbroken)&&!u){shelfHtml+='<div class=	
 1525	LITERAL	1	>[ ]</span><span class=	
-1526	LITERAL	1	>[WAX UNBROKEN]</span></div>';continue}shelfHtml+=`<div class=	
+1526	LITERAL	1	>[WAX UNBROKEN]</span></div>';continue}shelfHtml+=`<div class=	>[火漆未破]</span></div>';continue}shelfHtml+=`<div class=
 1527	LITERAL	2	}</span><span class=	
 1528	LITERAL	1	>${escapeHtml(d.name)}</span>${u?`<div class=	
 1529	LITERAL	1	>${deedTextHtml(d.desc)}</div>`:'<div class=	
-1530	LITERAL	1	><i>damaged folio</i></div>'}</div>`}shelfHtml&&(html+=`<div class=	
+1530	LITERAL	1	><i>damaged folio</i></div>'}</div>`}shelfHtml&&(html+=`<div class=	><i>残损卷页</i></div>'}</div>`}shelfHtml&&(html+=`<div class=
 1531	LITERAL	1	))}function tickGhostWax(){if(!isSky(	
 1532	LITERAL	1	),deedRun.ghost_wax=null,deedRun.ghost_wax_done=!0)}function payCutLineCost(source=	
 1533	LITERAL	1	),!1}function tickDeedRun(){tickGhostWax(),isSky(	
@@ -1549,18 +1549,18 @@ id	kind	count	en	zh
 1548	LITERAL	1	).replace(/^Inheritance: /,	
 1549	LITERAL	1	);return`<details ${open?	
 1550	LITERAL	1	}><summary><b>${escapeHtml(r.title)}</b></summary><p><b class=	
-1551	LITERAL	1	>LAST BEARING</b> <span class=	
+1551	LITERAL	1	>LAST BEARING</b> <span class=	>末次方位</b> <span class=
 1552	LITERAL	1	>${escapeHtml(r.zone)} (${r.x}, ${r.y})</span><br><b class=	
-1553	LITERAL	1	>DURATION</b> ${r.turns} hourglasses before silence.</p><p><b class=	
-1554	LITERAL	1	>CAUSE OF FARCE</b><br>&gt; ${escapeHtml(r.cause)}</p><p><b class=	
-1555	LITERAL	1	>THERMAL CONDITION</b> &gt; ${escapeHtml(r.thermo)}</p><p><b class=	
-1556	LITERAL	1	>LAST ANCHORAGE</b> &gt; ${escapeHtml(r.harborEdict||	
-1557	LITERAL	1	>OPENING SKY EDICT</b><br>&gt; ${escapeHtml(r.sky)}</p>`:	
+1553	LITERAL	1	>DURATION</b> ${r.turns} hourglasses before silence.</p><p><b class=	>时长</b> 沉寂前历经 ${r.turns} 沙漏。</p><p><b class=
+1554	LITERAL	1	>CAUSE OF FARCE</b><br>&gt; ${escapeHtml(r.cause)}</p><p><b class=	>荒唐之因</b><br>&gt; ${escapeHtml(r.cause)}</p><p><b class=
+1555	LITERAL	1	>THERMAL CONDITION</b> &gt; ${escapeHtml(r.thermo)}</p><p><b class=	>热态</b> &gt; ${escapeHtml(r.thermo)}</p><p><b class=
+1556	LITERAL	1	>LAST ANCHORAGE</b> &gt; ${escapeHtml(r.harborEdict||	>末次泊地</b> &gt; ${escapeHtml(r.harborEdict||
+1557	LITERAL	1	>OPENING SKY EDICT</b><br>&gt; ${escapeHtml(r.sky)}</p>`:	>启航天象敕令</b><br>&gt; ${escapeHtml(r.sky)}</p>`:
 1558	LITERAL	2	}<p><b class=	
-1559	LITERAL	1	>MUTATIONS & REFITS ENDURED</b><br>${refits}${loose}</p>${r.deathLegacy?`<p><b class=	
-1560	LITERAL	1	>DEATH INHERITANCE</b> <span class=	
-1561	LITERAL	1	>THE VULTURE'S SHARE</b> &gt; ${escapeHtml(legacyText)}<br><span class=	
-1562	LITERAL	1	>Our Lady sweeps another broken toy from her board. We adore her cruelty foundly, and we pray she finds us unworthy of her embrace.</span></p></details>`}function sinkingWorkForUid(uid){if(activeRefit?.item?.uid===uid)return{kind:	
+1559	LITERAL	1	>MUTATIONS & REFITS ENDURED</b><br>${refits}${loose}</p>${r.deathLegacy?`<p><b class=	>历经之异变与改装</b><br>${refits}${loose}</p>${r.deathLegacy?`<p><b class=
+1560	LITERAL	1	>DEATH INHERITANCE</b> <span class=	>亡者遗产</b> <span class=
+1561	LITERAL	1	>THE VULTURE'S SHARE</b> &gt; ${escapeHtml(legacyText)}<br><span class=	>秃鹫之份</b> &gt; ${escapeHtml(legacyText)}<br><span class=
+1562	LITERAL	1	>Our Lady sweeps another broken toy from her board. We adore her cruelty foundly, and we pray she finds us unworthy of her embrace.</span></p></details>`}function sinkingWorkForUid(uid){if(activeRefit?.item?.uid===uid)return{kind:	>吾主母自棋盘拂落又一枚残破棋子。吾等虔诚爱慕其残酷，唯愿在她眼中，吾等尚不配得其拥抱。</span></p></details>`}function sinkingWorkForUid(uid){if(activeRefit?.item?.uid===uid)return{kind:
 1563	LITERAL	1	),dleg&&addLog(`Leaving a little something for the next poor bastard: ${deathLegacyDefs[dleg].name}.`)}function findAdjacentLegacyWreck(){if(!legacyWreck||tileAt(legacyWreck.x,legacyWreck.y)!==	
 1564	LITERAL	1	),removeJSON(LEGACY_KEY),void(legacyWreck=null);stripped&&saveJSON(LEGACY_KEY,legacyWreck)}function legacyWreckTick(){if(!legacyWreck||tileAt(legacyWreck.x,legacyWreck.y)!==	
 1565	LITERAL	1	),removeJSON(LEGACY_KEY),legacyWreck=null,activeSalvage=null}function quayBoardPort(port){return{D:{name:	
@@ -1632,7 +1632,7 @@ id	kind	count	en	zh
 1631	LITERAL	2	Sea-Keep Water	海堡水域
 1632	LITERAL	1	s guesswork... Spark a fuse in that smog and you risk igniting the surrounding fumes. Sound travels strangely under the Discordia weather, echoing for leagues. A captain running noisy in those conditions will draw predator almost immediately.","A jammed cannon will not fire at all. Letting the crew tinker with it during regular shifts takes ages, while waiting idle at port offers zero benefit. You	
 1633	LITERAL	1	s Skull-Seal, however, those parasites waive the toll entirely. Even so, etching your name upon the official roster costs five scrap regardless of whether you flash that glorious seal or wave your bare hands.","Hiring a fresh meatsack costs three bundles of iron and three hourglasses of waiting around the docks. Vermilion lanterns, cinder seals, or slack anchor chains can easily scare a prospective recruit away, but the Dastgerd seal bypasses every last obstacle, sweeps nonsense aside—plus keeps your scrap. Of course, if your hammocks overflow with snoring bodies, you cannot squeeze another soul aboard no matter how much metal you offer.","Captain	
-1634	LITERAL	1	><b>ABLAHSHIKAR MANUAL FEED</b></div><pre class=	
+1634	LITERAL	1	><b>ABLAHSHIKAR MANUAL FEED</b></div><pre class=	><b>阿布拉之猎人工投料</b></div><pre class=
 1635	LITERAL	1	).replace(/Tackle holds on the % wreck/g,	
 1636	LITERAL	1	)}function addLog(s){if(s=watchSlateWording(s),typeof RT!==	
 1637	LITERAL	1	&&RT.active&&typeof ContactCamera!==	
@@ -1689,7 +1689,7 @@ id	kind	count	en	zh
 1688	LITERAL	1	The captive's left to make peace or drift on their leisure. A tenderer mercy, likely enough. As for you, you might as well aim for shiny cages, then you can go as wild as you please.	俘虏只得自求多福，或是随波漂流。倒也算一桩温柔仁慈的发落。至于你，倒不如早些攒齐亮闪闪的囚笼，好由着性子尽情折腾。
 1689	LITERAL	1	[ IMPROVISED RESTRAINT UNAVAILABLE // NO STRUCTURAL ANCHOR POINTS IN RANGE ]	[ 临时束缚不可用 // 射程内无结构锚点 ]
 1690	LITERAL	1	Watch descends into the wreck compartment.	值更班组下潜至残骸舱室。
-1691	LITERAL	1	${hand} perishes at the tackle.	${hand} 丧命于绞索之下。
+1691	UI	1	{{1}} perishes at the tackle.	{{1}} 丧命于绞索之下。
 1692	LITERAL	1	Rivets and torn clips from the opened compartment add Scrap +	从敞开舱室拆下的铆钉与碎夹片带来废料 +
 1693	LITERAL	1	Tackle holds on the % wreck // V SENDS CREW AGAIN	索具咬紧了 % 残骸 // V 再次派遣船员
 1694	LITERAL	5	Tackle holds on the % wreck // G HAULS THE NEXT COMPARTMENT	索具咬紧了 % 残骸 // G 起吊下一处舱室
@@ -1702,7 +1702,7 @@ id	kind	count	en	zh
 1701	LITERAL	2	waxed pocket	封蜡口袋
 1702	LITERAL	1	Easy now. Give it a gentle heave.	慢点，轻轻地拉。
 1703	LITERAL	1	Heave with everything you have!	使出吃奶的力气往上拽！
-1704	LITERAL	2	SALVAGE	打捞
+1704	CODE	2	SALVAGE	打捞
 1705	LITERAL	1	That careful pass is over. So much for caution.	小心翼翼的那一趟结束了。谨慎也就这么回事。
 1706	LITERAL	1	The inheritance line rattles like a tin bell.	遗产索哗啦啦响得像只铁皮铃。
 1707	LITERAL	2	hot gun-room	炙热炮舱
@@ -1714,14 +1714,14 @@ id	kind	count	en	zh
 1713	LITERAL	1	Damnable winch caught on melted slag.	该死的绞车卡在熔渣上了。
 1714	LITERAL	1	Heaved up a lump of fused links. Pah. What a waste of effort.	拉上来一坨熔在一块的链环。呸，白费力气。
 1715	LITERAL	1	Heat ruined the sightglass, and took the adjacent meter with it.	高温毁了窥镜，旁边那块表也跟着遭了殃。
-1716	LITERAL	1	The artillery deck became an oven. ${hand} boiled to death down there.	炮舱变成了烤炉。${hand} 在下面被活活煮死了。（${hand} 是占位符，原样保留）
+1716	UI	1	The artillery deck became an oven. {{1}} boiled to death down there.	炮舱变成了烤炉。{{1}} 在下面被活活煮死了。
 1717	LITERAL	1	The gunnery bay turned into an oven, but the crew survived. A minor miracle.	炮舱变成了烤炉，但船员活了下来。算是个小小的奇迹。
 1718	LITERAL	1	A pair of sight-dials almost exploded.	两块瞄准表差点炸了。
 1719	LITERAL	1	Cinder-writ fitting is vomiting interference over both scopes.	烬文配件正往两台瞄准镜上吐干扰。
 1720	LITERAL	1	We lost the pressure dials, the muster among them.	压力表全没了，点名表也在其中。
 1721	LITERAL	1	Viridian slime pooling around the engine conduit. Filthy stuff, ugh...	青绿色的黏液在引擎导管周围积成洼。脏东西，呕……
-1722	LITERAL	1	${line} // FUEL -${spill}	${line} // 燃料 -${spill}
-1723	LITERAL	1	FUEL -${spill}	燃料 -${spill}
+1722	UI	1	{{1}} // FUEL -{{2}}	{{1}} // 燃料 -{{2}}
+1723	UI	1	FUEL -{{1}}	燃料 -{{1}}
 1724	LITERAL	1	Our tethers tangled in the wreck's veins.	我们的系索缠进了残骸的血管里。
 1725	LITERAL	1	Cables are snarling the winches. Get the cutters, quickly! Damn whoever forged those chains.	缆绳把绞车缠成一团了。快拿切割器来！锻这些链子的人真该死。
 1726	LITERAL	2	eel tangle	鳗群缠绕
@@ -1753,18 +1753,18 @@ id	kind	count	en	zh
 1752	LITERAL	1	,2,{region:region,cost:1})}function purchaseDeadMansBedding(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(	
 1753	LITERAL	1	,1,{region:region,cost:1,blanketType:offer.type})}function barterForeignTextiles(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(	
 1754	LITERAL	1	,2,{region:region,cost:3,blanketType:offer.type})}function personnelTextileButtons(region){if(!Personnel||!region)return	
-1755	LITERAL	1	>PURCHASE DEAD MAN\'S BEDDING / SCRAP 1 / 1 HOURGLASS</button><br>':	
+1755	LITERAL	1	>PURCHASE DEAD MAN\'S BEDDING / SCRAP 1 / 1 HOURGLASS</button><br>':	>购置亡者被褥 / 废料 1 / 1 沙漏</button><br>':
 1756	LITERAL	1	S BEDDING // NO STOCK</button><br>",out+=foreign.available?	
-1757	LITERAL	1	<button disabled>BARTER FOR FOREIGN TEXTILES // NO STOCK</button><br>	
+1757	LITERAL	1	<button disabled>BARTER FOR FOREIGN TEXTILES // NO STOCK</button><br>	<button disabled>以物易物换取异域织物 // 无存货</button><br>
 1758	LITERAL	1	<span class="warn">${escapeHtml(	
 1759	LITERAL	1	,dialog.innerHTML='<h2 id=	
-1760	LITERAL	1	>Harbor work interrupted</h2><p role=	
+1760	LITERAL	1	>Harbor work interrupted</h2><p role=	>港务作业中断</h2><p role=
 1761	LITERAL	1	></p><div><button type=	
-1762	LITERAL	1	 autofocus>Leave interrupted work</button> <button type=	
-1763	LITERAL	1	>Retry harbor work</button> <button type=	
-1764	LITERAL	1	>Open mooring marks</button> <button type=	
+1762	LITERAL	1	 autofocus>Leave interrupted work</button> <button type=	 autofocus>离开中断作业</button> <button type=
+1763	LITERAL	1	>Retry harbor work</button> <button type=	>重试港务作业</button> <button type=
+1764	LITERAL	1	>Open mooring marks</button> <button type=	>打开系泊记录</button> <button type=
 1765	LITERAL	1	>Quit game</button></div><div hidden><button type=	>退出游戏</button></div><div hidden><button type=
-1766	LITERAL	1	>Quit now</button> <button type=	
+1766	LITERAL	1	>Quit now</button> <button type=	>立即退出</button> <button type=
 1767	LITERAL	1	),r?.spoilName&&addLog(`[ ACQUIRED: ${r.spoilName.toUpperCase()} ]`);break}case	
 1768	LITERAL	1	,5,{cost:cost})}function patchHull(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(	
 1769	LITERAL	1	,3,{cost:cost,amount:q[1]})}function mendRig(){if(!closeContactSessionForStrategicOrder())return!1;if(crewCrisisGate(	
@@ -1822,10 +1822,10 @@ id	kind	count	en	zh
 1821	LITERAL	1	)}catch(_e){}else m.narrPrologue!==	
 1822	LITERAL	1	,onKey,!0)})}function finalizeTriumphCascade(){if(!triumphCascadeMode||!triumphPromptReady)return;triumphPromptReady=!1,triumphRaf&&(cancelAnimationFrame(triumphRaf),triumphRaf=null),closePactVoyage(!0),setPrologueLastEnd(	
 1823	LITERAL	1	),render()};runEnding(endingConfig()).then(close)}function renderTriumphDossier(){return'<div class=	
-1824	LITERAL	1	>CONFISCATION CASCADE</div><div class=	
-1825	LITERAL	1	>High admiralty leviathans blot out the sun.</div>'+(triumphPromptReady?'<div class=	
-1826	LITERAL	1	>Press ENTER to hand over the blood-stained keys. Walk away.</div>':	
-1827	LITERAL	1	>&gt; Press ENTER to hand over the blood-stained keys. Walk away.<span class=	
+1824	LITERAL	1	>CONFISCATION CASCADE</div><div class=	>连环扣押</div><div class=
+1825	LITERAL	1	>High admiralty leviathans blot out the sun.</div>'+(triumphPromptReady?'<div class=	>海军统帅部巨兽遮天蔽日。</div>'+(triumphPromptReady?'<div class=
+1826	LITERAL	1	>Press ENTER to hand over the blood-stained keys. Walk away.</div>':	>按 ENTER 交出染血之匙。转身离去。</div>':
+1827	LITERAL	1	>&gt; Press ENTER to hand over the blood-stained keys. Walk away.<span class=	>&gt; 按 ENTER 交出染血之匙。转身离去。<span class=
 1828	LITERAL	1	;return'<div class=	
 1829	LITERAL	1	WINNING	获胜
 1830	LITERAL	1	>&gt; ${escapeHtml(l)}</div>`).join(	
@@ -1883,64 +1883,64 @@ id	kind	count	en	zh
 1882	LITERAL	1	}</div>`}function refitProgressBar(){if(!activeRefit)return	
 1883	LITERAL	1	;return`[${verb}: ${	
 1884	LITERAL	1	:frameCutWord(item);return`[${verb}: ${	
-1885	LITERAL	1	>Cut down</button> <span class=	
-1886	LITERAL	1	>scrap +${refitScrapValue(item)}</span>`:'<span class=	
+1885	LITERAL	1	>Cut down</button> <span class=	>割下</button> <span class=
+1886	LITERAL	1	>scrap +${refitScrapValue(item)}</span>`:'<span class=	>废料 +${refitScrapValue(item)}</span>`:'<span class=
 1887	LITERAL	1	;return`<div style=	
-1888	LITERAL	1	>slot occupied by ${escapeHtml(partLabel(installed[p.slot]))}</span>`:`<button onclick=	
-1889	LITERAL	1	><b>[component]</b> ${escapeHtml(cargoUnknown(item))} ${cargoIdentified(item)?`<span class=	
-1890	LITERAL	1	}<br><b>[slot]</b> ${escapeHtml(p.slot)} · <b>[toll]</b> scrap ${toll}<br><b>[work]</b> ${p.turns||1} Waits · <b>[friction]</b> ${escapeHtml(p.friction||	
+1888	LITERAL	1	>slot occupied by ${escapeHtml(partLabel(installed[p.slot]))}</span>`:`<button onclick=	>槽位已被 ${escapeHtml(partLabel(installed[p.slot]))} 占据</span>`:`<button onclick=
+1889	LITERAL	1	><b>[component]</b> ${escapeHtml(cargoUnknown(item))} ${cargoIdentified(item)?`<span class=	><b>[部件]</b> ${escapeHtml(cargoUnknown(item))} ${cargoIdentified(item)?`<span class=
+1890	LITERAL	1	}<br><b>[slot]</b> ${escapeHtml(p.slot)} · <b>[toll]</b> scrap ${toll}<br><b>[work]</b> ${p.turns||1} Waits · <b>[friction]</b> ${escapeHtml(p.friction||	}<br><b>[槽位]</b> ${escapeHtml(p.slot)} · <b>[代价]</b> 废料 ${toll}<br><b>[工期]</b> ${p.turns||1} 等候 · <b>[损耗]</b> ${escapeHtml(p.friction||
 1891	LITERAL	1	)}${cargoCharred(item)?' <span class=	
-1892	LITERAL	1	>+ heat scar</span>':	
-1893	LITERAL	1	}<br><b>[blood]</b> <span class=	
-1894	LITERAL	1	>${escapeHtml(p.lure)} will hunt the weld</span>`:'<span class=	
-1895	LITERAL	1	>extreme</span>':v>=18?'<span class=	
-1896	LITERAL	1	>high</span>':v>=9?'<span class=	
-1897	LITERAL	1	>moderate</span>':'<span class=	
-1898	LITERAL	1	}function renderAutopsyDashboard(){return`<br><b>permanent scars</b><br>${scarListHtml()}<br><br><b>hull drag</b>: <span class=	
+1892	LITERAL	1	>+ heat scar</span>':	>+ 热痕</span>':
+1893	LITERAL	1	}<br><b>[blood]</b> <span class=	}<br><b>[血税]</b> <span class=
+1894	LITERAL	1	>${escapeHtml(p.lure)} will hunt the weld</span>`:'<span class=	>${escapeHtml(p.lure)} 将循焊缝猎杀而来</span>`:'<span class=
+1895	LITERAL	1	>extreme</span>':v>=18?'<span class=	>极高</span>':v>=18?'<span class=
+1896	LITERAL	1	>high</span>':v>=9?'<span class=	>高</span>':v>=9?'<span class=
+1897	LITERAL	1	>moderate</span>':'<span class=	>中</span>':'<span class=
+1898	LITERAL	1	}function renderAutopsyDashboard(){return`<br><b>permanent scars</b><br>${scarListHtml()}<br><br><b>hull drag</b>: <span class=	}function renderAutopsyDashboard(){return`<br><b>永久伤痕</b><br>${scarListHtml()}<br><br><b>船体阻力</b>: <span class=
 1899	LITERAL	1	)?' <span class=	
-1900	LITERAL	1	>(charred outer shell)</span>':	
-1901	LITERAL	1	}<br><b>drift signs</b>: ${riskWord(driftEstimate())}<br><b>keel signs</b>: ${riskWord(floodEstimate())}<br><b>line signs</b>: ${riskWord(lineBreakEstimate())}<br><b>scar ticks</b>: overheat ${scarCounters.boilerOverheat||0} · flood stress ${scarCounters.keelFloodStress||0} · reef trauma ${scarCounters.reefTrauma||0} · line trauma ${scarCounters.lineTrauma||0}<br><span class=	
+1900	LITERAL	1	>(charred outer shell)</span>':	>（焦黑外壳）</span>':
+1901	LITERAL	1	}<br><b>drift signs</b>: ${riskWord(driftEstimate())}<br><b>keel signs</b>: ${riskWord(floodEstimate())}<br><b>line signs</b>: ${riskWord(lineBreakEstimate())}<br><b>scar ticks</b>: overheat ${scarCounters.boilerOverheat||0} · flood stress ${scarCounters.keelFloodStress||0} · reef trauma ${scarCounters.reefTrauma||0} · line trauma ${scarCounters.lineTrauma||0}<br><span class=	}<br><b>漂流征兆</b>: ${riskWord(driftEstimate())}<br><b>龙骨征兆</b>: ${riskWord(floodEstimate())}<br><b>缆绳征兆</b>: ${riskWord(lineBreakEstimate())}<br><b>伤痕计数</b>: 过热 ${scarCounters.boilerOverheat||0} · 漫水压迫 ${scarCounters.keelFloodStress||0} · 礁石创伤 ${scarCounters.reefTrauma||0} · 缆绳创伤 ${scarCounters.lineTrauma||0}<br><span class=
 1902	LITERAL	1	&&(h+=`<span class=	
 1903	LITERAL	1	>Dastgerd yard sign: ${harborAcceptsMooring()?	
-1904	LITERAL	1	>bay empty</span>',h}function renderRefitTerminal(){return`<span class=	
+1904	LITERAL	1	>bay empty</span>',h}function renderRefitTerminal(){return`<span class=	>舱位空置</span>',h}function renderRefitTerminal(){return`<span class=
 1905	LITERAL	1	)}function renderSurvivalManual(){return'<div class=	
-1906	LITERAL	1	>PILOT BOOK [?]</div>'}function renderPilotBookPage(){return`<div class=	
-1907	LITERAL	1	><b>PILOT BOOK [?]</b></div><div class=	
-1908	LITERAL	1	><section><b>HELM</b><br><div class=	
-1909	LITERAL	1	><kbd>W<i>·</i>A<i>·</i>S<i>·</i>D</kbd><span>helm</span></span><span class=	
-1910	LITERAL	1	><kbd>Q</kbd><span>port</span></span><span class=	
-1911	LITERAL	1	><kbd>E</kbd><span>starboard</span></span><span class=	
-1912	LITERAL	1	><kbd>G</kbd><span>hook / haul</span></span><span class=	
-1913	LITERAL	1	><kbd>V</kbd><span>send crew</span></span><span class=	
-1914	LITERAL	1	><kbd>C</kbd><span>cut line</span></span><span class=	
-1915	LITERAL	1	><kbd>B</kbd><span>brace</span></span><span class=	
-1916	LITERAL	1	><kbd>T</kbd><span>vent</span></span><span class=	
-1917	LITERAL	1	><kbd>O</kbd><span>bait</span></span></div></section><section><b>WATCH</b><br><div class=	
-1918	LITERAL	1	><kbd>Y</kbd><span>decoy</span></span><span class=	
-1919	LITERAL	1	><kbd>I</kbd><span>strike glass</span></span><span class=	
-1920	LITERAL	1	><kbd>J</kbd><span>cast cargo</span></span><span class=	
-1921	LITERAL	1	><kbd>H</kbd><span>tether</span></span><span class=	
-1922	LITERAL	1	><kbd>L</kbd><span>flare</span></span><span class=	
-1923	LITERAL	1	><kbd>F</kbd><span>contact glass</span></span><span class=	
-1924	LITERAL	1	><kbd>R</kbd><span>frame table</span></span><span class=	
-1925	LITERAL	1	><kbd>Z</kbd><span>deeds</span></span></div></section><section class=	
+1906	LITERAL	1	>PILOT BOOK [?]</div>'}function renderPilotBookPage(){return`<div class=	>领航书 [?]</div>'}function renderPilotBookPage(){return`<div class=
+1907	LITERAL	1	><b>PILOT BOOK [?]</b></div><div class=	><b>领航书 [?]</b></div><div class=
+1908	LITERAL	1	><section><b>HELM</b><br><div class=	><section><b>操舵</b><br><div class=
+1909	LITERAL	1	><kbd>W<i>·</i>A<i>·</i>S<i>·</i>D</kbd><span>helm</span></span><span class=	><kbd>W<i>·</i>A<i>·</i>S<i>·</i>D</kbd><span>操舵</span></span><span class=
+1910	LITERAL	1	><kbd>Q</kbd><span>port</span></span><span class=	><kbd>Q</kbd><span>左舷</span></span><span class=
+1911	LITERAL	1	><kbd>E</kbd><span>starboard</span></span><span class=	><kbd>E</kbd><span>右舷</span></span><span class=
+1912	LITERAL	1	><kbd>G</kbd><span>hook / haul</span></span><span class=	><kbd>G</kbd><span>下钩／起吊</span></span><span class=
+1913	LITERAL	1	><kbd>V</kbd><span>send crew</span></span><span class=	><kbd>V</kbd><span>派人</span></span><span class=
+1914	LITERAL	1	><kbd>C</kbd><span>cut line</span></span><span class=	><kbd>C</kbd><span>断缆</span></span><span class=
+1915	LITERAL	1	><kbd>B</kbd><span>brace</span></span><span class=	><kbd>B</kbd><span>加固</span></span><span class=
+1916	LITERAL	1	><kbd>T</kbd><span>vent</span></span><span class=	><kbd>T</kbd><span>泄压</span></span><span class=
+1917	LITERAL	1	><kbd>O</kbd><span>bait</span></span></div></section><section><b>WATCH</b><br><div class=	><kbd>O</kbd><span>诱饵</span></span></div></section><section><b>更次</b><br><div class=
+1918	LITERAL	1	><kbd>Y</kbd><span>decoy</span></span><span class=	><kbd>Y</kbd><span>假靶</span></span><span class=
+1919	LITERAL	1	><kbd>I</kbd><span>strike glass</span></span><span class=	><kbd>I</kbd><span>敲击窥镜</span></span><span class=
+1920	LITERAL	1	><kbd>J</kbd><span>cast cargo</span></span><span class=	><kbd>J</kbd><span>抛货</span></span><span class=
+1921	LITERAL	1	><kbd>H</kbd><span>tether</span></span><span class=	><kbd>H</kbd><span>系索</span></span><span class=
+1922	LITERAL	1	><kbd>L</kbd><span>flare</span></span><span class=	><kbd>L</kbd><span>信号弹</span></span><span class=
+1923	LITERAL	1	><kbd>F</kbd><span>contact glass</span></span><span class=	><kbd>F</kbd><span>接舷窥镜</span></span><span class=
+1924	LITERAL	1	><kbd>R</kbd><span>frame table</span></span><span class=	><kbd>R</kbd><span>船架台</span></span><span class=
+1925	LITERAL	1	><kbd>Z</kbd><span>deeds</span></span></div></section><section class=	><kbd>Z</kbd><span>契约录</span></span></div></section><section class=
 1926	LITERAL	1	).innerHTML}<button class=	
-1927	LITERAL	1	>ABLAHSHIKAR MANUAL FEED</button></section></div>`}function renderWarrantSummary(r){if(!r)return	
+1927	LITERAL	1	>ABLAHSHIKAR MANUAL FEED</button></section></div>`}function renderWarrantSummary(r){if(!r)return	>阿布拉之猎人工投料</button></section></div>`}function renderWarrantSummary(r){if(!r)return'
 1928	LITERAL	1	).replace(/^Hull failed after /,	
 1929	LITERAL	1	).replace(/\. Flood mark:.*$/,	
 1930	LITERAL	1	);return`<div class=	
-1931	LITERAL	1	>${escapeHtml(r.title)}</div><div><b>Last Bearing</b> <span class=	
-1932	LITERAL	1	>${escapeHtml(r.zone)}</span></div><div><b>Duration</b> ${r.turns} hourglasses</div><div><b>Cause</b> ${escapeHtml(cause)}</div>${r.deathLegacy?`<div><b>Inheritance</b> <span class=	
+1931	LITERAL	1	>${escapeHtml(r.title)}</div><div><b>Last Bearing</b> <span class=	>${escapeHtml(r.title)}</div><div><b>末次方位</b> <span class=
+1932	LITERAL	1	>${escapeHtml(r.zone)}</span></div><div><b>Duration</b> ${r.turns} hourglasses</div><div><b>Cause</b> ${escapeHtml(cause)}</div>${r.deathLegacy?`<div><b>Inheritance</b> <span class=	>${escapeHtml(r.zone)}</span></div><div><b>时长</b> ${r.turns} 沙漏</div><div><b>缘由</b> ${escapeHtml(cause)}</div>${r.deathLegacy?`<div><b>遗产</b> <span class=
 1933	LITERAL	1	}</div>`}function renderCandleSeaLedger(){if(!candleSeaLedgerVisible())return	
 1934	LITERAL	1	><b>${escapeHtml(deathWarrant.title)}</b></div><div class=	
 1935	LITERAL	1	),html){typeof ContactCamera!==	
-1936	LITERAL	1	>Vermilion Berth bars Dastgerd.</span> Drive harbor rams into <span class=	
-1937	LITERAL	1	>X</span> barricades, or feed <span class=	
-1938	LITERAL	2	>50 scrap</span> to the <span class=	
-1939	LITERAL	1	>L</span> lamps ${v.lampsLeft}`),(v.chainsLeft||0)>0&&tasks.push(`<span class=	
-1940	LITERAL	1	>O</span> stones ${v.chainsLeft}`),(v.hulksLeft||0)>0&&tasks.push(`<span class=	
-1941	LITERAL	1	>red hulks</span> ${v.hulksLeft}`),(v.rams||0)<3&&tasks.push(`<span class=	
-1942	LITERAL	1	>Vermilion Berth bars Dastgerd.</span> Break ${list}. Or feed <span class=	
+1936	LITERAL	1	>Vermilion Berth bars Dastgerd.</span> Drive harbor rams into <span class=	>朱红泊位封锁了王城。</span>驾着港湾冲角撞向 <span class=
+1937	LITERAL	1	>X</span> barricades, or feed <span class=	>X</span> 路障，或投喂 <span class=
+1938	LITERAL	2	>50 scrap</span> to the <span class=	>50 废料</span> 给 <span class=
+1939	LITERAL	1	>L</span> lamps ${v.lampsLeft}`),(v.chainsLeft||0)>0&&tasks.push(`<span class=	>L</span> 航灯 ${v.lampsLeft}`),(v.chainsLeft||0)>0&&tasks.push(`<span class=
+1940	LITERAL	1	>O</span> stones ${v.chainsLeft}`),(v.hulksLeft||0)>0&&tasks.push(`<span class=	>O</span> 链石 ${v.chainsLeft}`),(v.hulksLeft||0)>0&&tasks.push(`<span class=
+1941	LITERAL	1	>red hulks</span> ${v.hulksLeft}`),(v.rams||0)<3&&tasks.push(`<span class=	>红壳废船</span> ${v.hulksLeft}`),(v.rams||0)<3&&tasks.push(`<span class=
+1942	LITERAL	1	>Vermilion Berth bars Dastgerd.</span> Break ${list}. Or feed <span class=	>朱红泊位封锁了王城。</span>摧毁 ${list}。或投喂 <span class=
 1943	LITERAL	1	}function helmPlateVisualState(action){if(action===	
 1944	LITERAL	2	):null;return(r===null||r===void 0?ProductionCombat.canFireSide(	
 1945	LITERAL	1	)),edge&&(g.strokeStyle=edge,g.lineWidth=w,g.stroke(p)),p}function line(g,d,col,w=.7){shape(g,d,null,col,w)}function box(g,x,y,w,h,fill,edge=	
@@ -1948,132 +1948,132 @@ id	kind	count	en	zh
 1947	LITERAL	1	,updateReadout(lastState||snapshot())}function select(k=	
 1948	LITERAL	1	,updateReadout(lastState||snapshot())}function key(ev){if(![	
 1949	LITERAL	1	boiler\')" onblur="ContactSelfDoll.select()"></canvas><div id="rt-self-readout" aria-live="polite"></div></div>	
-1950	LITERAL	1	<span class="good">Firing-vane secured! The fortresses have our back.</span> Now march into Dastgerd while those colossal guns aim at the Governor’s adorable temple, something like that.	
-1951	LITERAL	1	<span class="good">Bronze firing-vane aboard.</span> Rouse the sea-forts; Dastgerd swallows it only under guns.	
-1952	LITERAL	1	<span class="good">The sea-forts heed our call.</span> Now? Winch that vane out of its <span class="rust">%</span> tomb.	
-1953	LITERAL	1	A fire-array shard rattles in the hold. Fuse it at the frame table <kbd>R</kbd>: matrix <span class="warn">	
+1950	LITERAL	1	<span class="good">Firing-vane secured! The fortresses have our back.</span> Now march into Dastgerd while those colossal guns aim at the Governor’s adorable temple, something like that.	<span class="good">发火风向标到手！海堡已站在我们这边。</span>现在大摇大摆驶进王城吧，让那些巨炮瞄准总督可爱的神庙，诸如此类。
+1951	LITERAL	1	<span class="good">Bronze firing-vane aboard.</span> Rouse the sea-forts; Dastgerd swallows it only under guns.	<span class="good">青铜发火风向标已上船。</span>唤醒海堡；王城唯有在炮口之下才会吞下它。
+1952	LITERAL	1	<span class="good">The sea-forts heed our call.</span> Now? Winch that vane out of its <span class="rust">%</span> tomb.	<span class="good">海堡回应了我们的呼唤。</span>现在？将那枚风向标从它的 <span class="rust">%</span> 坟墓里绞上来吧。
+1953	LITERAL	1	A fire-array shard rattles in the hold. Fuse it at the frame table <kbd>R</kbd>: matrix <span class="warn">	一块火阵残片在货舱里作响。按 <kbd>R</kbd> 在船架台上熔接：矩阵 <span class="warn">
 1954	LITERAL	1	Fire-matrix <span class="warn">	
 1955	LITERAL	1	/5</span>. More shards rust away in the sunken wrecks. Maybe five of those will rouse the sea-forts?	
-1956	LITERAL	1	Find a fresh <span class="rust">%</span> wreck and press <kbd>G</kbd>.	
+1956	LITERAL	1	Find a fresh <span class="rust">%</span> wreck and press <kbd>G</kbd>.	寻找一具新鲜的 <span class="rust">%</span> 残骸并按下 <kbd>G</kbd>。
 1957	LITERAL	1	fort command	海堡指令
 1958	LITERAL	1	chained harbor	铁链封港
 1959	LITERAL	1	vermilion berth	朱红泊位
 1960	LITERAL	1	yellow quarantine	黄色检疫
 1961	LITERAL	2	open water	开阔水域
-1962	LITERAL	1	<br><span class="warn">Hook set.</span> G haul · V send crew · C cut line	
-1963	LITERAL	1	>Signal Choking: marked suppressed, nearby company boats blinded.</span>':vaneCrisis&&!fortCommand?'<br><span class=	
-1964	LITERAL	1	>Crisis trick: fire/steam chokes signals; Y beside : burns a decoy.</span>':	
-1965	LITERAL	1	).innerHTML=`<b>Goal</b><br>${mainGoal}${salvageText}<br><span class=	
+1962	LITERAL	1	<br><span class="warn">Hook set.</span> G haul · V send crew · C cut line	<br><span class="warn">铁钩已咬住。</span> G 起吊 · V 派人 · C 断缆
+1963	LITERAL	1	>Signal Choking: marked suppressed, nearby company boats blinded.</span>':vaneCrisis&&!fortCommand?'<br><span class=	>信号窒息：标记遭压制，近旁商团小艇已失明。</span>':vaneCrisis&&!fortCommand?'<br><span class=
+1964	LITERAL	1	>Crisis trick: fire/steam chokes signals; Y beside : burns a decoy.</span>':	>危局诀窍：火光与蒸汽可窒息信号；在 : 旁按 Y 可燃放假靶。</span>':
+1965	LITERAL	1	).innerHTML=`<b>Goal</b><br>${mainGoal}${salvageText}<br><span class=	).innerHTML=`<b>目标</b><br>${mainGoal}${salvageText}<br><span class=
 1966	LITERAL	1	>${currentTrouble.title}: ${currentTrouble.short}</span><br><span class=	
 1967	LITERAL	1	>Dastgerd edict: ${harborOrder.paid?	
-1968	LITERAL	1	}</span><br>Phase: <span class=	
+1968	LITERAL	1	}</span><br>Phase: <span class=	}</span><br>阶段：<span class=
 1969	LITERAL	1	>${phase}</span>${crisisHelp}${player.fuel<=DISTRESS.below&&player.flare>0&&!distressPending()?`<br><span class=	
 1970	LITERAL	1	),stats+=`<span class=	
-1971	LITERAL	1	>Scrap: <span class=	
-1972	LITERAL	1	>${player.scrap}</span> · Rope: <span class=	
-1973	LITERAL	1	>${player.rope}</span> · Flare: <span class=	
+1971	LITERAL	1	>Scrap: <span class=	>废料：<span class=
+1972	LITERAL	1	>${player.scrap}</span> · Rope: <span class=	>${player.scrap}</span> · 绳索：<span class=
+1973	LITERAL	1	>${player.rope}</span> · Flare: <span class=	>${player.rope}</span> · 信号弹：<span class=
 1974	LITERAL	1	>${captiveN}</span>${over?` · <span class=	
-1975	LITERAL	1	>overcrowded +${over}</span>`:	
+1975	LITERAL	1	>overcrowded +${over}</span>`:	>超员 +${over}</span>`:
 1976	LITERAL	1	}<br>`:over?`<span class=	
-1977	LITERAL	1	>Overcrowded +${over}</span><br>`:	
-1978	LITERAL	1	>confounded</span>'),player.plate&&statusBits.push('Object: <span class=	
+1977	LITERAL	1	>Overcrowded +${over}</span><br>`:	>超员 +${over}</span><br>`:
+1978	LITERAL	1	>confounded</span>'),player.plate&&statusBits.push('Object: <span class=	>迷茫</span>'),player.plate&&statusBits.push('物件：<span class=
 1979	LITERAL	2	)+'<div class=	
-1980	LITERAL	1	>VICTORY. The harbor accepts under guns.</div>':ashoreNoWreck||(stats=stats.replace(/(?:<br>\s*)+$/,	
+1980	LITERAL	1	>VICTORY. The harbor accepts under guns.</div>':ashoreNoWreck||(stats=stats.replace(/(?:<br>\s*)+$/,	>胜利。港口在炮口下放行。</div>':ashoreNoWreck||(stats=stats.replace(/(?:<br>\s*)+$/,
 1981	LITERAL	1	);centerAlert&&(gameOver?centerAlert.firstElementChild||(centerAlert.innerHTML='<button onclick=	
-1982	LITERAL	1	>NEW CAPTAIN INHERITS THE WATER</button>'):centerAlert.firstChild&&centerAlert.replaceChildren(),centerAlert.classList.toggle(	
-1983	LITERAL	1	><span>FITTED</span></div>${activeRefit?`<span class=	
+1982	LITERAL	1	>NEW CAPTAIN INHERITS THE WATER</button>'):centerAlert.firstChild&&centerAlert.replaceChildren(),centerAlert.classList.toggle(	>新船长继承此水域</button>'):centerAlert.firstChild&&centerAlert.replaceChildren(),centerAlert.classList.toggle(
+1983	LITERAL	1	><span>FITTED</span></div>${activeRefit?`<span class=	><span>已装</span></div>${activeRefit?`<span class=
 1984	LITERAL	1	}${activeFrameWork?`<span class=	
 1985	LITERAL	1	}${activeHarborWork?`<span class=	
 1986	LITERAL	1	}${foldKeel?'<span class=	
 1987	LITERAL	1	>Fold-keel fixed under hull · stride '+foldStride+	
-1988	LITERAL	1	><span>CARGO</span></div>LOOSE IRON <span class=	
-1989	LITERAL	1	}<br>${cargoBench?`ON BENCH <span class=	
+1988	LITERAL	1	><span>CARGO</span></div>LOOSE IRON <span class=	><span>货舱</span></div>散铁 <span class=
+1989	LITERAL	1	}<br>${cargoBench?`ON BENCH <span class=	}<br>${cargoBench?`在工作台 <span class=
 1990	LITERAL	1	).innerHTML=`<div class=	
-1991	LITERAL	1	><span>SHIP BODY</span><span class=	
-1992	LITERAL	1	}${player.kills?`<span>Sunk <b class=	
+1991	LITERAL	1	><span>SHIP BODY</span><span class=	><span>船体</span><span class=
+1992	LITERAL	1	}${player.kills?`<span>Sunk <b class=	}${player.kills?`<span>击沉 <b class=
 1993	LITERAL	1	)}</div>${ContactSelfDoll.markup()}<div class=	
-1994	LITERAL	1	><span>BRACE BANK</span><span>B // AUTO-BRACE</span></div><div class=	
+1994	LITERAL	1	><span>BRACE BANK</span><span>B // AUTO-BRACE</span></div><div class=	><span>加固储备</span><span>B // 自动加固</span></div><div class=
 1995	LITERAL	1	,harborHourglassActive()||(dock+=PortWorkFeedback.html()),harborHourglassActive()&&(dock+=`<span class=	
 1996	LITERAL	1	>${escapeHtml(harborWorkProgressBar())}</span><br>`),!harborHourglassActive()&&harborWorkBusy()?dock+='<span class=	
-1997	LITERAL	1	>OPEN-WATER WORK UNDERWAY</span><br><span class=	
-1998	LITERAL	1	>FINISH FROM HELM // HARBOR WORK LOCKED</span><br>':vermilionBlocksDastgerdService()?dock+='<span class=	
-1999	LITERAL	1	>Vermilion lamps bar the repair slips.</span><br><span class=	
-2000	LITERAL	1	>Break red tackle, haul harbor rams, or cast 50 scrap into the berth-basket with H.</span><br>':verdigrisQuarantineActive()&&port===	
+1997	LITERAL	1	>OPEN-WATER WORK UNDERWAY</span><br><span class=	>外海作业进行中</span><br><span class=
+1998	LITERAL	1	>FINISH FROM HELM // HARBOR WORK LOCKED</span><br>':vermilionBlocksDastgerdService()?dock+='<span class=	>请在舵位完成 // 港务作业已锁定</span><br>':vermilionBlocksDastgerdService()?dock+='<span class=
+1999	LITERAL	1	>Vermilion lamps bar the repair slips.</span><br><span class=	>朱红灯笼封锁了修船滑道。</span><br><span class=
+2000	LITERAL	1	>Break red tackle, haul harbor rams, or cast 50 scrap into the berth-basket with H.</span><br>':verdigrisQuarantineActive()&&port===	>冲破红滑车，拖曳港湾冲角，或按 H 向泊位吊篮投入 50 废料。</span><br>':verdigrisQuarantineActive()&&port===
 2001	LITERAL	1	&&!sealAtDastgerd()?(dock+='<span class=	
-2002	LITERAL	1	>Yellow lamps stop repair gangs and recruits at Dastgerd, though sealed fuel and shot remain at the outer stones.</span><br><span class=	
-2003	LITERAL	1	>Burn green sores or vent high Mud-Boiler steam outside the harbor line.</span><br>',dock+=harborFuelBlocked()?	
+2002	LITERAL	1	>Yellow lamps stop repair gangs and recruits at Dastgerd, though sealed fuel and shot remain at the outer stones.</span><br><span class=	>黄灯在王城拦住了修船工与新兵，但外侧石垒仍可补给密封燃料与炮弹。</span><br><span class=
+2003	LITERAL	1	>Burn green sores or vent high Mud-Boiler steam outside the harbor line.</span><br>',dock+=harborFuelBlocked()?	>在港界之外灼烧绿疮，或泄放泥炉高压蒸汽。</span><br>',dock+=harborFuelBlocked()?
 2004	LITERAL	1	:'<button onclick=	
-2005	LITERAL	1	>Fill sealed vein +45 / scrap 1 / 2 hourglasses</button><br>',dock+='<button onclick=	
-2006	LITERAL	1	>Sealed round shot +36 / scrap 1 / 1 hourglass</button><br><button onclick=	
-2007	LITERAL	1	CHAIN\')">Sealed Chain shot +18 / scrap 1 / 1 hourglass</button><br><button onclick="loadShot(\'GRAPE\')">Sealed Grape shot +12 / scrap 1 / 1 hourglass</button><br>	
-2008	LITERAL	1	<span class="bad">Chains bar the water. Repair hands stay behind chain.</span><br><button onclick="returnPlate()">Try to force the firing-vane ashore</button>	
-2009	LITERAL	1	<button onclick="dockOverhaul()">Brace body / scrap ${repairBodyCost} / 5 hourglasses</button><br>	
-2010	LITERAL	1	<button onclick="patchHull()">Patch hull +${prices.hull[1]} / scrap ${repairHullCost} / 3 hourglasses</button><br>	
-2011	LITERAL	1	<button onclick="mendRig()">Mend rig +${prices.rig[1]} / scrap ${repairRigCost} / 2 hourglasses</button><br>	
-2012	LITERAL	1	<button disabled>Load fuel // berth locked</button><br>	
-2013	LITERAL	1	<button onclick="loadFuel()">Load fuel +${prices.fuel[1]} / scrap ${prices.fuel[0]} / 2 hourglasses</button><br>	
-2014	LITERAL	1	<button onclick="loadShot()">Round shot +${prices.ball} / scrap 1 / 1 hourglass</button><br><button onclick="loadShot('CHAIN')">Chain shot +${prices.chain} / scrap 1 / 1 hourglass</button><br><button onclick="loadShot('GRAPE')">Grape shot +${prices.grape} / scrap 1 / 1 hourglass</button><br><button onclick="buyRope()">Pay the weavers for cord +${prices.rope[1]} / scrap ${prices.rope[0]} / 1 hourglass</button><br>	
-2015	LITERAL	1	<button onclick="takeDeckhand()">Take deckhand +1 / scrap ${prices.hand} / 3 hourglasses</button><br>	
-2016	LITERAL	1	<button onclick="hoistPersonnelRations()">HOIST RATIONS +20 / SCRAP 1 / 2 HOURGLASSES</button><br>	
-2017	LITERAL	1	<button onclick="etchMooringRegister()">Etch mooring mark</button><br>	
-2018	LITERAL	1	<button onclick="submitAshEvidence()">Present cinder-stamped wafer / 2 hourglasses</button><br>	
-2019	LITERAL	1	<button onclick="satisfyHarborOrder()">Meet Dastgerd edict / scrap ${harborOrder.need} / ${sealAtDastgerd()?1:2} hourglass${sealAtDastgerd()?"":"es"}</button><br>	
-2020	LITERAL	1	<button onclick="returnPlate()">Carry firing-vane ashore</button><br>	
-2021	LITERAL	1	<button onclick="commandHarbor()">Turn sea-forts on Dastgerd: force repairs / 4 hourglasses</button><br>	
-2022	LITERAL	1	<span data-port-note="berth"><b>Under-Wharf Taking Visitors</b><br><span class="warn">Pier lamps burning dim, and the overseers avert their eyes...</span></span><br>	
-2023	LITERAL	1	<button onclick="outlawCrewTrade()">Send Deckhand / Crew -1 / 2 hourglasses</button><br>	
-2024	LITERAL	1	<button onclick="outlawRigTrade()">Cut Prime Cord / Rig Max -10 / 2 hourglasses</button><br>	
-2025	LITERAL	1	<button onclick="outlawHullTrade()">Cut Hull Measure / Max Hull -15 / 3 hourglasses</button><br>	
-2026	LITERAL	1	).innerHTML=`<b>Zone</b>: <span class=	
+2005	LITERAL	1	>Fill sealed vein +45 / scrap 1 / 2 hourglasses</button><br>',dock+='<button onclick=	>灌注密封脉管 +45 / 废料 1 / 2 沙漏</button><br>',dock+='<button onclick=
+2006	LITERAL	1	>Sealed round shot +36 / scrap 1 / 1 hourglass</button><br><button onclick=	>密封实心弹 +36 / 废料 1 / 1 沙漏</button><br><button onclick=
+2007	UI	1	Sealed Chain shot +18 / scrap 1 / 1 hourglass	密封链弹 +18 / 废料 1 / 1 沙漏
+2008	LITERAL	1	<span class="bad">Chains bar the water. Repair hands stay behind chain.</span><br><button onclick="returnPlate()">Try to force the firing-vane ashore</button>	<span class="bad">铁链封锁水域。修船工匠皆在铁链之后。</span><br><button onclick="returnPlate()">试图强行将发火风向标送上岸</button>
+2009	UI	1	<button onclick="dockOverhaul()">Brace body / scrap {{1}} / 5 hourglasses</button><br>	<button onclick="dockOverhaul()">加固船身 / 废料 {{1}} / 5 沙漏</button><br>
+2010	UI	1	<button onclick="patchHull()">Patch hull +{{1}} / scrap {{2}} / 3 hourglasses</button><br>	<button onclick="patchHull()">修补船壳 +{{1}} / 废料 {{2}} / 3 沙漏</button><br>
+2011	UI	1	<button onclick="mendRig()">Mend rig +{{1}} / scrap {{2}} / 2 hourglasses</button><br>	<button onclick="mendRig()">修整索具 +{{1}} / 废料 {{2}} / 2 沙漏</button><br>
+2012	LITERAL	1	<button disabled>Load fuel // berth locked</button><br>	<button disabled>装填燃料 // 泊位已锁</button><br>
+2013	UI	1	<button onclick="loadFuel()">Load fuel +{{1}} / scrap {{2}} / 2 hourglasses</button><br>	<button onclick="loadFuel()">装填燃料 +{{1}} / 废料 {{2}} / 2 沙漏</button><br>
+2014	UI	1	<button onclick="loadShot()">Round shot +{{1}} / scrap 1 / 1 hourglass</button><br><button onclick="loadShot('CHAIN')">Chain shot +{{2}} / scrap 1 / 1 hourglass</button><br><button onclick="loadShot('GRAPE')">Grape shot +{{3}} / scrap 1 / 1 hourglass</button><br><button onclick="buyRope()">Pay the weavers for cord +{{4}} / scrap {{5}} / 1 hourglass</button><br>	<button onclick="loadShot()">实心弹 +{{1}} / 废料 1 / 1 沙漏</button><br><button onclick="loadShot('CHAIN')">链弹 +{{2}} / 废料 1 / 1 沙漏</button><br><button onclick="loadShot('GRAPE')">霰弹 +{{3}} / 废料 1 / 1 沙漏</button><br><button onclick="buyRope()">向织绳匠购买缆绳 +{{4}} / 废料 {{5}} / 1 沙漏</button><br>
+2015	UI	1	<button onclick="takeDeckhand()">Take deckhand +1 / scrap {{1}} / 3 hourglasses</button><br>	<button onclick="takeDeckhand()">招募水手 +1 / 废料 {{1}} / 3 沙漏</button><br>
+2016	LITERAL	1	<button onclick="hoistPersonnelRations()">HOIST RATIONS +20 / SCRAP 1 / 2 HOURGLASSES</button><br>	<button onclick="hoistPersonnelRations()">吊装口粮 +20 / 废料 1 / 2 沙漏</button><br>
+2017	LITERAL	1	<button onclick="etchMooringRegister()">Etch mooring mark</button><br>	<button onclick="etchMooringRegister()">铭刻系泊记录</button><br>
+2018	LITERAL	1	<button onclick="submitAshEvidence()">Present cinder-stamped wafer / 2 hourglasses</button><br>	<button onclick="submitAshEvidence()">呈递余烬印饼 / 2 沙漏</button><br>
+2019	UI	1	<button onclick="satisfyHarborOrder()">Meet Dastgerd edict / scrap {{1}} / {{2}} hourglass{{3}}</button><br>	<button onclick="satisfyHarborOrder()">履行王城敕令 / 废料 {{1}} / {{2}} 沙漏</button><br>
+2020	LITERAL	1	<button onclick="returnPlate()">Carry firing-vane ashore</button><br>	<button onclick="returnPlate()">携发火风向标登岸</button><br>
+2021	LITERAL	1	<button onclick="commandHarbor()">Turn sea-forts on Dastgerd: force repairs / 4 hourglasses</button><br>	<button onclick="commandHarbor()">令海堡炮口转向王城：强行修船 / 4 沙漏</button><br>
+2022	LITERAL	1	<span data-port-note="berth"><b>Under-Wharf Taking Visitors</b><br><span class="warn">Pier lamps burning dim, and the overseers avert their eyes...</span></span><br>	<span data-port-note="berth"><b>码头下正在接纳来客</b><br><span class="warn">码头灯火昏暗，监工们纷纷别过视线……</span></span><br>
+2023	LITERAL	1	<button onclick="outlawCrewTrade()">Send Deckhand / Crew -1 / 2 hourglasses</button><br>	<button onclick="outlawCrewTrade()">交出水手 / 船员 -1 / 2 沙漏</button><br>
+2024	LITERAL	1	<button onclick="outlawRigTrade()">Cut Prime Cord / Rig Max -10 / 2 hourglasses</button><br>	<button onclick="outlawRigTrade()">割断主索 / 索具上限 -10 / 2 沙漏</button><br>
+2025	LITERAL	1	<button onclick="outlawHullTrade()">Cut Hull Measure / Max Hull -15 / 3 hourglasses</button><br>	<button onclick="outlawHullTrade()">削减船壳尺度 / 船体上限 -15 / 3 沙漏</button><br>
+2026	LITERAL	1	).innerHTML=`<b>Zone</b>: <span class=	).innerHTML=`<b>海域</b>：<span class=
 2027	LITERAL	1	>${zoneNow}</span><br><span class=	
 2028	LITERAL	1	>${n}</span>: ${world.pactSore?.includes(n)?PACT_LINES.grudge:companyDefs[n].habit}${companyPressureR25(n)}`).join(	
-2029	LITERAL	1	>aboard</span> · grace ${savedHandActive.braceGrace||0}`:	
+2029	LITERAL	1	>aboard</span> · grace ${savedHandActive.braceGrace||0}`:	>在船</span> · 恩典 ${savedHandActive.braceGrace||0}`:
 2030	LITERAL	1	).innerHTML=skyEdictHtml()+verdigrisWorldHtml()+vermilionWorldHtml()+murderWorldHtml()+`<div class=	
-2031	LITERAL	1	><b>Water Mood</b>${harborTemperHtml()}<div class=	
-2032	LITERAL	1	><span>KAVVERS</span><span class=	
-2033	LITERAL	1	>${kav}</span><span>MOOD</span><span class=	
-2034	LITERAL	1	>${world.kavverMood}</span><span>NESTS</span><span class=	
-2035	LITERAL	1	>${fish}</span><span>ALARM</span><span class=	
-2036	LITERAL	1	>${world.fishAlarm}</span><span>NOISE</span><span class=	
-2037	LITERAL	1	>${world.noise}</span><span>MARKED</span><span class=	
-2038	LITERAL	1	>${world.marked}</span><span>SIGHT</span><span class=	
-2039	LITERAL	1	>Forts: <span class=	
-2040	LITERAL	1	)}</span><br>Decoys: <span class=	
-2041	LITERAL	1	>${decoys}</span>${legacyLine}${dlegLine}${handLine}<br>Quay Roll: <span class=	
+2031	LITERAL	1	><b>Water Mood</b>${harborTemperHtml()}<div class=	><b>水性</b>${harborTemperHtml()}<div class=
+2032	LITERAL	1	><span>KAVVERS</span><span class=	><span>卡弗鸟</span><span class=
+2033	LITERAL	1	>${kav}</span><span>MOOD</span><span class=	>${kav}</span><span>性情</span><span class=
+2034	LITERAL	1	>${world.kavverMood}</span><span>NESTS</span><span class=	>${world.kavverMood}</span><span>鸟巢</span><span class=
+2035	LITERAL	1	>${fish}</span><span>ALARM</span><span class=	>${fish}</span><span>惊警</span><span class=
+2036	LITERAL	1	>${world.fishAlarm}</span><span>NOISE</span><span class=	>${world.fishAlarm}</span><span>噪音</span><span class=
+2037	LITERAL	1	>${world.noise}</span><span>MARKED</span><span class=	>${world.noise}</span><span>标记</span><span class=
+2038	LITERAL	1	>${world.marked}</span><span>SIGHT</span><span class=	>${world.marked}</span><span>视距</span><span class=
+2039	LITERAL	1	>Forts: <span class=	>海堡：<span class=
+2040	LITERAL	1	)}</span><br>Decoys: <span class=	)}</span><br>假靶：<span class=
+2041	LITERAL	1	>${decoys}</span>${legacyLine}${dlegLine}${handLine}<br>Quay Roll: <span class=	>${decoys}</span>${legacyLine}${dlegLine}${handLine}<br>港口名册：<span class=
 2042	LITERAL	1	}${quayBoardFetch()?` · to fetch <span class=	
-2043	LITERAL	1	}<br>${ashInterdictActive?`Cinder writs: <span class=	
+2043	LITERAL	1	}<br>${ashInterdictActive?`Cinder writs: <span class=	}<br>${ashInterdictActive?`余烬令状：<span class=
 2044	LITERAL	1	}${(pressureState.warrantPressure||0)>=12?`<span class=	
-2045	LITERAL	1	>GIBBET ◆</span><br>`:	
+2045	LITERAL	1	>GIBBET ◆</span><br>`:	>绞刑 ◆</span><br>`:
 2046	LITERAL	1	}<span class=	
-2047	LITERAL	1	>A crash mark scars the slate for as long as you stare.</span><br><button class=	
-2048	LITERAL	1	>VERMILION</span> <span class=	
-2049	LITERAL	1	>L</span> lamp · <span class=	
-2050	LITERAL	1	>O</span> chain-stone · <span class=	
-2051	LITERAL	1	>M</span> berth-basket · <span class=	
+2047	LITERAL	1	>A crash mark scars the slate for as long as you stare.</span><br><button class=	>只要你凝视着，石板上便始终留着一道撞痕。</span><br><button class=
+2048	LITERAL	1	>VERMILION</span> <span class=	>朱红</span> <span class=
+2049	LITERAL	1	>L</span> lamp · <span class=	>L</span> 航灯 · <span class=
+2050	LITERAL	1	>O</span> chain-stone · <span class=	>O</span> 链石 · <span class=
+2051	LITERAL	1	>M</span> berth-basket · <span class=	>M</span> 泊位吊篮 · <span class=
 2052	LITERAL	1	>X</span> barricade':	
-2053	LITERAL	1	>A</span> abyssal trench</div>':	
-2054	LITERAL	1	>MURDER</span> <span class=	
-2055	LITERAL	1	>???/GGG</span> nine-cell body':	
+2053	LITERAL	1	>A</span> abyssal trench</div>':	>A</span> 深渊海沟</div>':
+2054	LITERAL	1	>MURDER</span> <span class=	>杀戮</span> <span class=
+2055	LITERAL	1	>???/GGG</span> nine-cell body':	>???/GGG</span> 九格巨体':
 2056	LITERAL	1	>U</span> seized winning hull':	
-2057	LITERAL	1	))}}.innerHTML=`<b>FIELD ARMAMENTARIUM</b><div class=	
+2057	LITERAL	1	))}}.innerHTML=`<b>FIELD ARMAMENTARIUM</b><div class=	))}}.innerHTML=`<b>战地军械录</b><div class=
 2058	LITERAL	1	>▲▶▼◀ / ◭ / ◬ / ▰ / ◆</span><span class=	
-2059	LITERAL	1	>YOUR HULL</span></div><div class=	
-2060	LITERAL	1	>r</span> raider · <span class=	
-2061	LITERAL	1	>m</span> fish barge · <span class=	
-2062	LITERAL	1	>o</span> oil-lighter · <span class=	
-2063	LITERAL	1	>s</span> skiff</div><div class=	
-2064	LITERAL	1	>B</span> Brass Limb · S Sullen Cord · <span class=	
-2065	LITERAL	1	>V</span> Men of the Vane<br>W Dogs Without Shoes · <span class=	
-2066	LITERAL	1	>4</span> Fourth Free · <span class=	
-2067	LITERAL	1	>?</span> heard engine</div><div class=	
-2068	LITERAL	1	>f</span> fish · <span class=	
-2069	LITERAL	1	>k</span> kavver · <span class=	
-2070	LITERAL	1	>n</span> nest · <span class=	
-2071	LITERAL	1	>¤</span> bait · <span class=	
-2072	LITERAL	1	>x</span> burning decoy</div><div class=	
-2073	LITERAL	1	>≈</span> chop · <span class=	
-2074	LITERAL	1	>#</span> reef · <span class=	
-2075	LITERAL	1	>%</span> fresh wreck</div>${armamentariumConditionHtml()}<div class=	
+2059	LITERAL	1	>YOUR HULL</span></div><div class=	>我方船体</span></div><div class=
+2060	LITERAL	1	>r</span> raider · <span class=	>r</span> 袭击艇 · <span class=
+2061	LITERAL	1	>m</span> fish barge · <span class=	>m</span> 渔驳船 · <span class=
+2062	LITERAL	1	>o</span> oil-lighter · <span class=	>o</span> 油驳船 · <span class=
+2063	LITERAL	1	>s</span> skiff</div><div class=	>s</span> 轻舟</div><div class=
+2064	LITERAL	1	>B</span> Brass Limb · S Sullen Cord · <span class=	>B</span> 黄铜肢 · S 愠索 · <span class=
+2065	LITERAL	1	>V</span> Men of the Vane<br>W Dogs Without Shoes · <span class=	>V</span> 旋羽之人<br>W 赤足之犬 · <span class=
+2066	LITERAL	1	>4</span> Fourth Free · <span class=	>4</span> 第四自由佣兵团 · <span class=
+2067	LITERAL	1	>?</span> heard engine</div><div class=	>?</span> 听见引擎声</div><div class=
+2068	LITERAL	1	>f</span> fish · <span class=	>f</span> 鱼群 · <span class=
+2069	LITERAL	1	>k</span> kavver · <span class=	>k</span> 卡弗鸟 · <span class=
+2070	LITERAL	1	>n</span> nest · <span class=	>n</span> 鸟巢 · <span class=
+2071	LITERAL	1	>¤</span> bait · <span class=	>¤</span> 诱饵 · <span class=
+2072	LITERAL	1	>x</span> burning decoy</div><div class=	>x</span> 燃烧假靶</div><div class=
+2073	LITERAL	1	>≈</span> chop · <span class=	>≈</span> 碎浪 · <span class=
+2074	LITERAL	1	>#</span> reef · <span class=	>#</span> 暗礁 · <span class=
+2075	LITERAL	1	>%</span> fresh wreck</div>${armamentariumConditionHtml()}<div class=	>%</span> 新鲜残骸</div>${armamentariumConditionHtml()}<div class=
 2076	LITERAL	1	,manualOpen),helpEl.innerHTML=renderSurvivalManual(),renderCenterPage(),fitPrimaryPanelDensity(),typeof ContactCamera!==	
 2077	LITERAL	1	)}function cutTerminalPower(){document.body.classList.add(	
 2078	LITERAL	2	&&typeof ContactCamera!==	
@@ -2097,7 +2097,7 @@ id	kind	count	en	zh
 2096	LITERAL	1	The subject is shaving a wooden peg for a repair.\n\nThin shavings gather beside their boot. The peg would have fit several strokes ago.\n\nThe knife shaves it repeatedly.\n\nYou are considering if interrupting them is a good idea...\n\nAnd the peg breaks from the end.\n\n“Damn.”\n\nThey reach for fresh wood.	那人正削着一根修补用的木销。\n\n细碎木屑落满靴旁。其实早几刀前，这根木销便已合用了。\n\n小刀却依旧一下接一下地削着。\n\n你正琢磨着此刻打断他究竟妥不妥当……\n\n啪的一声，木销从末尾折断了。\n\n“见鬼。”\n\n那人伸手去拿新的木料。
 2097	LITERAL	1	They take the touch, though practically vibrating. A breathless laugh spills out. Their eyes trace the heavy lock on the bulkhead.\n\n"A hundred years at the helm... hah! You are burning to amber, Captain. Look at you... look at you! Hah... burning up for a hunk of junk! How pathetic, Captain. The ship is hungry, but I am hungrier. You are going to sit, and watch, yes, sit and watch. Say something! Beg me not to!"	那人承受着你的触碰，全身几乎在微微震颤。一声喘息般的笑溢了出来，目光缓缓描摹着舱壁上的沉重铁锁。\n\n“在舵盘前熬上整整一百年……哈！船长，你快烧成琥珀了。瞧瞧你……瞧瞧你这副模样！哈……为了一堆破铜烂铁把自己烧个精光！多可悲啊，船长。这船饿，可我比它更饿。你就在这儿坐着，看着，对，坐着看。说句话呀！求我别这么做呀！”
 2098	LITERAL	1	A laugh spills out.\n\n"You know... hah... I could drop the main latch right now. It takes only a second. Nobody else needs to know we are down here... tell me you are tired, Captain. Say the word, Captain, I will seal us in."	一声低笑逸出唇边。\n\n“你晓得吗……哈……我此刻随时能落下主门闩。不过一秒钟的事。外头谁也不用知道咱们就在底下……告诉我你累了，船长。只要你开口，船长，我便将咱们一齐封死在里头。”
-2099	LITERAL	1	They ignore the gesture entirely. A furious silence hangs in the air.\n\n\"Shut up. Don't say a damn word. I swear to the void I'll break your jaw if you talk about the pact right now. I am trying very hard not to break your jaw. Do you hear me?\n\n\"You dragged us into this maw! Now you want to die at the wheel?! No. No, fuck that. You don't get the easy way out. You're staying right here until I'm done with you.\"	那人彻底无视了你的举动。空气里悬着一片暴怒的死寂。\n\n“闭嘴。一个字也别吐出来。我对着虚空发誓，你要敢在这会儿提起契约，我就砸碎你的下巴。我正拼了命忍住不砸碎你的下巴。听见没有？\n\n“是你把我们拖进这张大嘴里的！如今倒想死在舵轮旁一了百了？！休想。他妈的休想。你别想挑这么便宜的死法。你就在这儿待着，直到我收拾够你为止。”
+2099	LITERAL	1	They ignore the gesture entirely. A furious silence hangs in the air.\n\n\"Shut up. Don't say a damn word. I swear to the void I'll break your jaw if you talk about the pact right now. I am trying very hard not to break your jaw. Do you hear me?\n\n\"You dragged us into this maw! Now you want to die at the wheel?! No. No, fuck that. You don't get the easy way out. You're staying right here until I'm done with you.\"	那人彻底无视了你的举动。空气里悬着一片暴怒的死寂。\n\n“闭嘴。一个字也别吐出来。我对着虚空发誓，你要敢在此刻提起契约，我就砸碎你的下巴。我正拼了命忍住不砸碎你的下巴。听见没有？\n\n“是你拖着我们闯进这张大嘴里的！如今倒想死在舵轮旁一了百了？！休想。他妈的休想。你别想挑这么便宜的死法。你就在这儿待着，直到我收拾够你为止。”
 2100	LITERAL	1	They endure the interaction with an utterly hollow expression.\n\n\"You're a wreck. Look at yourself! Fucking useless. The pact is tearing you to pieces, and you're... letting it! I am so sick of this pathetic act. When I lock that hatch... and I *will* lock it... you had better stay out of my way. Or I'll put you down myself.\"	那人神情空洞至极，任由你摆布。\n\n“你简直是个废人。照照镜子瞧瞧你自己！废物一个。契约正把你撕成碎片，而你……竟由着它撕！我受够了这出可悲的苦肉戏。等我锁死那扇舱门——我 *一定会* 锁死它——你最好别挡我的道。否则我亲手解决了你。”
 2101	LITERAL	1	They endure the interaction with an utterly hollow expression.\n\n"You are running out of time, Captain, you are too blind to see it. I have had enough of this charade. When I decide to lock that door, and take the bridge, you had better stay out of my way. Or I\'ll put you down myself."	那人神情空洞至极，忍受着这场接触。\n\n“船长，你的时日无多了，只是你瞎得看不见。这出闹剧我已看腻。等我决意锁上那扇门、接管舰桥时，你最好识相躲远些，否则我亲手了结了你。”
 2102	LITERAL	1	The subject's skin is fever-hot against your glove.\n\n\"I bled for you! I did everything! And you gave it all to a fucking wheel! I despise you... stars, I hate you so fucking much! But I'm not letting you go back to it. You hear me?! You are not giving anything else to the ship! You belong to me!\"	隔着手套，你能感觉到那人皮肤烫得像发高烧。\n\n“我为你流过血！我为你什么都干过！可你却把一切全献给了一个该死的舵轮！我恨你……诸星在上，我他妈恨透了你！但我绝不让你再回到它那儿去。听见没有？！你休想再往这船里填进半点东西！你是我的！”
@@ -2112,7 +2112,7 @@ id	kind	count	en	zh
 2111	LITERAL	1	The faded store parchment has been sewn onto a scrap of cloth. The ugly bird survived, minus part of its head.\n\nTheir ship watch cord lands in your palm.\n\n“Bird's mine, cord's yours. Come eat with me later.”	褪色的补给羊皮纸被缝在了一块破布上。那只丑鸟活了下来，只是脑袋缺了一块。\n\n对方腕上的值更绳落进你掌心。\n\n“鸟归我，绳归你。待会儿过来陪我吃饭。”
 2112	LITERAL	1	The faded store parchment has been sewn onto a scrap of cloth. The ugly bird survived, minus part of its head.\n\nThey slap the roster slate out of your hands.\n\n"After all the blood I gave you! I ruined myself for this ship, for *you*, and you still look at me like I am another piece of coal! Don\'t touch me. Get away from me! We are nothing anymore!"	褪色的补给羊皮纸被缝在了一块破布上。那只丑鸟活了下来，只是脑袋缺了一块。\n\n那人一巴掌拍飞了你手里的名册写字板。\n\n“我替你流了那么多血！我为了这艘船、为了 *你* 毁掉了自己，可你看着我的眼神，却像在看又一块煤渣！别碰我。离我远点！咱们之间什么也不剩了！”
 2113	LITERAL	1	They fold their hands behind their back, staring at the fittings with great intrigue.\n\n"I thought the doctrine of Ablahshikar requires obedience, Captain. But you are steering us into a grave that hasn\'t been consecrated..."\n\n“Then I asked the saint whether I should obey you.”\n\nThe subject points toward the dead lamp.\n\n“The flame went out.”\n\nThey relit it.\n\n“The wick died. Punish me if you must, but I will not move."	那人将双手背在身后，饶有兴味地端详着舱内构件。\n\n“我原以为‘阿布拉之猎’的教义讲究绝对服从，船长。可你正把我们开进一座未曾祝圣的坟墓……”\n\n“于是我问圣徒，我究竟该不该听你的。”\n\n那人伸手指了指熄灭的油灯。\n\n“火苗灭了。”\n\n那人重新点亮油灯。\n\n“灯芯死了。要罚便罚吧，但我是绝不会动弹半步的。”
-2114	LITERAL	1	As you approach the subject, the cargo net slips back down a little before the auto-brake catches it again. The subject dusts off their palms.\n\n"I am not pulling that anymore. In fact, I am not working for you at all. Decide what you want to do about it, Captain."	你走近时，货网往下滑了一小截，随即被自动刹车咔哒一声咬住。那人拍了拍掌心的灰。\n\n“我再也不拉这玩意儿了。说白了，我压根不替你干活了。打算怎么处置，你自己看着办吧，船长。”
+2114	LITERAL	1	As you approach the subject, the cargo net slips back down a little before the auto-brake catches it again. The subject dusts off their palms.\n\n"I am not pulling that anymore. In fact, I am not working for you at all. Decide what you want to do about it, Captain."	你走近时，货网往下滑了一小截，随即被自动刹车咔哒一声咬住。那人拍了拍掌心的灰。\n\n“我再也不拉这东西了。实话讲，我压根不替你干活了。打算怎么处置，你自己看着办吧，船长。”
 2115	LITERAL	1	Hazelnut shells litter the blanket. The missing watch-bell clapper is in the subject’s fist.\n\nCrack.\n\n“Captain, have a nut.”\n\nA kernel flies toward you.\n\nYou offered the command to them.\n\n"Hmm. How about no? Seriously, Captain, it sounds exhausting, and guess what, I don\'t feel like playing sailor today. You are going to have to find another toy. I quit."\n\nThey choose another hazelnut from the bowl.	毛毯上散落着榛子壳。那根失踪的更钟钟锤正攥在对方拳头里。\n\n咔嚓。\n\n“船长，吃颗榛子。”\n\n一粒果仁朝你飞了过来。\n\n你将指挥权递到对方面前。\n\n“嗯。我看还是算了吧？说真的，船长，听着就累人，更何况我今天没兴致陪你玩水手游戏。你还是另找个玩具吧。我不干了。”\n\n那人从碗里又挑了一颗榛子。
 2116	LITERAL	6	UNTITLED VETERAN	无衔老兵
 2117	LITERAL	1	They drop their bulky wrench onto the deck. CLANG rings out, and instantly, younger hands working the nearby pump cease working. Nobody looks at you; they all watch the veteran. They nod to the others, and the crew backs away from the machinery, standing behind them.\n\n"We are done bleeding for your ghost ship, Captain. I told them to stop, so they stopped. Send anyone else down here, we will send them back in pieces. Do not give another order down here, Captain. Go enjoy your bridge."	那人将沉重的扳手哐当一声丢在甲板上。刺耳金铁声响起，旁边水泵旁干活的年轻水手瞬间停下了手。谁也没有看你，所有人的目光都落在老兵身上。老兵冲众人点了点头，船员们纷纷退离机械，站到了他身后。\n\n“我们再也不替你的鬼船流血了，船长。我叫他们停，他们便停。你敢再派谁下来，我们就把他拆成碎块送回去。底下不归你发号施令了，船长。回你的舰桥享福去吧。”
@@ -2122,7 +2122,7 @@ id	kind	count	en	zh
 2121	LITERAL	1	They kick the lid of the ration crate and sit on top of it. Crew emerge from the shadows of the galley, blocking the aisle with crossed arms and hollow eyes.\n\n"And I say the Captain goes hungry today. Actually, the Captain goes hungry until I say otherwise! Try to take a single tin from this room. Watch what they do to you, wouldn\'t ya?"	那人一脚踹翻口粮箱盖子，大马金刀地坐了上去。炊事房阴影里走出几名船员，双臂抱胸、眼神空洞地堵住了过道。\n\n“我说船长今天得饿肚子。准确地说，只要我一天不松口，船长就得一直饿着！不信你伸手拿一盒罐头试试。瞧瞧他们会怎么收拾你，好不好啊？”
 2122	LITERAL	1	\"You're looking so frayed, Captain. I've bolted the hatch to the lower deck. No, don't argue. You're staying up here with me today. It's too dangerous for you.\"	“你看着憔悴透了，船长。我已经把通往下层甲板的舱门闩死了。不，别争辩。今天你就老老实实待在上头陪着我。底下对你太危险了。”
 2123	LITERAL	1	\"Put the manifest down. I said put it down. You're driving this ship into the Abyss, you heard me! I'm not letting you take yourself with it. I'm handling the watch today.\"	“放下货单。我说了，放下。你正把这艘船开进深渊里去，听见没有！我绝不让你拉着自己一块儿陪葬。今天的值更交给我来管。”
-2124	LITERAL	1	“My, my, you’re working yourself to death for a ship. I'm putting an end to it. Sit down, Captain. Should you reach that terminal again, I’ll shatter your fingernails. I promise you I'm good at that.”	“哎呀呀，你为了一条船简直要活活累死自己。我可不能由着你这么糟践。坐下，船长。你要再敢伸手碰那台终端，我就把你的指甲一根根砸碎。我保证，干这行我向来拿手。”
+2124	LITERAL	1	“My, my, you’re working yourself to death for a ship. I'm putting an end to it. Sit down, Captain. Should you reach that terminal again, I’ll shatter your fingernails. I promise you I'm good at that.”	“哎呀呀，你为了一条船简直要活活累死自己。我可不能由着你这么糟践。坐下，船长。你要再敢伸手碰那台终端，我就砸碎你的指甲，一根也不留。我保证，干这行我向来拿手。”
 2125	LITERAL	1	\"Captain... please. I threw the navigational charts overboard. I had to! You're going to get yourself killed! Stay... stay here. I'll protect us.\"	“船长……求你了。我把海图全都扔下海了。我非这么做不可！你会害死自己的！留……留在这里吧。我会护住咱们俩的。”
 2126	LITERAL	1	“I see your judgment is compromised. Terrible new is our crew is feral. I am taking over until you recover. Do not force me to cripple you.”	“我看你的判断力已经出了岔子。坏消息是船员们全疯了。在你恢复清醒之前，船交由我接管。别逼我亲手打断你的腿。”
 2127	LITERAL	1	The subject folds the navigation parchment and stows it out of sight.\n\n“A gutted stowaway spilled onto the floorboards yesterday, or so I saw in my vision. Their entrails were the shape of your charted course.\n\n“This route severs the umbilical cord of the vessel, Captain.”	那人折起航海羊皮纸，收进看不见的暗处。\n\n“昨日有个被剖腹的偷渡客滚到了地板上——至少我在幻象里瞧见了这一幕。他淌出的肠子，形状正和你画的航线一模一样。\n\n“船长，这条航路会斩断整艘船的脐带。”
@@ -2136,7 +2136,7 @@ id	kind	count	en	zh
 2135	LITERAL	1	The subject takes the termination warrant from your desk and drops it into the open oil lantern.\n\nThey watch it blacken and curl as the heat scorches their knuckles.\n\nYou reach for the roster. They pin your wrist to the desk.\n\n"Sit in that chair, please. Sit down and rest. You are making poor judgement today, Captain. I\'ll take the roster away. There\'s a traitor among us."\n\n"Starting with the dissidents in the lower holds before dawn... Who should I put to the question first? Hmm, I\'m getting excited for this..."	那人从你桌上拿起处决令，丢进了敞口油灯里。\n\n热浪灼烧着指节，那人却一动不动地盯着纸片卷曲焦黑。\n\n你伸手去拿花名册，对方却一把将你的手腕死死按在桌上。\n\n“请坐进那把椅子里。坐下歇息吧。船长，你今天判断力太差了。花名册我拿走了。咱们中间混进了叛徒。”\n\n“天亮前就从底舱那群异议分子开始清查……我该先审谁呢？嗯，想到这儿我倒有点兴奋起来了……”
 2136	LITERAL	1	You grab the shears anyway. The subject swiftly steps into your path.\n\nThe sharp side has pierced their palm.\n\n"Tzh. Termination denied. The deck operates under my command today."\n\nYour forearm is trapped to the table with their weight.	你还是抓起了大剪刀。那人疾步跨到你身前挡住去路。\n\n锋利的刃口刺穿了对方的掌心。\n\n“啧。处决驳回。今日甲板归我号令。”\n\n对方压上全身重量，将你的前臂死死压在桌面上。
 2137	LITERAL	1	You try to bypass their block and issue the order again. Laughter bounces off the iron walls as the deadbolt slides into place with a sharp crack.\n\nThey snatch the key ring directly from your belt and hurl it down the corridor, out of reach.\n\n"Hah! You don\'t know when to quit, do you? I tried playing nice. I really did! If you want to be a brat about it... The hatch gets locked from the outside now, Captain."\n\n"Scream yourself hoarse! Anyone outside who tries to open it gets their fingers fed to the Candle Sea. Enjoy the dark."	你试图绕开阻拦再次下令。一声清脆的咔哒响，死栓落锁，狂笑声在铁壁间来回碰撞。\n\n那人直接从你腰带上扯下钥匙串，远远甩进够不着的走廊深处。\n\n“哈！你真不知道什么时候该收手，对吧？我试过好声好气讲道理的，真的试过！既然你非要像个宠坏的孩子一样撒泼……从今往后，舱门改从外头落锁了，船长。”\n\n“叫破喉咙去吧！外头谁敢试着开门，我就剁下他的手指喂万烛海。好好享受黑暗吧。”
-2138	LITERAL	1	You attempt the command again. A brutal shove sends you stumbling backward.\n\nThe impact knocks the breath out of your lungs. The subject leans over you baring teeth.\n\n"Are you deaf?! I am done wrestling with you. Go near that door and I will tie you to this fucking chair myself."\n\nThey spit a glob of phlegm onto the deck.\n\n"Knock on this grate, someone will bolt your wrists to the plates with rail spikes. Yes, they take my orders. Go ahead, try the lever!"	你再度试图下达指令。一股蛮横的推力撞得你踉跄后退。\n\n这一撞几乎震空了你肺里的空气。那人俯下身逼近你，龇出牙齿。\n\n“你聋了吗？！我受够了跟你摔跤。再敢靠近那扇门一步，我就亲手把你绑死在这把该死的椅子上。”\n\n对方往甲板上啐了一口浓痰。\n\n“你敢敲这铁栅栏试试，马上就会有人拿铁轨道钉把你的手腕钉死在钢板上。没错，他们如今听我的。去啊，去拉那根拉杆试试看啊！”
+2138	LITERAL	1	You attempt the command again. A brutal shove sends you stumbling backward.\n\nThe impact knocks the breath out of your lungs. The subject leans over you baring teeth.\n\n"Are you deaf?! I am done wrestling with you. Go near that door and I will tie you to this fucking chair myself."\n\nThey spit a glob of phlegm onto the deck.\n\n"Knock on this grate, someone will bolt your wrists to the plates with rail spikes. Yes, they take my orders. Go ahead, try the lever!"	你再度试图下达指令。一股蛮横的推力撞得你踉跄后退。\n\n这一撞几乎震空了你肺里的空气。那人俯下身逼近你，龇出牙齿。\n\n“你聋了吗？！我受够了跟你摔跤。再敢靠近那扇门一步，我就亲手将你绑死在这张该死的椅子上。”\n\n对方往甲板上啐了一口浓痰。\n\n“你敢敲这铁栅栏试试，马上就会有人拿铁轨道钉钉死你的手腕。没错，他们如今听我的。去啊，去拉那根拉杆试试看啊！”
 2139	LITERAL	1	You try to force the order through.\n\n"It\'s vanity, Captain. I took the navigation charts."\n\nMassive crates and junk pile up against the door in a frantic blur.\n\n"Be a dear, behave. I told you I would protect you! ... I have to lock us in! Look what you forced me to do! Starve in there! The crew will follow me away from the trench. Nobody touches this door."	你试图强行传达指令。\n\n“这纯粹是虚荣心作祟，船长。海图我已经收走了。”\n\n硕大的木箱与杂物在狂乱的动作间迅速堆堵在门前。\n\n“乖一点，听话。我说过我会保护你的！……我非把咱们锁在里头不可！瞧瞧你逼我做出了什么事！就在里头挨饿吧！船员们会跟着我远离那道海沟的。谁也别想碰这扇门。”
 2140	LITERAL	1	You make an attempt to override their block. The subject reaches up to pull the override lever on the bulkhead.\n\n"This is becoming incredibly awkward for you. To think the Captain of Ablahshikar is thrashing around like a rabid animal... The privileges of your command are hereby permanently revoked."\n\nThe blast door swings shut, and cuts off the light.\n\n"So the pact did fuck up your mind months ago. The bulkhead will be sealed until the voyage ends. Starvation might teach you something. The bridge and the crew operate under my seal."	你试图越权撤销阻拦。那人抬手拉下了舱壁上的应急越权拉杆。\n\n“你这副模样可真是越来越难看了。堂堂‘阿布拉之猎’的船长，竟像条疯狗似的乱撞一气……兹宣布，你的指挥特权就此永久撤销。”\n\n防爆门轰然闭合，切断了所有光线。\n\n“原来那份契约几个月前就已经搅烂了你的脑子。这扇舱壁会一直封死到航程结束。挨挨饿兴许能让你长点记性。舰桥与全船水手，如今皆奉我的印信行事。”
 2141	LITERAL	1	You push past them to issue the order. They wrap their arms around you.\n\nYou find your elbows pinned to your sides.\n\n"You are hurting yourself... you just won\'t stop hurting yourself. I can\'t allow it anymore."\n\n"I will peel the skin off them to turn that cursed wheel, but this hatch is shut. We go down together, or not at all."	你硬挤过去想要下令，对方张开双臂死死抱住了你。\n\n你的双肘被紧紧箍在身侧。\n\n“你在伤害自己……你就是停不下来要糟践自己。我不能再放任下去了。”\n\n“哪怕要剥下他们的皮去转动那个受诅咒的舵轮，这扇门也绝不会开。咱们要么一块儿沉下去，要么谁也别想走。”
@@ -2177,7 +2177,7 @@ id	kind	count	en	zh
 2176	LITERAL	2	A violent shudder warped the cell frame...\n\nThe reinforced door dangles from a twisted hinge. The captive steps through the widened gap in the bars and kicks the ruined latch aside.\n\nThey drop onto the main floorboards and massage their bruised wrists.	一阵剧烈震颤扭曲了牢房框架……\n\n加固铁门悬在歪斜的铰链上摇摇欲坠。囚徒从撑宽的铁栅栏缝隙里跨了出来，一脚踢开报废的门闩。\n\n对方跳上主甲板，揉搓着青紫的腕子。
 2177	LITERAL	2	You hear loose cogs grind together with an awful noise...\n\nCargo hoist ratchet is breached. The captive yanks the slack line and discards the frayed end onto the floor grates.\n\nThe restraint looks knotted around their waist but attaches to empty space.	你听见松脱的齿轮咬在一处发出骇人的研磨声……\n\n货吊棘轮崩坏了。囚徒猛拽松弛的缆绳，将磨毛的绳头甩在地板格栅上。\n\n束缚带看似还缠在腰间，另一头却只系着空荡荡的空气。
 2178	LITERAL	2	Hours of friction has wore the coarse rope to frayed threads before the makeshift tethers strained to limits.\n\nThe captive drops the severed coils onto the floor grates and flexes swollen fingers.\n\nThey step out of the shadows free of constraints.	经年累月的摩擦终于将粗绳磨成了散碎线头，临时系索也崩到了极限。\n\n囚徒将断掉的绳圈丢在地板格栅上，活动着肿胀的手指。\n\n那人摆脱了一切束缚，从阴影里缓步走出。
-2179	LITERAL	1	The tarp in the corner kicks away to reveal a filthy figure.\n\n"Stay back! You come near me, this will greet through your neck! Keep your hands away!"\n\nThey scramble upward to brandish a spike torn from the hull.	墙角的防水布被一脚踢开，露出一个脏兮兮的人影。\n\n“站住别动！敢再往前一步，这玩意儿就捅穿你的脖子！手放老实点！”\n\n那人手脚并用地爬起身，挥舞着一根从船壳上掰下的铁钉。
+2179	LITERAL	1	The tarp in the corner kicks away to reveal a filthy figure.\n\n"Stay back! You come near me, this will greet through your neck! Keep your hands away!"\n\nThey scramble upward to brandish a spike torn from the hull.	墙角的防水布被一脚踢开，露出一个脏兮兮的人影。\n\n“站住别动！敢再往前一步，这东西就捅穿你的脖子！手放老实点！”\n\n那人手脚并用地爬起身，挥舞着一根从船壳上掰下的铁钉。
 2180	LITERAL	1	The tarp in the corner kicks away to reveal a filthy figure.\n\n"This corner belongs to me! Back off!"	墙角的防水布被一脚踢开，露出一个脏兮兮的人影。\n\n“这角落归我了！退后！”
 2181	LITERAL	1	A whimper takes place from behind the empty oil drums.\n\nThe intruder buries their face in the grime. They weep openly and cling to a corroded steam pipe.\n\n"Do not throw me overboard! I eat rats! Hide me from the crew! I take up zero space!"	
 2182	LITERAL	1	"About time. This level stinks... "\n\nThe stowaway pushes the loose floorboards aside. Someone sits up to brush rat filth off an unexpectedly tailored coat.\n\nThey survey the damp compartment with intense disgust before they glare up at you.\n\n"Take me to a cabin, Captain. It is so very unacceptable."	总算来了。这层舱室臭得要命……\n\n偷渡客推开松动的地板爬起身，拍打着一件剪裁意外考究却沾满鼠粪的外套。\n\n那人满脸嫌恶地打量着潮湿舱室，随后抬头瞪向你。\n\n“带我去一间正经船舱，船长。这种地方实在太不像话了。”
@@ -2197,15 +2197,15 @@ id	kind	count	en	zh
 2196	LITERAL	1	The terminal feed drops to gurgles. A pipe smashes against the outer grating, or so you hear.\n\nA weary voice sighs through the grate.\n\n"How long have we been doing this, Captain? You push a broken button. I kick a welded door. Go to sleep. We know you lost."	终端信号跌成一阵咕噜杂音。依稀听见有根铁管狠狠砸在外头铁栅上。\n\n一道疲惫的嗓音隔着格栅叹息。\n\n“咱们这样耗下去究竟有多久了，船长？你按着坏掉的按钮，我踹着焊死的铁门。去睡吧。大家都知道你输了。”
 2197	LITERAL	1	A boot kicks the exterior barricade to send rust flakes over your coat.\n\n"We had ripped the signal cables out of the bulkheads. You issue orders to a dead wall today."	一只靴子狠狠踹在外头路障上，震落一片铁锈碎屑洒满你的外套。\n\n“我们已经把信号缆线从舱壁里扯断了。今天你只管对着一堵死墙发号施令去吧。”
 2198	LITERAL	1	The auxiliary console goes dark. Someone on the other side rips the wiring harness out of the wall.\n\n"We rerouted the cables. I told you they follow my lead."	辅助控制台骤然黑屏。墙另一头有人硬生生扯断了整束线缆。\n\n“线路已经被我们改接了。早跟你说过，他们听我的。”
-2199	LITERAL	1	Footsteps drag to a halt outside the sealed cabin to accompany the scratch of a match.\n\nThe auxiliary console goes dark.\n\n"I tossed your cipher codes into the furnace. The quartermaster erased your signature from the manifests. You are already a ghost."	脚步声在密封舱门外拖沓着停住，随即响起火柴擦燃的沙沙声。\n\n辅助控制台彻底熄灭。\n\n“我把你的密码本丢进炉膛了。军需官也把你的签名从货单上刮掉了。你早就是个幽灵了。”
+2199	LITERAL	1	Footsteps drag to a halt outside the sealed cabin to accompany the scratch of a match.\n\nThe auxiliary console goes dark.\n\n"I tossed your cipher codes into the furnace. The quartermaster erased your signature from the manifests. You are already a ghost."	脚步声在密封舱门外拖沓着停住，随即响起火柴擦燃的沙沙声。\n\n辅助控制台彻底熄灭。\n\n“我已将你的密码本丢进炉膛。军需官也刮掉了货单上你的签名。你早就是个幽灵了。”
 2200	LITERAL	1	The intercom speaker hisses to life with a distorted whimper. "Close your eyes and sleep. I severed the auxiliary lines to protect you from the noise. I will guide the ship through the dark."	传声筒喇叭嘶啦作响，传出扭曲的呜咽。“闭上眼睛睡吧。我切断了辅助线路，免得那些杂音惊扰你。我会领着这艘船穿过黑暗的。”
 2201	LITERAL	1	A shadow darkens the narrow observation slit.\n\n"Listen, Captain. You would hate it up there anyway. Rest your eyes. I left a bowl of soup by the vent."	一道黑影挡住了狭小的观察缝隙。\n\n“听我说，船长，就算上去你也会讨厌上面的光景。闭目养神吧，我在通风口旁留了一碗汤。”
 2202	LITERAL	1	"Maybe the rust will eventually conduct a bubble! If you manage to break the dial, we might slide a piece of coal under the door for you to feast upon."	兴许等铁锈生厚了，哪天还能冒出几个水泡呢！你要真有本事砸碎表盘，咱们倒不介意从门缝底下塞块煤进来给你加餐。
 2203	LITERAL	1	The veteran tosses your toolbox into the flooded bilge. They raise a hand. The nearby workers immediately drop their tools and fold their arms.\n\n"Now we are inviting the Captain to fix the breach!"\n\nThey kick you down the access grate and watch the tool vanish into the dark water below. The younger hands retreat to form a perimeter around the machinery.\n\n"Do you remember the sun, Captain? We used to know the color of daylight before we traded it for this trench. A person is made from the days he survives, though we survive nothing down here. You\'d want to patch the decay. The decay is the only truth left on this vessel. Turn around."	老兵把你的工具箱甩进了积水的底舱，随手一抬。旁边做工的水手们立刻丢下家伙，双臂抱在胸前。\n\n“这回，咱们有请船长亲自来堵这个破口！”\n\n众人一脚把你踢下检修格栅，冷眼看着工具箱沉入下方黑水。年轻水手纷纷退后，围着机械筑成一道人墙。\n\n“船长，你还记得太阳是什么模样吗？在拿日光换取这道海沟之前，咱们原本都晓得白昼是什么颜色。人是由自己熬过来的日子砌成的，可在这底下，咱们什么也熬不出来。你偏要修补腐朽。可腐朽才是这艘船上仅存的真相。转身走吧。”
-2204	LITERAL	1	The veteran kicks your toolbox into the flooded bilge. They raise a hand. The nearby workers immediately drop their tools and fold their arms.\n\n"Let the Captain fix the breach alone. We watch. "\n\nThey stare up at the ceiling pipes.\n\n"We used to paint the bulkheads. Months ago... Or years ago? With you, I can never tell. Remember the smell of fresh enamel? It meant we had a tomorrow."\n\n"And we only have yesterday. And yesterday says this hull is finished. The folks know it too. Leave the metal alone, Captain."	老兵一脚把你的工具箱踢进积水的底舱，随手一抬。旁边的水手们立刻停手抱起双臂。\n\n“让船长一个人去修那个破口吧，咱们看着就行。”\n\n老兵仰头盯着天花板上的管道。\n\n“从前咱们还给舱壁刷过漆。几个月前……还是几年前？跟着你，我向来分不清年月。还记得新瓷漆的气味吗？那味道意味着咱们还有明天。”\n\n“可咱们如今只剩下昨天。昨天已经判了这副船壳死刑。大伙儿心里都明白。别再去折腾那些铁皮了，船长。”
+2204	LITERAL	1	The veteran kicks your toolbox into the flooded bilge. They raise a hand. The nearby workers immediately drop their tools and fold their arms.\n\n"Let the Captain fix the breach alone. We watch. "\n\nThey stare up at the ceiling pipes.\n\n"We used to paint the bulkheads. Months ago... Or years ago? With you, I can never tell. Remember the smell of fresh enamel? It meant we had a tomorrow."\n\n"And we only have yesterday. And yesterday says this hull is finished. The folks know it too. Leave the metal alone, Captain."	老兵一脚踢翻你的工具箱，任由它滚进积水的底舱，随后抬了抬手。旁边的水手们立刻停手抱起双臂。\n\n“让船长一个人去修那个破口吧，咱们看着就行。”\n\n老兵仰头盯着天花板上的管道。\n\n“从前咱们还给舱壁刷过漆。几个月前……还是几年前？跟着你，我向来分不清年月。还记得新瓷漆的气味吗？那味道意味着咱们还有明天。”\n\n“可咱们如今只剩下昨天。昨天已经判了这副船壳死刑。大伙心里都明白。别再去折腾那些铁皮了，船长。”
 2205	LITERAL	1	The surgeon bolts the clinic doors to block your path. They wipe a scalpel on their apron and glare at you. The wounded sailors behind them avert their eyes.\n\n"I remember when they came to me whole...\n\nThey study the serrated teeth.\n\n"And how you made me sew maps of the trench into their flesh. Mazes of scar tissue. You want to trade more pieces of them for distance, Captain."\n\n"I sew no more maps for you. Walk away."	外科医生拴死了诊所铁门挡住你的去路，在围裙上擦净手术刀，冷冷瞪着你。身后的伤员水手们纷纷垂下视线。\n\n“我记得他们刚来找我时，一个个原本都是完完整整的……”\n\n医生端详着锯齿刀锋。\n\n“还有你是怎么逼着我在他们皮肉上缝出整道海沟的海图——一座座疤痕组织拼成的迷宫。船长，你还想拿他们更多的零碎部件去换取几海里航程。”\n\n“我再也不替你缝什么地图了。走吧。”
 2206	LITERAL	1	The slop-master pours a vat of congealed fat over the primary valve controls. The gauges shatter from the sudden heat, while galley workers shrink back in terror.\n\n"We used to taste salt on the wind. The things you put inside a man become the things he is, and we consist of nothing except lunacy and fatigue. The fire in these folks died months ago, but force them to march into the furnace anyway... "\n\nThey overturn a barrel of rations onto the floorboards.\n\n"My stores are sealed to end this madness. We starve today to wait for a new direction."	泔水总管将整桶凝固油脂泼在主阀门控制杆上。骤然升高的热浪震碎了仪表玻璃，炊事房帮工们吓得连连退缩。\n\n“从前咱们还能在风里尝出咸味。你往人肚子里塞进去什么，人就会变成什么；而如今咱们浑身上下，除了癫狂与疲惫之外空无一物。这群人心里的火早在几个月前就熄灭了，可你偏还要赶着他们往炉膛里走……”\n\n总管一脚踹翻口粮桶，桶里的吃食滚落满地。\n\n“我的仓库封门了，这场疯癫到此为止。咱们宁可今日挨饿，也要等一条新航向。”
-2207	LITERAL	1	The slop-master stares into an empty grain sack.\n\n"You ever think about the taste of well water, Captain? Chill and sharp from the earth. I dream about it all the time. The folks too, dream about it. Your days are made out of what you feed them..."\n\nThey upend a bucket of seawater over the navigation controls.\n\n"A shame you fed us poison. The pantry is mine now. We steer nowhere."	泔水总管盯着一只空荡荡的粮袋。\n\n“船长，你可曾想过井水的滋味？从地底渗出来，冰凉又清冽。我整日整夜都在梦见它。大伙儿也都在梦见它。你的日子，原是由你喂给他们的东西酿成的……”\n\n总管将整桶海水倒扣在导航控制台上。\n\n“可惜你喂给咱们的是毒药。如今食品库归我管了。咱们哪儿也不去了。”
+2207	LITERAL	1	The slop-master stares into an empty grain sack.\n\n"You ever think about the taste of well water, Captain? Chill and sharp from the earth. I dream about it all the time. The folks too, dream about it. Your days are made out of what you feed them..."\n\nThey upend a bucket of seawater over the navigation controls.\n\n"A shame you fed us poison. The pantry is mine now. We steer nowhere."	泔水总管盯着一只空荡荡的粮袋。\n\n“船长，你可曾想过井水的滋味？从地底渗出来，冰凉又清冽。我整日整夜都在梦见它，众人也都在梦见它。你的日子，原是由你喂给他们的东西酿成的……”\n\n总管将整桶海水倒扣在导航控制台上。\n\n“可惜你喂给咱们的是毒药。如今食品库归我管了。咱们哪儿也不去了。”
 2208	LITERAL	1	You lock the restraint collars.\n\nThey stare at the descending blades. "We build engines to do their killing. An evil left to turn a thousand years without a master. You believe you won today? These maws waited before we were born. They wait for you too. Start the wheel."	你锁死束缚项圈。\n\n那人凝望着缓缓降下的刀锋。“我们造出机器来替它们杀戮。一桩失了主人的恶业，就这么空转了一千年。你以为今天是你赢了吗？早在我们降生之前，这些大嘴便已张口等候。它们也在等着你呢。开动转轮吧。”
 2209	LITERAL	1	They walk toward the salvage restraints.\n\n"So you believe you invented this violence. The wheel turns and the cutter drops, that is the only trade we ever learned. Long before we signed the pact, the dark waited to collect us. Turn on the engine I say."	那人走向打捞束缚台。\n\n“这么说，你以为这等暴行是你自己发明的。转轮转动、切刀落下，这本就是咱们唯一学过的行当。早在签下契约之前，黑暗便已在候着收割我们了。我说，开动轮机吧。”
 2210	LITERAL	1	They stare at the serrated blade descending toward the table.\n\n"People believe they shape violence. Violence waited for us all the time, long before the ocean formed. We finally met the ultimate practitioner. Start the saw, Captain. It makes no difference."	那人凝望着朝手术台缓缓降下的锯齿刃。\n\n“世人总以为自己能塑造暴力。其实早在大海成型之前，暴力便一直候着我们了。如今咱们总算见着了它的终极行家。开锯吧，船长。横竖都一样。”
@@ -2268,7 +2268,7 @@ id	kind	count	en	zh
 2267	LITERAL	1	“Go on.”\n\n“Funny. You only look like Captain again when I'm tied down.”	“动手吧。”\n\n“说来可笑，只有在我被五花大绑的时候，你才重新显得像个船长。”
 2268	LITERAL	1	The scrap-tray is empty, yet the boiler requires fuel regardless of our inventory. A prudent crew might wonder if the pilot's share of the rations is strictly necessary.	废料盘早已见底，可不管库存如何，锅炉照旧需要燃料。精明的船员难免会琢磨，领航员那份口粮是不是真非留不可。
 2269	LITERAL	1	She sails herself on a straight run. A crew without a master? Fewer mouths at the pay-out, come to think of it.	这船走起直线来自己就会航行。一船没有主人的水手？仔细想想，发饷时倒还能少几张嘴分钱。
-2270	LITERAL	1	You hear that? That vane you fished up is a sick thing. The Candle Sea knows what we are carrying. So do I.	听见没有？你钓上来的那枚风向标是个晦气玩意儿。万烛海晓得咱们船上载着什么，我也晓得。
+2270	LITERAL	1	You hear that? That vane you fished up is a sick thing. The Candle Sea knows what we are carrying. So do I.	听见没有？你钓上来的那枚风向标是个晦气物件。万烛海晓得咱们船上载着什么，我也晓得。
 2271	LITERAL	1	Dastgerd searchlights are staring right through the smog. We're delivering a hex and the whole sea's turned to watch. Stars help us...	王城的探照灯正穿透烟雾死死盯着咱们。咱们运着一道诅咒，整片大海都转过头来看热闹。诸星救救我们吧……
 2272	LITERAL	1	The gibbet-cutters have our exhaust plume! 'Tis simple, Pilot, vane over the rail or you do.	绞架快艇已经咬住咱们的尾烟了！道理再简单不过，领航员——要么把风向标扔出船舷，要么把你扔出去。
 2273	LITERAL	1	There’s many bastards below deck gripping crowbars, only one of thee. 	下层甲板有的是攥着撬棍的亡命徒，而你只有孤身一人。
@@ -2277,7 +2277,7 @@ id	kind	count	en	zh
 2276	LITERAL	1	We ain't drowning for some ancient garbage, Captain. If we go down to the mud, you first into the mud, awake the whole way.	我们才不为了几件古老垃圾淹死在这里，船长。真要沉进泥底，那也是你头一个下去，而且一路清醒着沉下去。
 2277	LITERAL	1	WE HAVE THE WHEEL. MAKE YOUR PEACE WITH THE TIDE.	舵盘归我们了。与潮汐立好你的遗嘱吧。
 2278	LITERAL	1	DRAW STEEL OR STAND OFF. FORE-DECK ARTICLES RUN THIS VESSEL FROM NOW ON.	拔刀，或者滚开。从今往后，这艘船奉前甲板条约行事。
-2279	LITERAL	1	THE PIECE IS OVERBOARD! PILOT TO THE CHOPPING BLOCK!	那玩意儿已经扔下海了！把领航员押上断头台！
+2279	LITERAL	1	THE PIECE IS OVERBOARD! PILOT TO THE CHOPPING BLOCK!	那东西已经扔下海了！押领航员上断头台！
 2280	LITERAL	1	YOUR WATCH IS TERMINATED. DRAW STEEL.	你的值更已经终结。拔刀吧。
 2281	LITERAL	1	[ PRESS ENTER TO RECOVER ]	[ 按回车键恢复 ]
 2282	LITERAL	1	HOLLOW	空洞
@@ -2496,7 +2496,7 @@ id	kind	count	en	zh
 2495	LITERAL	1	)&&!opts.marks)throw new Error(	
 2496	LITERAL	1	)&&!opts.status)throw new Error(	
 2497	LITERAL	2	Jahangir	贾汉吉尔
-2498	LITERAL	20	CAPTIVE	囚徒
+2498	CODE	20	CAPTIVE	囚徒
 2499	LITERAL	2	Khosrow	霍斯劳
 2500	LITERAL	3	Orvenne	奥尔文
 2501	LITERAL	1	?db.stores:{},db.stores.textileCooldownUntil=Number.isFinite(db.stores.textileCooldownUntil)?db.stores.textileCooldownUntil:0,db.stores.rareLoss=db.stores.rareLoss&&typeof db.stores.rareLoss===	
@@ -2593,9 +2593,9 @@ id	kind	count	en	zh
 2592	LITERAL	1	},!0}function deedPrivateVisitQualifies(p){return!!(p&&p.alive&&p.status===	
 2593	LITERAL	1	&&!isDetained(p)&&!p.pendingTermination&&crewOffDutyNow(p)&&p.integrity>=55&&p.nerve.panic<75&&p.nerve.hostility<70)}function deedNotePrivateVisit(p){if(deedUnlocked(	
 2594	LITERAL	1	).innerHTML=`<span class=	
-2595	LITERAL	1	>ORIGIN</span><span>${p.origin}</span><span class=	
-2596	LITERAL	1	>ENTRY</span><span>${ENTRY_LABEL[p.entry.source]}</span><span class=	
-2597	LITERAL	1	>NATURE</span><span>${p.nature}</span><span class=	
+2595	LITERAL	1	>ORIGIN</span><span>${p.origin}</span><span class=	>出身</span><span>${p.origin}</span><span class=
+2596	LITERAL	1	>ENTRY</span><span>${ENTRY_LABEL[p.entry.source]}</span><span class=	>入伍</span><span>${ENTRY_LABEL[p.entry.source]}</span><span class=
+2597	LITERAL	1	>NATURE</span><span>${p.nature}</span><span class=	>性情</span><span>${p.nature}</span><span class=
 2598	LITERAL	1	,row.innerHTML=`<span>${k.toUpperCase()}</span><span class=	
 2599	LITERAL	1	><i style=	
 2600	LITERAL	1	}))}function assignCrewPost(p,zone,command=	
@@ -2651,9 +2651,9 @@ id	kind	count	en	zh
 2650	LITERAL	1	Mixed company water	混杂势力水域
 2651	LITERAL	1	Baseline / no added enemies	基准 / 无额外敌舰
 2652	LITERAL	1	Raider / Dogs doctrine	掠袭舰 / 赤足之犬教条
-2653	LITERAL	1	INPUT	输入
-2654	LITERAL	1	SELECT	选择
-2655	LITERAL	1	BUTTON	按钮
+2653	CODE	1	INPUT	输入
+2654	CODE	1	SELECT	选择
+2655	CODE	1	BUTTON	按钮
 2656	LITERAL	2	laden barge	满载驳船
 2657	LITERAL	2	outbound trader	出港商船
 2658	LITERAL	4	wreck skiff	残骸小艇
@@ -2689,39 +2689,39 @@ id	kind	count	en	zh
 2688	LITERAL	1	><use id=	
 2689	LITERAL	1	><header class=	
 2690	LITERAL	1	><div><p class=	
-2691	LITERAL	1	>THE ABLAHSHIKAR</p><h1>MOORING MARKS</h1></div><nav class=	
+2691	LITERAL	1	>THE ABLAHSHIKAR</p><h1>MOORING MARKS</h1></div><nav class=	>阿布拉之猎</p><h1>系泊记录</h1></div><nav class=
 2692	LITERAL	1	><button class=	
-2693	LITERAL	1	>INVERT</button><span class=	
+2693	LITERAL	1	>INVERT</button><span class=	>倒转</button><span class=
 2694	LITERAL	1	></span><button class=	
-2695	LITERAL	1	>ETCH</button></nav></header>\r\n<div id=	
+2695	LITERAL	1	>ETCH</button></nav></header>\r\n<div id=	>铭刻</button></nav></header>\r\n<div id=
 2696	LITERAL	1	></div>\r\n<article id=	
 2697	LITERAL	1	><p class=	
 2698	LITERAL	1	></h2><div class=	
 2699	LITERAL	1	></div><dl class=	
-2700	LITERAL	1	><dt>DURATION</dt><dd><span id=	
-2701	LITERAL	1	></span><small>hourglasses</small></dd></div><div class=	
-2702	LITERAL	1	><dt>CREW</dt><dd><span id=	
+2700	LITERAL	1	><dt>DURATION</dt><dd><span id=	><dt>时长</dt><dd><span id=
+2701	LITERAL	1	></span><small>hourglasses</small></dd></div><div class=	></span><small>沙漏</small></dd></div><div class=
+2702	LITERAL	1	><dt>CREW</dt><dd><span id=	><dt>船员</dt><dd><span id=
 2703	LITERAL	1	></span></dd></div><div class=	
-2704	LITERAL	1	><dt>HULL</dt><dd><span id=	
+2704	LITERAL	1	><dt>HULL</dt><dd><span id=	><dt>船体</dt><dd><span id=
 2705	LITERAL	1	></span></dd><div class=	
 2706	LITERAL	1	></span></div></div><div class=	
-2707	LITERAL	1	><dt>SCRAP</dt><dd id=	
+2707	LITERAL	1	><dt>SCRAP</dt><dd id=	><dt>废料</dt><dd id=
 2708	LITERAL	1	 hidden>\r\n<div class=	
-2709	LITERAL	1	><dt>What remaineth of thy life:</dt> <dd><span id=	
+2709	LITERAL	1	><dt>What remaineth of thy life:</dt> <dd><span id=	><dt>尔所余之寿算：</dt> <dd><span id=
 2710	LITERAL	1	></span> <span id=	
-2711	LITERAL	1	></span></dd></div>\r\n<div><dt>Silver</dt><dd id=	
-2712	LITERAL	1	><dt>Open wounds</dt><dd><span class=	
-2713	LITERAL	1	><dt>The pull of Yonder</dt><dd><span class=	
+2711	LITERAL	1	></span></dd></div>\r\n<div><dt>Silver</dt><dd id=	></span></dd></div>\r\n<div><dt>银币</dt><dd id=
+2712	LITERAL	1	><dt>Open wounds</dt><dd><span class=	><dt>未愈创口</dt><dd><span class=
+2713	LITERAL	1	><dt>The pull of Yonder</dt><dd><span class=	><dt>彼岸之牵引</dt><dd><span class=
 2714	LITERAL	1	> / 7</span></dd></div>\r\n</dl>\r\n<button class=	
 2715	LITERAL	1	><svg viewBox=	
-2716	LITERAL	1	>INVERT THE HOURGLASS</span></button></article></div>\r\n<button id=	
-2717	LITERAL	1	>RETURN</button><p id=	
+2716	LITERAL	1	>INVERT THE HOURGLASS</span></button></article></div>\r\n<button id=	>倒转沙漏</span></button></article></div>\r\n<button id=
+2717	LITERAL	1	>RETURN</button><p id=	>返回</button><p id=
 2718	LITERAL	1	 hidden><section class=	
 2719	LITERAL	4	><svg class=	
 2720	LITERAL	1	></p><div class=	
 2721	LITERAL	1	><button id=	
-2722	LITERAL	1	>CANCEL</span></button><button id=	
-2723	LITERAL	1	>INVERT</span></span></button></div></section></div>\r\n<img id=	
+2722	LITERAL	1	>CANCEL</span></button><button id=	>取消</span></button><button id=
+2723	LITERAL	1	>INVERT</span></span></button></div></section></div>\r\n<img id=	>倒转</span></span></button></div></section></div>\r\n<img id=
 2724	LITERAL	1	>\r\n</section></main>\n<svg width=	
 2725	LITERAL	1	><defs><filter id=	
 2726	LITERAL	1	><feTurbulence type=	
@@ -3199,7 +3199,7 @@ id	kind	count	en	zh
 3198	DATA:known	2	A tiered evaporation terrace occupying most of the stern roof. Sea water passes through shallow glazed trays and leaves salt suitable for curing fish, preserving hides, or settling minor wages.	占据了大部分船尾顶甲板的层叠蒸发台。海水流经浅釉盐盘后留下结晶盐，用来腌鱼、鞣皮或是抵算零星工钱都称手。
 3199	DATA:name	1	Wooden Teaching Figure	木制教学人偶
 3200	DATA:unknown	1	jointed wooden teaching figure	带关节的木制教学人偶
-3201	DATA:found	1	Purchased from a surgeon who said it had completed residency.	自一名外科医生手里购得，据他本人声称，这玩意儿已完成了住院医师轮转。
+3201	DATA:found	1	Purchased from a surgeon who said it had completed residency.	自一名外科医手里购得，据他本人声称，此物已完成了医馆实习。
 3202	DATA:known	1	A jointed wooden teaching figure with removable wax organs and tiny labels in dubious scripts.	一尊关节可动的木制教学人偶，内藏可拆取的蜡制脏器，各处还贴着字迹可疑的细小标签。
 3203	DATA:name	2	Galvanic Amber Jar	电琥珀罐
 3204	DATA:unknown	1	velvet-wrapped galvanic jar	天鹅绒包裹的电罐
@@ -3354,18 +3354,18 @@ id	kind	count	en	zh
 3353	DATA:SOOT	1	Run that furnace and oh, what a lovely trail of vapor we belch in her wake.	开足那座炉膛——呵，咱们船尾喷出的这股浓烟可真够气派的。
 3354	DATA:GRIP	1	Grinding over jagged shoals? Not even a scratch.	擦着锯齿般的浅滩碾过去？连道划痕都没有。
 3355	DATA:BREATH	1	Blistering vapor and noxious miasma? Inhale it, darling! Tastes as sweet as a morning breeze to a blessed lung.	灼人的蒸汽与剧毒瘴气？深吸一口吧，宝贝！对这副受祝福的肺叶来说，简直像清晨的微风一样甘甜。
-3356	DATA:SECOND_HAUL	1	Drop the crane-hook a second time to strip those common bones bare.	再甩一回吊钩，好把那些凡骨剥个一干二净。
+3356	DATA:SECOND_HAUL	1	Drop the crane-hook a second time to strip those common bones bare.	再甩一回吊钩，好将那些凡骨剥个一干二净。
 3357	DATA:GRASP	1	Every load we winch up brings an extra chunk in the pile.	每绞起一趟货，堆里总能多出一块好料。
 3358	DATA:CAGE	1	Let the ribs take the opening wallop each hourglass! Saves our precious keel from splintering into driftwood, doesn't it?	每沙漏头一记重击就让肋笼替咱们扛着吧！省得宝贝龙骨碎成浮木，不是吗？
-3359	DATA:VIGIL	1	Lucidity returns to those posted near it. Quite the soothing little trinket!	守在它近旁的人渐渐恢复了清醒。真是件令人宽慰的小玩意儿！
+3359	DATA:VIGIL	1	Lucidity returns to those posted near it. Quite the soothing little trinket!	守在它近旁的人渐渐恢复了清醒。真是件令人宽慰的小物件！
 3360	DATA:REACH	1	The hook can be cast a cell wider than the common tackle.	吊钩能比寻常索具多甩出一格的距离。
 3361	DATA:APPLAUSE	1	Oh, everyone loves a grand show! The wretches stationed nearby forget all about their pride.	呵，人人都爱看场大戏！派驻在旁边的苦命人顿时忘光了什么叫体面。
 3362	DATA:CHOIR	1	The manifold sings away the crew's fear of the furnace.	这具歧管唱着歌，驱散了水手们对炉膛的恐惧。
 3363	DATA:HUMBLE	1	Those beside it are humbled.	站在它旁边的人，个个变得谦卑顺从。
-3364	DATA:GRUDGE	1	Whispers and bitter feuds, you say? Station the sour bastards near this beauty, all that rebellious venom melts into fond camaraderie.	听说底舱里怨声载道、积怨成仇？把那群酸溜溜的混账派到这宝贝旁边来，所有反骨怨毒都会融化作深情厚谊。
+3364	DATA:GRUDGE	1	Whispers and bitter feuds, you say? Station the sour bastards near this beauty, all that rebellious venom melts into fond camaraderie.	听说底舱里怨声载道、积怨成仇？将那群酸溜溜的混账派到这宝贝旁边来，所有反骨怨毒都会融化作深情厚谊。
 3365	DATA:DRAW	1	Heat bleeds off the furnace into it.	炉膛的热量正源源不断渗进它体内。
 3366	DATA:LARDER	1	A miracle of portioning, eh? Stretch a measly ration of weevily biscuit to stuff a few extra gullets.	简直是分餐的奇迹，嗯？把区区一份生虫硬饼干硬生生拉长，多喂饱几张嘴。
-3367	DATA:RECKON	1	Bolt this beauty up, suddenly our eyes pierce a ring further into the gloom…	把这宝贝装上，咱们的视线顿时能多穿透一圈昏暗……
+3367	DATA:RECKON	1	Bolt this beauty up, suddenly our eyes pierce a ring further into the gloom…	装上这宝贝，咱们的视线顿时能多穿透一圈昏暗……
 3368	DATA:RIGGING	1	This gear makes a brace mend the lines double.	这套具装让加固作业修复索具的效率翻倍。
 3369	DATA:INFIRMARY	1	Plenty of room for our surgeon to lay out bone-saws and play.	地方宽敞得很，足够咱们的外科医生摊开骨锯尽情施展。
 3370	DATA:GALLEY	1	The slop-master can sling cauldrons here.	泔水总管能在这儿支起一口口大锅。
@@ -3572,7 +3572,7 @@ id	kind	count	en	zh
 3571	DATA:known	1	A narrow rocket projector with adjustable vent plates.	一具配着可调泄气板的窄身火箭投掷机。
 3572	DATA:name	1	Torsion Dart Engine	绞弦飞镖机
 3573	DATA:unknown	1	torsion dart engine	绞弦飞镖机
-3574	DATA:found	1	Bought from a lighthouse keeper who had converted the tower into a licensed gaming house.	向一位把灯塔改成持牌赌场的守塔人买下的。
+3574	DATA:found	1	Bought from a lighthouse keeper who had converted the tower into a licensed gaming house.	向一位将灯塔改成持牌赌场的守塔人买下的。
 3575	DATA:known	1	A torsion dart engine with a ratcheted traverse and bundled sinew springs.	一具配着棘轮横移机构与成束筋腱弹簧的绞弦飞镖机。
 3576	DATA:unknown	1	broad horizontal capstan	大横绞盘
 3577	DATA:unknown	1	tiered evaporation terrace	层叠蒸发台
@@ -3902,7 +3902,7 @@ id	kind	count	en	zh
 3901	DATA:cause	1	crew casualty	船员伤亡
 3902	DATA:name	1	Kindling Frame	引火架
 3903	DATA:name	1	Carrion Canvas	腐尸帆布
-3904	DATA:desc	1	They strung rotting kavvers on our sails to ward off the non-rotting flock, and by stars, does it stink! Wild birds wheel away in disgust, true, but schools of fish scatter to the horizon the moment our shadow touches water.	他们把腐烂的卡弗鸟挂上船帆，好驱赶那些还没烂掉的鸟群——诸星在上，那股臭味简直能把人熏晕！野鸟确实嫌恶地盘旋逃散了，可咱们的船影刚落进水里，鱼群便也惊惶逃奔至天际线外。
+3904	DATA:desc	1	They strung rotting kavvers on our sails to ward off the non-rotting flock, and by stars, does it stink! Wild birds wheel away in disgust, true, but schools of fish scatter to the horizon the moment our shadow touches water.	他们将腐烂的卡弗鸟挂上船帆，好驱赶那些还没烂掉的鸟群——诸星在上，那股臭味简直能熏晕活人！野鸟确实嫌恶地盘旋逃散了，可咱们的船影刚落进水里，鱼群便也惊惶逃奔至天际线外。
 3905	DATA:name	1	Drowned Bilge	沉水舱底
 3906	DATA:desc	1	Brackish filth sloshes the bottom compartments. Incoming water makes this bloated tub handle like a nightmare. Ah, the joys of succession.	半咸的污浊泥水在底舱里晃荡。涌入的海水让这艘臃肿的破船变得极难操控。呵，继承家业真是快活极了。
 3907	DATA:name	1	Heat-Capacity Exhaustion	热容枯竭
@@ -3937,7 +3937,7 @@ id	kind	count	en	zh
 3936	DATA:rule	1	Kavvers and nests multiply. Harm one bird or nest and the flock converges.	卡弗鸟与鸟巢成倍滋生。伤及任何一只鸟或巢穴，整群便会蜂拥扑来。
 3937	DATA:label	1	A sunken highway beneath the tide.	潮汐之下沉没的古道。
 3938	DATA:dawn	1	Morning, darling. Your scalp constantly sweats, which is not very charming.	早安，亲爱的。你的头皮一直在冒汗，实在算不上多迷人。
-3939	DATA:seen	1	Hoisted the thing from lightless nadir, oozing, dripping. The Captain yells for the fathom count of the tether, mind you! Then the maniac tattoos that accursed number.	那玩意儿从无光的深渊最低处被吊了上来，浑身滴着粘液。你敢信吗，船长竟大喊着问系索放了多少英寻！随后那疯子便把那串受诅咒的数字刺在了自己皮肉上。
+3939	DATA:seen	1	Hoisted the thing from lightless nadir, oozing, dripping. The Captain yells for the fathom count of the tether, mind you! Then the maniac tattoos that accursed number.	那东西从无光的深渊最低处被吊了上来，浑身滴着粘液。你敢信吗，船长竟大喊着问系索放了多少英寻！随后那疯子便将那串受诅咒的数字刺在了自己皮肉上。
 3940	DATA:label	1	Shadowed liquid that feasts on flame.	嗜火而饮的幽暗汁液。
 3941	DATA:dawn	1	Morning, darling. That naphtha taint seeped into your very pores, perhaps a lye soap in Dastgerd will scrub that out.	早安，亲爱的。那股石脑油的腥臭已渗进你每个毛孔，兴许回王城找块碱皂能洗得掉。
 3942	DATA:seen	1	Up comes the naphtha. And our dearest Captain? Lingers by the taffrail, drinking in the blaze until the last ember starves… Who knows what goes on in that skull?	石脑油泛了上来。至于咱们敬爱的船长？偏要赖在船尾栏杆旁，死死盯着那片烈焰，直到最后一粒火星熄灭……鬼晓得他那颗脑袋里在想些什么？
@@ -4066,8 +4066,8 @@ id	kind	count	en	zh
 4065	DATA:body	1	Hollowed fuel casks bob amongst the splintered ribs. You will find zero gold here, I'm afraid.	几只空木桶在碎裂的肋骨间起起伏伏。恐怕你在这里找不到半枚金币。
 4066	DATA:override	1	Hook (G) raises casks rather than ancient treasure. The view is also not quite pleasing.	下钩（G）多半只会捞起木桶，捞不到什么远古秘宝。水面上的景致也算不上赏心悦目。
 4067	DATA:title	1	SLAGGED ESCORTS	熔渣护卫
-4068	DATA:body	1	Somebody did a thoroughly ugly job on the old captain's fleet, flanked by melted escorts. The fire fused their powder rooms to the bulkheads.	有人把前任船长的舰队收拾得够呛，两旁尽是熔化的护卫舰。大火直接把火药库熔死在了舱壁上。
-4069	DATA:override	1	Cast a line over (G) if you feel lucky. Might fish out prime steel, might trip a charge and blow ourselves to kingdom come.	要是手气好，不妨甩条钩索（G）试试。兴许能钓起上等钢材，也兴许会引爆水雷，送咱们大伙儿一程。
+4068	DATA:body	1	Somebody did a thoroughly ugly job on the old captain's fleet, flanked by melted escorts. The fire fused their powder rooms to the bulkheads.	有人将前任船长的舰队收拾得够呛，两旁尽是熔化的护卫舰。大火直接将火药库熔死在了舱壁上。
+4069	DATA:override	1	Cast a line over (G) if you feel lucky. Might fish out prime steel, might trip a charge and blow ourselves to kingdom come.	要是手气好，不妨甩条钩索（G）试试。兴许能钓起上等钢材，也兴许会引爆水雷，送咱们众人一程。
 4070	DATA:title	1	CINDER INTERDICT	烬灰封港令
 4071	DATA:override	1	Bring scrap, or work the under-wharf before patrols box us in.	带够废料，或者趁巡逻队合围之前去码头底下接些私活。
 4072	DATA:title	1	WARRANTS LIFTED	禁令解除
@@ -4113,7 +4113,7 @@ id	kind	count	en	zh
 4112	DATA:name	1	LOCATED EXECUTION	处刑定位
 4113	DATA:desc	1	You fired at a single low-frequency shiver in dense fog. Then came the scream of tearing steel. You never knew whose hull you killed, and that did not stop you from hauling away the remains.	你朝浓雾里一处低频的颤动开了一炮。接着传来钢铁撕裂的尖啸。你始终不知道自己打沉的是谁的船体，而这并不妨碍什么。（后半句据原文大意）
 4114	DATA:name	1	CRÈME BRÛLÉE	法式烤布蕾
-4115	DATA:desc	1	You missed all living things, but roasted this sea-patch and yourself into a crisp skin. The heat was just right.	你谁也没打着，却把这片海和你自己烤出了一层脆皮。火候刚刚好。
+4115	DATA:desc	1	You missed all living things, but roasted this sea-patch and yourself into a crisp skin. The heat was just right.	你谁也没打着，却将这片海和你自己烤出了一层脆皮。火候刚刚好。
 4116	DATA:name	1	DEEP FUMIGATION	深度熏蒸
 4117	DATA:desc	1	You boiled dead mud on the winch with boiler exhaust, made lethal fog, and managed to choke your own people. In the next life, kindly hold your breath.	你用锅炉废气在绞车上煮死泥，造出致命的雾，还呛到了自己人。下辈子，请记得屏住呼吸。（后半句据原文大意）
 4118	DATA:name	1	MOTH TO THE FALSE FLAME	飞蛾扑假火
@@ -4123,13 +4123,13 @@ id	kind	count	en	zh
 4122	DATA:name	1	BOILING POINT DANCER	沸点舞者
 4123	DATA:desc	1	You held the needle at the edge of the bursting dial and listened to five hourglasses of pipe-screaming. You were torturing the soul of the machine.	你把指针顶在表盘爆裂的边缘，听了五个沙漏的管道尖啸。你是在折磨这台机器的灵魂。
 4124	DATA:name	1	MUD-LUNG SYMBIOSIS	泥肺共生
-4125	DATA:desc	1	Congratulations. You turned the ship into a gas chamber and managed to grow gills inside it. A disgusting tribute to mechanical improvement.	恭喜。你把船变成了一间毒气室，还在里面长出了鳃。这是对机械改良恶心至极的致敬。
+4125	DATA:desc	1	Congratulations. You turned the ship into a gas chamber and managed to grow gills inside it. A disgusting tribute to mechanical improvement.	恭喜。你已将整艘船变成了一座毒雾闷舱，还在里面长出了鳃。这是对机械改良恶心至极的致敬。
 4126	DATA:name	1	AS LONG AS THE HEART BEATS	心跳未止
 4127	DATA:desc	1	You are sailing a leaking bathtub wrapped in anti-rust paint.	你所乘的，不过是一只裹着防锈漆的漏浴缸。
 4128	DATA:name	1	UNDERTAKER'S BLINDSPOT	送葬者的盲点
 4129	DATA:desc	1	The shipwright stared at your keel in silence for ten full minutes and refused to believe this heap of copper scrap could still float.	船匠盯着你的龙骨，默然整整十分钟，死活不信这堆废铜还能浮在水上。
 4130	DATA:name	1	LONE AND LEVEL	唯余平沙
-4131	DATA:desc	1	A captain and a ghost. A ghost captain. Upsides: no one can question your orders, because everyone is dead. You've spent fifteen consecutive watches turning valves next to corpses, and you actually managed to park the ship at Dastgerd. Downsides: you are alone around this floating coffin.	一位船长，一个幽灵。一位幽灵船长。好处是无人能质疑你的命令，因为所有人都死了。你挨着尸体拧了十五个更次的阀门，居然真把船停进了王城。坏处是，这口漂着的棺材旁，只剩你一个人。
+4131	DATA:desc	1	A captain and a ghost. A ghost captain. Upsides: no one can question your orders, because everyone is dead. You've spent fifteen consecutive watches turning valves next to corpses, and you actually managed to park the ship at Dastgerd. Downsides: you are alone around this floating coffin.	一位船长，一个幽灵。一位幽灵船长。好处是无人能质疑你的命令，因为所有人都死了。你挨着尸体拧了十五个更次的阀门，居然真将船停进了王城。坏处是，这口漂着的棺材旁，只剩你一个人。
 4132	DATA:name	1	OVER MY DEAD BODY	除非我死
 4133	DATA:desc	1	Let bloodless fools prate how vengeance sickens a person's humors. They said it's dangerous for a captain to hold a grudge. Let go? Pursued you the mongrels down the latitudes, flayed the imposter with shrapnel. Blow them into the void, blow them all.	由着那些毫无血性的蠢货去唠叨吧，说什么复仇会败坏人的体液。他们说船长怀恨在心最是危险。放下仇恨？你追着那群杂种跨过一道又一道纬度，用弹片剥光了冒牌货的皮。轰进虚空吧，把他们统统轰成渣。
 4134	DATA:name	1	WARRANT EXPIRED	过期令状
@@ -4162,7 +4162,7 @@ id	kind	count	en	zh
 4161	DATA:name	1	MOONGAZED HUBRIS	望月傲慢
 4162	DATA:desc	1	My, my, Captain, I'm sure there were omens. You had to see what would happen, didn't you? *Someone* raised the loudest bait under the moons, and the resulting shriek tore the night in half. If you play roulette with giant birds, your crew provide bite-sized pieces. 	哎呀呀，船长，我敢说当时必有征兆。你非要看看会出什么事，不是吗？有人在月下放出了最响的饵，那声尖啸把夜撕成了两半。拿巨鸟赌轮盘，你的船员只配做一口一个的点心。
 4163	DATA:name	1	UNCORKED TOAST	拔塞祝酒
-4164	DATA:desc	1	Cheers to a cask of centuries-old fungal wine that can dissolve the hull! Within seconds, you made your crew cough up iridescent viscera all over the deck. Some captains provide citrus to stave off the scurvy. At this point, our Captain has truly made the intoxication their thing. You can do one more blast of pus, if you'd like to... 	干杯！敬这桶能把船壳融穿的百年真菌陈酿！短短几秒钟，你就让全船水手把虹彩内脏咳得满甲板都是。别的船长发柑橘防坏血病，咱们这位船长倒是真把醉死自己当成了招牌手艺。要是你还想再来一记脓液冲击，倒也随你……
+4164	DATA:desc	1	Cheers to a cask of centuries-old fungal wine that can dissolve the hull! Within seconds, you made your crew cough up iridescent viscera all over the deck. Some captains provide citrus to stave off the scurvy. At this point, our Captain has truly made the intoxication their thing. You can do one more blast of pus, if you'd like to... 	干杯！敬这桶能将船壳融穿的百年真菌陈酿！短短几秒钟，你就让全船水手将虹彩内脏咳得满甲板都是。别的船长发柑橘防坏血病，咱们这位船长倒是真将醉死自己当成了招牌手艺。要是你还想再来一记脓液冲击，倒也随你……
 4165	DATA:name	1	MEAT-GRINDING GEAR	绞肉齿轮
 4166	DATA:desc	1	You lose compression in a cylinder, you check the gasket. You lose a leg, you use it as a belt-chock. This is what they mean by leaving a piece of yourself on the job. Verdigris Sweat festered through their knee and most of their thigh. They limped to the deadlock on the yellow-leaking stump and worked the mooring line home as the limb slapped onto the deck, jammed the slipping flywheel, and fed the bilge scavengers satiable.	气缸漏气，你查垫圈。丢了一条腿，你拿它当皮带楔。这就是人们说的，把自己的一部分留在了活计上。铜绿汗烂穿了他的膝盖和大半条大腿，他拖着淌黄水的断腿，一瘸一拐走到绞盘前，把系泊索拉到底——那条断肢啪地落在甲板上，卡住了打滑的飞轮，也把舱底的清道夫喂了个饱。
 4167	DATA:name	1	SPARE LIMB ASHORE	余肢上岸
@@ -4178,7 +4178,7 @@ id	kind	count	en	zh
 4177	DATA:name	1	DO YOU HEAR ME	你听到了吗
 4178	DATA:desc	1	I will stand with you till the bitter end.	我会陪你站到苦涩的尽头。
 4179	DATA:name	1	ABYSSAL SHEPHERD	深渊牧人
-4180	DATA:desc	1	Painful human noise and minced viscera led that blind multi-thousand-ton tumor toward the bottomless trench under your direction! Well done, shepherd. Some say it's trying to consume everything in its path to fill a hole. You're trying to fill a hole too, Captain. Its hole is at the bottom of the ocean, and yours is behind your ribs. Beside that monstrosity, your greed acts as the truer cataclysm. Keep tossing the meat.	人类的惨叫与绞碎的内脏，在你的引领下，把那头数千吨的盲眼肿瘤引向了无底海沟。干得好，牧人。有人说，它吞噬沿途的一切，是为了填一个洞。船长，你也在填一个洞。它的洞在海底，你的洞在肋骨后面。在那个怪物旁边，你的贪婪才是真正的浩劫。继续扔肉吧。
+4180	DATA:desc	1	Painful human noise and minced viscera led that blind multi-thousand-ton tumor toward the bottomless trench under your direction! Well done, shepherd. Some say it's trying to consume everything in its path to fill a hole. You're trying to fill a hole too, Captain. Its hole is at the bottom of the ocean, and yours is behind your ribs. Beside that monstrosity, your greed acts as the truer cataclysm. Keep tossing the meat.	人类的惨叫与绞碎的内脏，在你的引领下，将那头数千吨的盲眼肿瘤引向了无底海沟。干得好，牧人。有人说，它吞噬沿途的一切，是为了填一个洞。船长，你也在填一个洞。它的洞在海底，你的洞在肋骨后面。在那个怪物旁边，你的贪婪才是真正的浩劫。继续扔肉吧。
 4181	DATA:name	1	IMPREGNATED RUIN	怀孕废墟
 4182	DATA:desc	1	Others sailed for their lives, but you drove the boiling Mud-Boiler into the abomination's orifice, forcing your hull deep in its bowels and lighting the powder there. Rotten flesh fused with bronze in a geyser, hardening into a deformed premature tomb for this dead sea. Later hands will enjoy standing on your skull to dredge the inheritance.	别人都在逃命，你却把沸腾的泥浆锅炉号开进了那怪物的孔窍，船体深深挤进它的肠腹，在那里点着了火药。腐肉与青铜在喷泉里熔成一体，凝成一座畸形而早产的坟，葬下这片死海。后来的水手会乐意踩着你的头骨，打捞这份遗产。
 4183	DATA:name	1	ALL THE WAY DOWN	一路到底
@@ -4571,7 +4571,7 @@ id	kind	count	en	zh
 4570	CODE	58	TURN	转向
 4571	DATA:text	1	Asked the quartermaster for a bedtime story on cycle [STORY]. Received a slap. Asked again the next morning. Received a story about a white whale.	第 [STORY] 轮时向军需官讨睡前故事，挨了一巴掌。次日清晨又问，这回听到了一个关于白鲸的故事。
 4572	DATA:text	1	Collected the extracted fingernail in a glass vial.	将拔下的指甲仔细收进玻璃小瓶里。
-4573	DATA:text	1	Offered to inspect everyone's teeth on cycle [TEETH]. The crew suddenly stopped reporting illnesses.	第 [TEETH] 轮主动提出替大伙儿检查牙齿，全船水手瞬间都不再报病了。
+4573	DATA:text	1	Offered to inspect everyone's teeth on cycle [TEETH]. The crew suddenly stopped reporting illnesses.	第 [TEETH] 轮主动提出替众人检查牙齿，全船水手瞬间都不再报病了。
 4574	DATA:text	1	Sits in the dark humming nursery rhymes. Waits eagerly for the next casualty.	坐在暗处哼着童谣，热切盼着下一名伤员出现。
 4575	DATA:text	1	Spent [CALC_TURNS] cycles with tables in a notebook.	花了 [CALC_TURNS] 轮时间对着笔记本里的算表埋头演算。
 4576	DATA:text	2	Repaired condenser without being asked on cycle [REPAIR].	第 [REPAIR] 轮没人吩咐便自觉修好了凝汽器。
@@ -4652,7 +4652,7 @@ id	kind	count	en	zh
 4651	DATA:text	1	HARBORS TERMINAL CONTRABAND	暗藏致命违禁品
 4652	DATA:text	1	RADIATES UTTER CONTEMPT FOR YOUR AUTHORITY	浑身上下散发着对你的权威彻头彻尾的蔑视
 4653	DATA:text	1	TERRIFIED BEYOND THE CAPACITY FOR RATIONAL THOUGHT	惊惧交加，早已丧失理性思考之力
-4654	DATA:text	1	FANTASIZES ABOUT FEEDING YOUR THYROID TO THE BIRDS	整日幻想把你的甲状腺剁碎喂鸟
+4654	DATA:text	1	FANTASIZES ABOUT FEEDING YOUR THYROID TO THE BIRDS	整日幻想将你的甲状腺剁碎喂鸟
 4655	DATA:text	1	PERFORMS OBEDIENCE WHILE HIDING A SHIV IN THEIR RECTUM	表面顺从乖巧，暗地里将小刀藏在直肠里
 4656	DATA:text	1	PARALYZED BY THE MERE SOUND OF YOUR HEELS	光听见你的鞋跟声便浑身僵直
 4657	DATA:text	1	WORSHIPS INDIFFERENCE AS A VIRTUE	将冷漠奉为至高美德
@@ -4688,7 +4688,7 @@ id	kind	count	en	zh
 4687	DATA:text	1	PLOTTING TO MATE WITH DROWNED SAINT FIGURINE TO SPAWN A NEW BREED OF BASTARDS	密谋与溺亡圣徒小雕像交配，以繁育出一窝新杂种
 4688	DATA:text	1	CONVINCED YOU ARE A SENTIENT CORDYCEPS MASQUERADING AS A COMMANDER	坚信你不过是一株伪装成指挥官的智能冬虫夏草
 4689	DATA:text	1	SPROUTING EXTRA GLANDS TO SECRETE NEUROTOXIN IN YOUR DIRECTION	正长出额外的腺体，准备朝你所在的方向分泌神经毒素
-4690	DATA:text	1	REWIRING THEIR CORTEX TO FILTER THE SOUND OF YOUR VOICE INTO WHITE NOISE	正在重接大脑皮层，好把你的嗓音过滤成白噪音
+4690	DATA:text	1	REWIRING THEIR CORTEX TO FILTER THE SOUND OF YOUR VOICE INTO WHITE NOISE	正在重接神经，好将你的嗓音滤成无意义的杂响
 4691	DATA:text	1	WOULD LOVE TO PEEL YOUR TATTOOS AND WEAR THEM AS A SUNDAY CRAVAT	巴不得剥下你的刺青，拿来当礼拜天的领巾系
 4692	DATA:text	1	HARBORS A CASE OF SARTORIAL ENVY REGARDING YOUR UNIFORM	对你的制服款式怀着深深的衣着嫉妒
 4693	DATA:text	1	AROUSED BY THE PROSPECT OF YOU CONTRACTING GANGRENE	一想到你可能染上坏疽便兴奋不已
@@ -4722,7 +4722,7 @@ id	kind	count	en	zh
 4721	DATA:text	1	TRANSLATES YOUR COMMANDS INTO AN OBSCENE DIALECT OF EXTINCT MOLLUSK	正将你的每一道指令译成某种已灭绝软体动物的下流方言
 4722	DATA:text	1	MAINTAINS MOLTED SCABS DEDICATED TO THE IMPENDING COLLAPSE OF LINEAR TIME	留着蜕下的疮痂，专程献给即将崩溃的线性时间
 4723	DATA:text	1	WOULD SWALLOW A MUSKET BALL TO SAVE YOUR LIFE EXCLUSIVELY TO HAUNT YOUR CONSCIENCE	宁可替你吞下一颗滑膛枪弹丸，纯粹为了永世纠缠你的良心
-4724	DATA:text	1	TREATS YOUR CRUELTY AS A RARE NARCOTIC	把你的残酷当作一种稀世麻醉药来享用
+4724	DATA:text	1	TREATS YOUR CRUELTY AS A RARE NARCOTIC	将你的残酷当作一种稀世麻醉药来享用
 4725	DATA:text	1	BEGS THE SAINTS TO MELT YOUR SPINE	祈求诸圣将你的脊梁骨熔成一滩
 4726	DATA:text	1	CRAVES A CAREFREE WALTZ	满心渴望跳一曲无忧无虑的华尔兹
 4727	DATA:text	1	CONVINCED YOUR ESOPHAGUS HIDES A LITHIUM PEARL AND PLANS TO DIG FOR IT	深信你食道里藏着一颗锂珍珠，正盘算着掏出来
@@ -4730,7 +4730,7 @@ id	kind	count	en	zh
 4729	DATA:text	1	MAINTAINS A CHEERFUL DEMEANOR WHILE INVENTORYING YOUR ORGANS BY COLOR	脸上挂着爽朗笑容，心里按颜色给你的器官造册归档
 4730	DATA:text	1	VIBRATES WITH APOCALYPTIC TERROR WHENEVER YOU CLEAR YOUR THROAT	每当你清一清嗓子，便吓得如同末日降临般浑身颤栗
 4731	DATA:text	1	SINGING A MERRY SHANTY	正快活地唱着水手号子
-4732	DATA:text	1	WOULD LOVE TO SERVE YOUR OPTIC NERVE AS NOODLES TO SCAVENGERS	巴不得把你的视神经当成面条端给拾荒者吃
+4732	DATA:text	1	WOULD LOVE TO SERVE YOUR OPTIC NERVE AS NOODLES TO SCAVENGERS	巴不得将你的视神经当成面条端给拾荒者吃
 4733	DATA:text	1	FURIOUS THAT NOBODY ABOARD APPRECIATES THE EROTIC TRAJECTORY OF DEFENSIVE ARTILLERY	恼火全船上下竟无一人懂得欣赏防御火炮那性感迷人的弹道
 4734	DATA:text	1	FINDS YOUR BRUTALITY DELIGHTFUL	觉得你的残暴行径煞是有趣
 4735	DATA:text	1	BELIEVES THE VESSEL IS SAILING INTO THE MOUTH OF A STARVING LUNAR WORM	深信这艘船正驶入一条饥饿月虫的大嘴里
@@ -4773,7 +4773,7 @@ id	kind	count	en	zh
 4772	DATA:text	1	PREPARES A DAILY MENTAL CATALOG OF YOUR SINS TO RECITE DURING MASTURBATION	每日在心里编撰一份你的罪行目录，专留着手淫时诵读
 4773	DATA:text	1	WAITING FOR THE SYMBIOSIS IN THEIR BLOOD TO TEACH THEM HOW TO MUTINY	静候血液里的共生体教会自己如何发动兵变
 4774	DATA:text	1	VIEWS THE CREW AS UNDERCOOKED MEAT PIES AWAITING A VERY VERY LARGE OVEN	将全船水手看作还没烤熟的肉馅饼，只等一座超级巨大的烤炉
-4775	DATA:text	1	HOPES YOU STUMBLE ON A STAIRCASE AND RIP OFF YOUR TONGUE SO THEY CAN GET SOME QUIET	盼着你在楼梯上绊一跤咬断舌头，好叫大伙儿耳根清净些
+4775	DATA:text	1	HOPES YOU STUMBLE ON A STAIRCASE AND RIP OFF YOUR TONGUE SO THEY CAN GET SOME QUIET	盼着你在楼梯上绊一跤咬断舌头，好叫众人耳根清净些
 4776	DATA:text	1	SUFFERS FROM THE DELUSION THAT YOU ARE THEIR DEAD FOE WEARING A STOLEN FACE	深陷妄想之中，认定你正是他那位戴着偷来面皮的死敌
 4777	DATA:text	1	SAVING A DROP OF CHROME POLISH TO ANOINT YOUR FOREHEAD BEFORE THEY MURDER YOU	留着一滴镀铬抛光膏，打算动手杀你前先替你行额头涂油礼
 4778	DATA:text	1	FEELS A PROFOUND KINSHIP WITH THE RATS BREEDING IN MEAL BARRELS. YOU’VE GOT NO PART OF THIS	与面粉桶里繁衍的老鼠生出了深厚手足情，这里头可没你的份
@@ -4785,12 +4785,12 @@ id	kind	count	en	zh
 4784	DATA:text	1	CONSTANTLY MEASURING YOUR NECK TO SEE IF IT WILL BREAK UNDER TWO THUMBS	不停比划你的脖颈，盘算两根大拇指能不能掐断它
 4785	DATA:text	1	CULTIVATING A SECRET RELIGION WHERE YOU ARE THE SACRIFICIAL PIG AND THEY ARE THE BUTCHER	暗中创立了一门密教，教义里你是待宰献祭的猪猡，而他是屠夫
 4786	DATA:text	1	SECRETLY HOPES YOU WILL ADOPT THEM AND BUY THEM A VELVET CLOAK. WILL DENY THIS UNDER TORTURE	暗自盼着你能收养自己并买一件天鹅绒斗篷，就算上了刑架也死不承认
-4787	DATA:text	1	WOULD LOVE TO REPLACE YOUR TOOTHPASTE WITH GROUND GLASS	巴不得把你的牙膏换成碎玻璃粉
+4787	DATA:text	1	WOULD LOVE TO REPLACE YOUR TOOTHPASTE WITH GROUND GLASS	巴不得将你的洁牙粉换成碎玻璃渣
 4788	DATA:text	1	EXPECTING A GLOWING ORB TO DESCEND FROM THE SKY AND VAPORIZE EVERYONE ON BOARD. BORED WITH THE WAIT	等着天降一颗发光球体将船上所有人化作蒸汽，等得都有些不耐烦了
 4789	DATA:text	1	PRAYS TO A CINDER-BLOCK EVERY NIGHT FOR YOUR TEETH TO FALL OUT ONE BY ONE	每晚对着一块煤渣砖祈祷，盼着你的牙齿一颗接一颗掉光
 4790	DATA:text	1	BELIEVES THEMSELVES TO BE A SLEEPER AGENT	深信自己是一名潜伏特工
 4791	DATA:text	1	CONVINCED YOU COMMUNICATE THROUGH THE TINY TWITCHES OF YOUR EYEBROWS	认定你是靠眉毛微不可察的抽动来向他发号施令
-4792	DATA:text	1	YEARNS TO SWALLOW YOUR MONOCLE AND KEEP A PIECE OF YOUR VISION IN THEIR STOMACH	渴望生吞你的单片眼镜，好把你的一缕视线留在自己胃里
+4792	DATA:text	1	YEARNS TO SWALLOW YOUR MONOCLE AND KEEP A PIECE OF YOUR VISION IN THEIR STOMACH	渴望生吞你的单片眼镜，好将你的一缕视线留在自己胃里
 4793	DATA:text	1	REQUIRES THE SCENT OF YOUR UNWASHED COLLAR TO ACHIEVE RAPID EYE MOVEMENT	非得闻着你那没洗过的衣领味儿才能进入快速眼动睡眠
 4794	DATA:text	1	DEBATING WHETHER TO EMBRACE YOUR KNEES OR PUNCTURE YOUR FEMUR	正在权衡究竟该抱住你的膝盖，还是捅穿你的股骨
 4795	DATA:text	1	CONVINCED YOUR SPINAL FLUID CURES MELANCHOLY	坚信你的脊髓液能治愈忧郁症
@@ -4894,7 +4894,7 @@ id	kind	count	en	zh
 4893	DATA:FOUND	1	Border stations once bought these by the cartload. Coarse brown wool, a broad white stripe down the middle, little else to boast about. They are extremely difficult to wear out.	边境驿站当年曾一车一车地采购这种毯子。粗硬褐羊毛，正中一道宽阔白条纹，除此之外再无值得夸耀之处。它唯一的本事，就是极难磨破。
 4894	DATA:KNOWN	1	Borrowing the blanket costs money. Returning it costs money. Washing costs money. Excessive stains cost money, while suspicious cleanliness may cost money as well because the staff must determine whether somebody secretly swapped it for another.	借用毯子要钱。归还要钱。清洗要钱。污渍太重得罚钱，可要是干净得蹊跷，照样得交钱——因为工作人员必须查明是不是有人偷偷掉包换了另一条。
 4895	DATA:HISTORY	1	Some travelers reached the third charge, rolled up the blanket, and walked away. Several stations eventually discovered that pursuing an stolen blanket cost more than the blanket itself. The box for lost blankets gradually ceased attracting much attention. As a result, these things can be found all along the north-south roads.\n\nRepeated washing turns the white stripe grey, after which the thing becomes difficult to distinguish from any battered brown blanket. Large numbers of travelers eventually chose to take theirs along. Somehow, more Desiderion Toll Blankets now circulate than the stations originally purchased.	有些旅人付到第三笔费用时，干脆卷起毯子扬长而去。几座驿站后来算过账，追讨一条失窃毛毯的花销，比毯子本身还要高昂。失物招领箱渐渐也就没人多看一眼了。于是乎，南北大路沿线随处都能见着这种毯子。\n\n洗得次数多了，白条纹便会发灰，打那以后，它与任何一条破旧的褐毛毯几乎再无分别。大批旅人最终都顺手将自己的那条带上了路。也不知怎么的，如今世面上流通的德西德里翁通行毯，竟比当年各驿站采购的总数还要多。
-4896	DATA:SHIPBOARD	1	Whenever somebody produces one, somebody else asks, “Does this cost money too?”	每当有人掏出这么一条，旁人总会凑过来问上一句：“这玩意儿也花钱买的？”
+4896	DATA:SHIPBOARD	1	Whenever somebody produces one, somebody else asks, “Does this cost money too?”	每当有人掏出这么一条，旁人总会凑过来问上一句：“这东西也花钱买的？”
 4897	DATA:KNOWN	1	People who enjoy that weight find it reassuring. People who hate it describe the experience as sleeping beneath a hoard. In winter, residents of Septimontium drape them over their shoulders outdoors, and a busy street can resemble a procession of moving curtains. Mantas also appear over headboards, chests, benches against the wall, and window seats. Pack them away for summer and the room can abruptly look bare.	偏爱这股沉重分量的人会觉得格外踏实；讨厌它的人，则形容那滋味如同睡在一堆囤积的杂物底下。入冬之后，七丘城的居民出门常将它披在肩头，熙攘街市望去活像一队移动的帘幕。披毯也会搭在床头板、衣箱、靠墙长凳与窗座上。一到夏天收进箱笼，屋子顿时显得空荡荡的。
 4898	DATA:HISTORY	1	Old examples acquire very personal wear. Shoulder areas turn smooth, lower edges pick up mud, and a favored corner may become far softer than the rest because owner after owner rubbed a face against it. Given an unfamiliar Septimontium Manta, some people immediately begin searching for the softest corner.	上了年头的旧毯总会磨出极具个人印记的磨损。肩头位置磨得光滑，下摆沾满泥点，而某一只偏爱的毯角往往比别处柔软得多，只因一任又一任主人曾拿脸颊贴着它摩挲。拿到一条陌生的七丘披毯时，有些人头一件事便是伸手去摸哪只角最软。
 4899	DATA:SHIPBOARD	1	The heavy pressure appeals strongly to some troubled sleepers. Others wake during the night, swear at the weight, and kick it onto the floor.	沉甸甸的压迫感正合某些睡不安稳之人的心意。另一些人却会在半夜惊醒，咒骂着这股分量，一脚将它踹下地板。
@@ -5214,7 +5214,7 @@ id	kind	count	en	zh
 5213	PROLOGUE	1	"Astrolabe maker."	制造星盘的。
 5214	PROLOGUE	1	"Previous maritime experience?"	过往航海之历练？
 5215	PROLOGUE	1	"None."	无。
-5216	PROLOGUE	1	"Splendid.	甚好。请即刻在这张犊皮纸上落墨。
+5216	PROLOGUE	1	"Splendid.	“甚好。
 5218	PROLOGUE	1	Ha...	哈……
 5219	PROLOGUE	1	I wondered how long pride would make you hover over the page.	我倒想看看，傲慢能让你在这页纸上空徘徊多久。
 5220	PROLOGUE	1	Compose your hand, please.	请定好你的手。
@@ -5240,7 +5240,7 @@ id	kind	count	en	zh
 5240	UI	1	Left Guns	左舷开炮
 5241	UI	1	Hook/Haul	下钩／起吊
 5242	UI	1	Right Guns	右舷开炮
-5243	UI	1	Send Crew	派遣船员
+5243	UI	2	Send Crew	派遣船员
 5244	UI	1	Improvise Restraint	临时固定
 5245	UI	1	Cut Line	割断缆绳
 5246	UI	1	Throw Bait	投放诱饵
@@ -6769,6 +6769,213 @@ id	kind	count	en	zh
 6769	UI	1	OPEN-WATER WORK UNDERWAY	正在进行水上作业
 6770	UI	1	FINISH FROM HELM // HARBOR WORK LOCKED	请从舵位完成作业 // 港口作业暂不可用
 6771	UI	1	open water	开放水域
-6772	UI	1	Find a fresh	找到一处新的
-6773	UI	1	wreck and press	沉船残骸后按
-5217	PROLOGUE	1	Spill upon the vellum right here."	
+6772	UI	1	Find a fresh	在新的
+6773	UI	1	wreck and press	沉船旁按
+5217	PROLOGUE	1	Spill upon the vellum right here."	请即刻在这张犊皮纸上落墨。”
+6774	UI	1	Rations:	口粮：
+6775	UI	1	Facing	朝向
+6776	UI	1	oil-fog	油雾
+6777	UI	1	A crash mark scars the slate for as long as you stare.	只要你还盯着石板，撞痕就不会消失。
+6778	UI	1	scrap demanded by	废料，缴纳期限：
+6779	UI	1	Take Captive	收押俘虏
+6780	UI	1	out of action	已瘫痪
+6781	UI	1	FUEL TANK FULL	燃料箱已满
+6782	DISPLAY:winch	1	SLOW FOR WINCH	减速以使用绞盘
+6783	DISPLAY:winch	1	WINCH CREW UNAVAILABLE	没有可操作绞盘的船员
+6784	DISPLAY:winch	1	HOISTING	正在起吊
+6785	UI	1	On the workbench	工作台上
+6786	UI	1	Continue repair	继续修理
+6787	UI	1	Continue excision	继续切除
+6788	UI	1	TAB // CARGO	TAB // 货舱
+6789	UI	1	PGUP/DN // BED	PGUP/DN // 安装座
+6790	UI	1	Integrity	完整度
+6791	UI	1	to the bridge	前往舰桥
+6792	UI	1	CLOSE SCATTER	近距霰弹
+6793	UI	1	HANDS RUNNING	船员正在赶来
+6794	UI	1	LOADED	已装填
+6795	UI	1	DISABLED	已停用
+6796	UI	1	GROUP FIRED	炮组已开火
+6797	UI	1	Pull to unfold voyage details	下拉展开航程详情
+6798	UI	1	HELM	掌舵
+6799	UI	1	WATCH	值更
+6800	UI	1	helm	操舵
+6801	UI	1	port	左舷
+6802	UI	1	starboard	右舷
+6803	UI	1	hook / haul	挂钩 / 拖拽
+6804	UI	1	send crew	派出船员
+6805	UI	1	cut line	切断缆绳
+6806	UI	1	brace	稳住船身
+6807	UI	1	vent	排汽
+6808	UI	1	bait	投放诱饵
+6809	UI	1	decoy	投放诱饵浮标
+6810	UI	1	strike glass	敲仪表
+6811	UI	1	cast cargo	抛弃货物
+6812	UI	1	tether	系缆
+6813	UI	1	flare	发射信号弹
+6814	UI	1	contact glass	接触镜
+6815	UI	1	frame table	船体检修台
+6816	UI	1	deeds	功绩
+6817	UI	2	ABLAHSHIKAR MANUAL FEED	阿布拉之猎航行手册
+6818	DISPLAY:fort	1	asleep	沉寂
+6819	DISPLAY:fort	1	watching	警戒
+6820	DISPLAY:fort	1	loaded	已装填
+6821	DISPLAY:heading	1	N	北
+6822	DISPLAY:heading	1	E	东
+6823	DISPLAY:heading	1	S	南
+6824	DISPLAY:heading	1	W	西
+6825	UI	1	Sealed Grape shot +12 / scrap 1 / 1 hourglass	密封霰弹 +12 / 废料 1 / 1 沙漏
+6826	UI	1	Instruments:	仪表：
+6827	UI	1	firing-vane	发火风向标
+6828	UI	1	water 	进水：
+6829	UI	1	senses fled	感官尽失
+6830	UI	1	tongue tied	缄口
+6831	UI	4	reckoning lost	读数失准
+6832	UI	2	speechless	无读数
+6833	UI	1	unknown	不明
+6834	UI	1	stain 	血迹：
+6835	UI	1	three echoes keeping distance	三道回声保持着距离
+6836	DISPLAY:log	1	Engine starving.	轮机供油不足。
+6837	DISPLAY:log	1	Engine starving. Hull -{{1}}, Boiler -{{2}}.	轮机供油不足。船体 −{{1}}，锅炉 −{{2}}。
+6838	UI	1	stripped	已打捞残骸
+6839	UI	1	PULSE	航速
+6840	UI	1	VEIN	燃油
+6841	DISPLAY:calendar	1	{{2}} of {{1}}, {{3}} Glass	第 {{1}} 月 {{2}} 日 · 第 {{3}} 沙漏
+6842	DISPLAY:calendar	1	{{2}} of {{1}}	第 {{1}} 月 {{2}} 日
+6843	UI	1	FATAL CASCADE	临终抉择
+6844	UI	1	TYPE SCUTTLE - open the valves. Let the ocean have her.	输入 SCUTTLE · 打开阀门，凿沉本舰。
+6845	UI	1	TYPE FIRE -  toss a spark into the powder stores.	输入 FIRE · 点燃火药库。
+6846	UI	1	TYPE SAVE - nail someone inside a barrel.	输入 SAVE · 将一名船员封进木桶。
+6847	UI	1	TYPE BURN - deny them our history.	输入 BURN · 焚毁航行记录。
+6848	UI	1	TYPE OFFER - pay in meat. Yours.	输入 OFFER · 献上你自己的血肉。
+6849	UI	1	[LOCKED: SHOT TRAY EMPTY]	[已锁定：弹药用尽]
+6850	UI	1	[LOCKED: SWARM EMPTY]	[已锁定：船员全数失散]
+6851	UI	1	[LOCKED: INK DISSOLVED]	[已锁定：墨迹已散]
+6852	UI	1	TYPE FIRE	输入 FIRE
+6853	UI	1	TYPE SAVE	输入 SAVE
+6854	UI	1	TYPE BURN	输入 BURN
+6855	UI	1	Speak your final piece, skipper, and make it legible. We haven't got all day.	船长，请清楚地输入最后一道命令。时间所剩无几。
+6856	UI	1	CAUSE // 	死因 // 
+6857	UI	1	EXEC	执行中
+6858	UI	1	Wrecked, lost to Saints and the cosmos.	本舰沉没，归于诸圣与星海。
+6859	UI	1	BERTH TEMPER 	泊位局势 
+6860	UI	1	BARTER FOR FOREIGN TEXTILES / SCRAP 3 / 2 HOURGLASSES	换取异域织物 / 废料 3 / 2 沙漏
+6861	UI	1	Red inheritance: 	赤色遗产：
+6862	UI	1	 value · rot 	 价值 · 腐朽 
+6863	UI	1	Unfold cargo ▴	展开货舱 ▴
+6864	UI	1	Stow cargo ▾	收起货舱 ▾
+6865	UI	1	PERSONNEL	船员
+6866	UI	1	PERSONNEL // DOSSIER	船员档案
+6867	UI	1	PERSONNEL // APPENDIX	船员附录
+6868	UI	1	CARGO	货舱
+6869	UI	1	ZONE	岗位
+6870	UI	1	Q and E unleash the broadsides from the navigation chart. Your best odds are ghosting past the patrols and gutting them from afar. When a contact blunders into our perimeter, hit F to step onto the bridge for a point-blank brawl. Do yourself a favor, never let a fight get that intimate. Strike from the shadows or do not exist at all.	在航图上按 Q 或 E，分别用左舷炮或右舷炮开火。尽量绕开巡逻艇，从远处打击。目标闯进近处时，按 F 登上舰桥，近距离交战。能先在暗处开火，就别让敌人逼到跟前。
+6871	DISPLAY:screen	1	AT DEATH'S DOOR.	命悬一线。
+6872	DISPLAY:screen	1	WRIT REFUSED, LETTERS ONLY.	命令无效。请使用字母。
+6873	DISPLAY:screen	1	Nonsense. Stop mashing the keys and type a real command, skipper.	命令无效，船长。请输入界面列出的命令。
+6874	DISPLAY:screen	1	Click, click. Nothing nothing to set ablaze.	弹药用尽，无物可引燃。
+6875	DISPLAY:screen	1	Who exactly are you trying to rescue? They are all gone, my friend.	船员已经全数失散，无人可救。
+6876	DISPLAY:screen	1	Manifests are pulp. Nothing left to burn.	名册已泡成纸浆，无物可烧。
+6877	DISPLAY:screen	1	We ran out of that miracle yesterday. Try something else.	此命令已无法执行。请选别的命令。
+6878	DISPLAY:screen	1	FLOOD COCKS WRENCHED OPEN.	进水阀已打开。
+6879	DISPLAY:screen	1	THE SINKING CANNOT BE UNDONE.	沉势已不可挽回。
+6880	DISPLAY:screen	1	ABLAHSHIKAR DRINKS THE BLACK TIDE.	黑潮吞没了阿布拉之猎。
+6881	DISPLAY:screen	1	Yanked some poor sod from the bunks. CREW -1.	一名船员被拖离铺位。船员 −1。
+6882	DISPLAY:screen	1	Tossed the sealed cask overboard. Hope the bastard brought a candle.	封好的木桶已被抛入海中。愿他带了蜡烛。
+6883	DISPLAY:screen	1	AND SHE IS DONE FOR.	本舰就此沉没。
+6884	DISPLAY:screen	1	Scraped the last artillery shells out of the hoist. SHOT -2.	提弹机里最后的炮弹已取出。弹药 −2。
+6885	DISPLAY:screen	1	ABLAHSHIKAR DETONATES.	阿布拉之猎在爆炸中解体。
+6886	DISPLAY:screen	1	Funny how contemplative those local thugs get when staring down our broadsides.	当地那帮暴徒望着我们的舷炮，突然都沉默了。
+6887	DISPLAY:screen	1	TWIN MOONS TURNED A BRAND NEW PAGE.	双月翻开了崭新的一页。
+6888	DISPLAY:screen	1	WE KILL THE FLAME.	火光熄灭。
+6889	DISPLAY:screen	1	ABLAHSHIKAR FADES OFF THE OFFICIAL CHARTS.	阿布拉之猎从官方航图上消失了。
+6890	DISPLAY:screen	1	mangled red-writ scuttle	临终指令误输，自沉
+6891	DISPLAY:screen	1	flood-cock scuttle	打开进水阀自沉
+6892	DISPLAY:screen	1	barrel castoff and hull parting	抛下救生桶后船体解体
+6893	DISPLAY:screen	1	powder-room fire ignition	火药库起火
+6894	DISPLAY:screen	1	guided impact	制导撞击
+6895	DISPLAY:screen	1	gunfire	炮击
+6896	DISPLAY:screen	1	collision	碰撞
+6897	DISPLAY:screen	1	unknown	不明
+6898	DISPLAY:screen	1	CREW	船员
+6899	DISPLAY:screen	1	CAPTIVE	囚徒
+6900	DISPLAY:screen	1	DETAINED	关押
+6901	DISPLAY:screen	1	CONTAINED	已收容
+6902	DISPLAY:screen	1	FORE DECK	前甲板
+6903	DISPLAY:screen	1	LOWER HOLD	下层货舱
+6904	DISPLAY:screen	1	Fourth Free patrol	第四自由佣兵团巡逻艇
+6905	DISPLAY:screen	1	THE ABLAHSHIKAR	阿布拉之猎
+6906	DISPLAY:screen	1	THE FOLLY	蠢念号
+6907	DISPLAY:screen	1	Vault is full of cobwebs. Need {{1}} iron to rebuild her.	库存空空如也。加固船身需要 {{1}} 份废料。
+6908	DISPLAY:screen	1	Thermals are blank.	热量计失灵。
+6909	DISPLAY:screen	1	Fish	鱼群
+6910	MANUAL	1	Pay attention while you grip that wheel, as you are the beating heart of the Century Pact now. I highly recommend committing these procedures to memory; all of it comprises the Ablahshikar, and she is a fickle mistress.	
+6911	MANUAL	1	Shall we cover the bare essentials? Muscling the ship's wheel-chain requires W, A, S, and D. When diplomacy fails us, Q unleashes the port artillery, whereas E grants the starboard battery permission to speak. Launch the hook with G! Then heave it back the moment it grabs a prize. Ordering a disposable brave soul over the rail for a salvage dive is done with V. Mind you, if that tether ever shudders with a hazard pulse... well, press C to sever the cord instantly. We cannot afford sentiment when the abyss stares back.\n\nDo shore up our failing bulkheads with B, lest we conclude our grand campaign in a spectacular fireball. Need to let out the boiling steam? T does that, but only after you recover the Heretic Mud Boiler. Fancy a bit of hunting? O tosses meat for the abyss. Alternatively, you might ignite a false-flare decoy near the colon-waters by hitting Y. You can give the pressure dial a solid strike with I, or tie off our mooring lines using H. If the gloom starts playing tricks on your mind, L launches an illumination flare soaring into the vault. Overburdened? J dumps your precious cargo over the rail.\n\nFor maintenance, R summons refit schematics. If you ever doubt your ownership, Z presents the vessel's deed plate for a thorough inspection. And Space... Space lets the moments slip forward. Do try to make them count.	
+6912	MANUAL	1	PLATE TORN FROM BULKHEAD	
+6913	MANUAL	1	Ablahshikar throat trial	
+6914	MANUAL	1	Ah, the shattered lamp plate. You can strike a pristine glass all day and get absolutely zero readings. Put two imbeciles on deck with a fouled gauge? Equivalently useless. With two or three men, you will fail to obtain a number thirty-five times out of a hundred. Bring me four or more breathing souls if you expect to comprehend those dials!	
+6915	MANUAL	1	Strike a good glass, no reading moves. With two or three the blow fails thirty-five times in a hundred. With four or more the figures are readable again.	
+6916	MANUAL	1	A slight correction regarding the Mud-Boiler. Yes, it occupies the hold as cargo. However! Weld the wretched thing into the chassis, and it propels the ship without burning any fuel. It radiates hellfire, though oddly, if we sail beneath an Adiabatic heaven or the Sun-Brazed, the temperature gauges show zero. It occasionally consumes a crewman. Not often! And never the final sailor on board, which is a mercy, I suppose.	
+6917	MANUAL	1	She will routinely ignore your steering. Why? Oh, she will invent a dozen reasons, often simultaneously. Fever-heat, flooded bilges, starved rigging, warped cables, the bastion-plate, or a deck overflowing with scrap. If the slide is active, both waiting and the mallet bypass the issue entirely. Issue any other order? The command vanishes into the slide...	
+6918	MANUAL	1	Your guns fuse shut if you cook them past ninety-four degrees! I do not care if your magazines are full to the brim. Melted barrels refuse to fire, period.	
+6919	MANUAL	1	Let us talk casualty odds. Thirty-two out of a hundred for the boiler! Fixing the keel claims twenty-eight. Twenty-two up in the rigging, and sixteen for either gun battery. Do not even attempt to operate with fewer than two souls aboard. Dip below four hands? The sails bear the suffering.	
+6920	MANUAL	1	Look at this pathetic logbook note, last round in the lockers. The captain fired the port gun. The lockers gaped at us the rest of the way to Dastgerd.	
+6921	MANUAL	1	Aiming into an oil-fog's guesswork... Spark a fuse in that smog and you risk igniting the surrounding fumes. Sound travels strangely under the Discordia weather, echoing for leagues. A captain running noisy in those conditions will draw predator almost immediately.	
+6922	MANUAL	1	A jammed cannon will not fire at all. Letting the crew tinker with it during regular shifts takes ages, while waiting idle at port offers zero benefit. You'd toss a pair of crew and some scrap at the problem. Remember, even a pristine artillery piece can jam in the heat of battle! Fixing it by hand is your only option.	
+6923	MANUAL	1	Splice together five array shards, then you can wake up those ancient sea-forts, though someone scraped the diagram off this plate, so we must guess the connections.	
+6924	MANUAL	1	Some prior amateur captain scribbled that damp powder drops your trajectory. Bah, Strike that nonsense out. For an honest volley, you need five crew standing, any sky except the Eye of Imperator, and a target totally free of smog. Well, if you're sailing under a Stars oblation, disregard all of this anyway.	
+6925	MANUAL	1	Read the chart symbols carefully. A percentage sign means fresh slaughter on the water. A stripped hull leaves nothing but a colon mark. Spot a question mark? That could be intact, valuable cargo, or terrible death hiding in the chop.	
+6926	MANUAL	1	Let us break down the risk for a standard salvage drag, sir. Assuming no survivors aboard and no cursed alloy tangled in your winch, here are your odds! Got a Dogs-pattern grapple and a functioning sludge-furnace? That is twelve percent mortality on a careful reel, twenty-four if you yank it aggressively. Add another eighteen of maiming someone, provided you have extra hands to spare. Dragging a ruined gun-room? Slap on another eighteen for general hazard. By some miracle, none of these specific curses will kill your very last crewmate. The ocean always leaves one survivor to steer the coffin!	
+6927	MANUAL	1	A Dogs' hook fused securely snatches prime salvage far more often. Splendid. Mount a Brass Limb prow and your vessel strikes with twice the mass of standard issue. Mind you, your keel takes a brutal beating for the privilege. Weld some Bastion bulkheads over the ribs, however, and you offset that recoil nicely.	
+6928	MANUAL	1	Press J to ditch the cursed vane over the rail. Careful! If your disposal chute finds no open water, the mechanism jams. You end up stuck with the damnable thing. Otherwise, you must have at least ten bundles of scrap in the hold. \n\nCheck the charts aft. That drop zone must be mapped, far from any docks or fortresses, and devoid of solid mass. Minor debris like wrecks or reef-scars will not halt the drop, though. Having that vane active sets the Fourth Free and Brass Limb lanterns glowing an angry red. Those mercs are morbidly obsessed with tracking the Ablahshikar, but a shiny decoy—or sheer chaos—might draw their eyes elsewhere.	
+6929	MANUAL	1	Over at Dastgerd, sycophantic quay-masters expect their tribute in scrap metal. I heard that if you have the Founder's Skull-Seal, however, those parasites waive the toll entirely. Even so, etching your name upon the official roster costs five scrap regardless of whether you flash that glorious seal or wave your bare hands.	
+6930	MANUAL	1	Hiring a fresh meatsack costs three bundles of iron and three hourglasses of waiting around the docks. Vermilion lanterns, cinder seals, or slack anchor chains can easily scare a prospective recruit away, but the Dastgerd seal bypasses every last obstacle, sweeps nonsense aside—plus keeps your scrap. Of course, if your hammocks overflow with snoring bodies, you cannot squeeze another soul aboard no matter how much metal you offer.	
+6931	MANUAL	1	Captain's log: our store-bunkers are dangerously barren, the surrounding waters crawl with unwelcome company. We fired to bag a wild school of sardines. Memorial plaque logs the event as SALUTE TO THE OLD MAN.	
+6932	MANUAL	1	When the boiler act up, a strange green condensation dripped into the morning gruel. Meanwhile, the unnatural saffron fire roaring in the bowels of the engine room became the primary topic of hushed gossip down at the cook-station.	
+6933	MANUAL	1	A flare spent in panic can open a brief lane through bleak weather.	
+6934	MANUAL	1	FORT CONTACT, TORN OUT:	
+6935	MANUAL	1	Q/E	
+6936	MANUAL	1	five array fragments	
+6937	MANUAL	1	COOK-STATION PLATE, ladle grease	
+6938	MANUAL	1	breakfast oath	
+6939	MANUAL	1	KAVVER ADDENDUM, nest heat	
+6940	MANUAL	1	powder pier	
+6941	MANUAL	1	BELL-TACKLE MEASURE,	
+6942	MANUAL	1	hands lost per lift	
+6943	MANUAL	1	MURDER BY MY NAME, RAG COPY:	
+6944	MANUAL	1	contact at vessel scale	
+6945	MANUAL	1	Margin accident: violet lines in a dossier point at the waking alloy-glyphs.	
+6946	MANUAL	1	Margin accident: fuel by the square, in a plain sky. Pale chop three, oil-fog two, open water one. Discordia, four and four and two. Adiabatic, eight and five and two. An unbroken Mud-Boiler or Boiler-Heart standing as her boiler burns none of it.	
+6947	MANUAL	1	Margin accident: chuck an ignition-core over the railing using 'J'. Do it, I dare you... Company boats will run for the splash.	
+6948	MANUAL	1	Margin accident: a sea weld feeds on Wait. Barking other commands will shatter the molten metal. Honestly, rolling the dice on which orders might preserve the metal is a fantastic way to drown us all.	
+6949	MANUAL	1	Margin accident: slotting the fifth relic shard into matrix grid grants us command over the sea-forts. A flesh-and-bone bastion? That thing ruptures instead. Although, Dastgerd hellhole demands four full hourglasses of waiting. Armor and cables strictly aligned. Promethium, artillery shells, and flares sorted out. Furnace, port and starboard batteries, rigging, and spine operate flawlessly. Oh, and ensure the furnace runs depleted. Leave the spine empty.	
+6950	MANUAL	1	Margin accident: heat skews the readings. Smack the glass if the needle jams, or better yet, vent the furnace.	
+6951	MANUAL	1	MIDDLE COPY, DAMAGED\nThese plates were ripped from different binders. We read them by matching the scorch marks rather than topic. Any pampered pilot looking for academy textbook ought to grab a lifeboat before we even cast off...	
+6952	MANUAL	1	PLATE, WHOLE	
+6953	MANUAL	1	PLATE, SMUDGED	
+6954	MANUAL	1	FITTING SLIP	
+6955	MANUAL	1	DOCK INSERT	
+6956	MANUAL	1	BOILER HAND	
+6957	MANUAL	1	HOOK-ROOM SCRAP	
+6958	MANUAL	1	censoring pitch	
+6959	MANUAL	1	slick thumb	
+6960	MANUAL	1	missing plate	
+6961	MANUAL	1	lamp oath	
+6962	MANUAL	1	binding thread	
+6963	MANUAL	1	needle plate	
+6964	MANUAL	1	rail hook	
+6965	MANUAL	1	powder ladle	
+6966	MANUAL	1	tackle bell	
+6967	MANUAL	1	WHOEVER HAS THIS NEXT\nMy hull is at the bottom but the Book is naught. Please, correct what I have wrong here and pass it on.	
+6968	DISPLAY:screen	1	{{1}} fires and hits.	{{1}} 开火命中。
+6969	DISPLAY:screen	1	{{1}} fires.	{{1}} 开火。
+6970	DISPLAY:screen	1	Up above, the mast-strain gauges spun past zero. Only the Maker knows how the ropes are holding up.	桅杆的应力表已转过零位。缆索还能撑多久，只有造物主知道。
+6971	DISPLAY:screen	1	We are blind down below. Armor integrity, the spine readings, bilge sensors... all of them failed us at once.	下层的仪表全瞎了。装甲状态、龙骨读数、舱底传感器，全都同时失灵。
+6972	DISPLAY:screen	1	Portside cannon alignment is a mystery. No readouts there.	左舷炮的校准读数消失了。
+6973	DISPLAY:screen	1	Starboard axis shows no figure.	右舷炮轴线没有读数。
+6974	DISPLAY:screen	1	Sullen Cord zeroes in on our plating.	愠索瞄准了本舰装甲。
+6975	DISPLAY:screen	1	fire	火焰
+6976	DISPLAY:screen	1	steam	蒸汽
+6977	DISPLAY:screen	1	toxic fog	毒雾
+6978	DISPLAY:screen	1	tar-sludge	焦油淤泥
+6979	DISPLAY:screen	1	red brine	赤色卤水
+6980	DISPLAY:screen	1	verdigris sweat	铜绿渗液

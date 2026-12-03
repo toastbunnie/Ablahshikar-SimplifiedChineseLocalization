@@ -11,6 +11,8 @@ const textLocations = require('./text-locations.json');
 
 // ===== 配置 =====
 const TITLE_FONT = 'font-title.ttf'; // 标题字体。想换 GB 印通表版，把这行改成 'font-title-alt.ttf'
+const BOOT_TEXT_FONT = 'font-body.ttf'; // 启动画面的中文字形，可改用包内的 font-mono.ttf
+const BOOT_TEXT_SIZE = 'clamp(20px, min(1.85vw, 3.3vh), 68px)';
 const DIR = __dirname;
 const TSV = path.join(DIR, 'translation.tsv');
 const FONTS_DIR = path.join(DIR, 'fonts');
@@ -178,7 +180,15 @@ function patchPrologue(html, entries, applied) {
     }
     if (source === original) return whole;
     const face = '@font-face{font-family:AblahPrologue;src:url("fonts/font-body.ttf");unicode-range:' + CJK + ';}';
-    source = source.replace('</style>', face + '</style>')
+    const fragmentWidth = '#stage{--fragment-default-width:min(46vw,760px)}' +
+      '@media (max-width:900px){#stage{--fragment-default-width:78vw}}';
+    // glyph-word is an unbreakable box. Keep CJK glyphs with adjacent punctuation,
+    // while letting the existing renderer wrap between those boxes.
+    const tokens = String.raw`const tokens=text.match(/[“‘（《【「『]*\p{Script=Han}[，。！？；：、…—）】》」』”’]*|[^\s\p{Script=Han}“‘（《【「『]+|\s+|[^\s]/gu)||[];`;
+    const shellWidth = 'shell.style.maxWidth="min("+(f.maxWidth||"var(--fragment-default-width)")+", calc(100vw - "+f.x+"vw - clamp(20px, 2vw, 44px)))";';
+    source = source.replace('</style>', face + fragmentWidth + '</style>')
+      .replace(escapePrologueSource(String.raw`const tokens=text.match(/\S+|\s+/g)||[];`), () => escapePrologueSource(tokens))
+      .replace('f.maxWidth&&(shell.style.maxWidth=f.maxWidth);', () => escapePrologueSource(shellWidth))
       .replace(/(font-family:\s*)Georgia/g, '$1AblahPrologue,Georgia');
     return prefix + source;
   });
@@ -201,6 +211,12 @@ function renderLocatedText(html, site, text) {
     return wrap(context.charCodeAt(0) === 96 ? escaped.replace(/[\x60]|\$\{/g, match => '\\' + match) : escaped);
   }
   if (format === 'js') return wrap(JSON.stringify(text).replaceAll('<', '\\u003c'));
+  if (format === 'js-fragment') {
+    const [start, end] = site;
+    const source = JSON.parse(html.slice(start, end));
+    const padded = source.match(/^\s*/)[0] + text + source.match(/\s*$/)[0];
+    return wrap(JSON.stringify(padded).replaceAll('<', '\\u003c'));
+  }
   const tick = String.fromCharCode(96);
   const parts = text.split(/(\{\{\d+\}\})/g);
   return tick + parts.map((part, i) => {
@@ -245,6 +261,245 @@ function patchLocatedText(html, entries, applied) {
   return parts.join('') + html.slice(cursor);
 }
 
+const LEGACY_COMPANY_NAMES = [
+  ['黄铜肢', 'Brass Limb'],
+  ['愠索', 'Sullen Cord'],
+  ['旋羽之人', 'Men of the Vane'],
+  ['赤足之犬', 'Dogs Without Shoes'],
+  ['第四自由佣兵团', 'Fourth Free'],
+];
+
+function patchVoyageWording(html, entries, applied) {
+  const labels = entries.filter(({ kind, id }) => kind === 'DISPLAY:log' || kind === 'DISPLAY:calendar' ||
+    Number(id) === 5449 || (Number(id) >= 3027 && Number(id) <= 3036));
+  if (!labels.length) return html;
+  const display = JSON.stringify(labels.map(({ en, zh }) => [en, zh])).replaceAll('<', '\\u003c');
+  const helpers = `
+const voyageDisplayLabels = new Map(${display});
+function voyageDisplayLabel(value) {
+  return voyageDisplayLabels.get(value) ?? value;
+}
+function voyageDateLabel(template, fallback, time) {
+  const text = voyageDisplayLabels.get(template);
+  if (!text) return fallback;
+  const month = CALENDAR_MONTHS.findIndex(entry => entry.name === time.monthName) + 1;
+  return text.replace('{{1}}', month).replace('{{2}}', time.day).replace('{{3}}', time.glass);
+}
+function isVoyageResumeLog(line) {
+  const template = voyageDisplayLabels.get("Under the grace of stars and tides, your voyage restarts at hourglass {{1}} with what you possessed then. Do try not to ruin it this time, eh?");
+  const prefix = template?.split('{{1}}', 1)[0];
+  return !!prefix && line.startsWith('• ' + prefix);
+}
+function addVoyageResumeLog(text) {
+  if (logLines[0] !== '• ' + text) addLog(text);
+}
+function localizeWatchLine(line) {
+  return String(line ?? '').replace(/Engine starving\\.(?: Hull -(\\d+), Boiler -(\\d+)\\.)?$/, (original, hull, boiler) => {
+    const english = hull === undefined ? 'Engine starving.' : 'Engine starving. Hull -{{1}}, Boiler -{{2}}.';
+    const wording = voyageDisplayLabels.get(english);
+    return wording ? wording.replace('{{1}}', hull ?? '').replace('{{2}}', boiler ?? '') : original;
+  });
+}
+`;
+  const anchors = [
+    ['function watchSlateWording(s){', helpers + 'function watchSlateWording(s){'],
+    ['const shown=physicalLogLinesForPanel();', 'const shown=physicalLogLinesForPanel().filter((line, i, lines) => line !== lines[i-1] || !isVoyageResumeLog(line)).map(localizeWatchLine);'],
+    ['const raw0=String(logLines[0]||', 'const raw0=String(localizeWatchLine(logLines[0])||'],
+    ['${currentTrouble.title}: ${currentTrouble.short}', '${escapeHtml(voyageDisplayLabel(currentTrouble?.title ?? ""))}：${escapeHtml(voyageDisplayLabel(currentTrouble?.short ?? ""))}'],
+    ['companyDefs[n].habit}${companyPressureR25(n)}', '(companyDefs[n]?.habit ?? "")}${companyPressureR25(n)}'],
+    ['if(run&&restoreVoyageState(run))return addLog(', 'if(run&&restoreVoyageState(run))return addVoyageResumeLog('],
+    ['return`${ordinal(t.day)} of ${t.monthName}, ${ordinal(t.glass)} Glass`',
+      'return voyageDateLabel("{{2}} of {{1}}, {{3}} Glass",`${ordinal(t.day)} of ${t.monthName}, ${ordinal(t.glass)} Glass`,t)'],
+    ['return`${ordinal(t.day)} of ${t.monthName}`',
+      'return voyageDateLabel("{{2}} of {{1}}",`${ordinal(t.day)} of ${t.monthName}`,t)'],
+  ];
+  if (anchors.some(([anchor]) => !html.includes(anchor))) return html;
+  for (const [anchor, replacement] of anchors) html = html.replace(anchor, () => replacement);
+  html = html.replace(/(function larderPanelHtml\(\)\{[^\x60]*return\x60)( · [^\x60]*\$\{r\.rations\}<\/span>)\x60/,
+    (_, start, label) => start + ' <span class="zh-hud-resource">' + label.trimStart() + '</span>`');
+  for (const { id, kind } of labels) if (kind === 'DISPLAY:log' || kind === 'DISPLAY:calendar') applied.add(id);
+  return html;
+}
+
+function patchScreenWording(html, entries, applied) {
+  const labels = entries.filter(({ kind }) => kind === 'DISPLAY:screen');
+  if (!labels.length) return html;
+  const crewNames = entries.filter(({ id, kind }) => kind === 'DATA:name' && Number(id) >= 4840 && Number(id) <= 4855);
+  const savedLabels = entries.filter(({ id }) => ['597', '1622', '2477', '2478', '2479'].includes(id));
+  const values = JSON.stringify([...crewNames, ...savedLabels, ...labels].map(({ en, zh }) => [en, zh])).replaceAll('<', '\\u003c');
+  const helpers = [
+    'const screenLabels=new Map(' + values + ');',
+    'function screenLabel(value){return screenLabels.get(value)??value}',
+    'function crewDisplayName(value){return screenLabel(value).toUpperCase()}',
+    'function localizedCrewStatus(value){return value.split(" // ").map(screenLabel).join(" // ")}',
+    'function localizedWarrantTitle(value){return String(value??"").replace(/^(?:WARRANT OF |通缉令归属)\\s*(.*)$/,(_,name)=>"通缉令归属："+screenLabel(name))}',
+    'function localizedDamageCause(value){return screenLabel(String(value??"").replace(/^(?:Fourth Free patrol)(?= |[\\u3400-\\u9fff]|$)/,screenLabel).replace(/ (guided impact|gunfire|collision)$/,(_,kind)=>" "+screenLabel(kind)).trim())}',
+    'function localizedWarrantCause(value){const match=/^Hull failed after (.+)\\. Flood mark: (.+)\\.$/.exec(value);return match?"船体因"+localizedDamageCause(match[1])+"失效。进水："+match[2]+"。":localizedDamageCause(value)}',
+    'function localizedScreenLog(line){return String(line??"").replace(/^(•\\s*)?(.*)$/,(_,prefix="",body)=>{',
+    ' const repair=/^Vault is full of cobwebs\\. Need (\\d+) iron to rebuild her\\.$/.exec(body);',
+    ' if(repair)return prefix+screenLabel("Vault is full of cobwebs. Need {{1}} iron to rebuild her.").replace("{{1}}",repair[1]);',
+    ' const fire=/^(.+) (fires(?: and hits)?)\\.$/i.exec(body.trimEnd());',
+    ' if(fire)return prefix+screenLabel("{{1}} "+fire[2].toLowerCase()+".").replace("{{1}}",()=>fire[1]);',
+    ' const text=body.trimEnd(),label=screenLabel(text);',
+    ' return prefix+(label===text?body:label).replace(/^Fourth Free patrol(?=\\s*\\/\\/)/,screenLabel).replace(/(卡弗鸟啃光了)一片 [Ff]ish 浅滩/,(_,intro)=>intro+"一处浅滩的"+screenLabel("Fish")).replace(/^(传声管截获。概率)([^.]+)\\.$/,(_,intro,name)=>intro+"："+(companyDisplayNames.get(name)??name)+"。");',
+    '})}',
+    '',
+  ].join('\n');
+  const anchors = [
+    ['function renderFatalDossier(){', helpers + 'function renderFatalDossier(){'],
+    ['const shown=physicalLogLinesForPanel().filter((line, i, lines) => line !== lines[i-1] || !isVoyageResumeLog(line)).map(localizeWatchLine);',
+      'const shown=physicalLogLinesForPanel().filter((line, i, lines) => line !== lines[i-1] || !isVoyageResumeLog(line)).map(localizeWatchLine).map(localizedScreenLog);'],
+    ['const raw0=String(localizeWatchLine(logLines[0])||', 'const raw0=String(localizedScreenLog(localizeWatchLine(logLines[0]))||'],
+    ['&gt; ${escapeHtml(l)}</div>', '&gt; ${escapeHtml(screenLabel(l))}</div>', 'function renderFatalLog(){'],
+    ['${escapeHtml(cause)}</div>', '${escapeHtml(localizedDamageCause(cause))}</div>', 'function renderFatalLog(){'],
+    ['${escapeHtml(cause)}</div>', '${escapeHtml(localizedDamageCause(cause))}</div>', 'function renderWarrantSummary(r){'],
+    ['${escapeHtml(r.cause)}</p>', '${escapeHtml(localizedWarrantCause(r.cause))}</p>', 'function renderDeathWarrant(r,open=!1){'],
+    ['[blank mounting racks]', '[安装架空置]', 'function renderDeathWarrant(r,open=!1){'],
+    ['Uninstalled salvage aboard: ', '船上未安装的打捞物：', 'function renderDeathWarrant(r,open=!1){'],
+    ['${escapeHtml(r.title)}', '${escapeHtml(localizedWarrantTitle(r.title))}', 'function renderDeathWarrant(r,open=!1){'],
+    ['${escapeHtml(r.title)}', '${escapeHtml(localizedWarrantTitle(r.title))}', 'function renderWarrantSummary(r){'],
+    ['${escapeHtml(deathWarrant.title)}', '${escapeHtml(localizedWarrantTitle(deathWarrant.title))}'],
+    ['stamp.textContent=`${t.monthName}${ordinal(t.day)}，${ordinal(t.glass)}沙漏`',
+      'stamp.textContent=formatDiegeticStamp(actualTurn)'],
+    ['${strong?`[${status}]`:"CREW"}', '${strong?`[${escapeHtml(localizedCrewStatus(status))}]`:screenLabel("CREW")}'],
+    ['${p.name.toUpperCase()}${p.pendingContactRequest', '${escapeHtml(crewDisplayName(p.name))}${p.pendingContactRequest', 'function renderRoster(){'],
+    ['p.name.toUpperCase()}`,document.getElementById("personStatus")', 'crewDisplayName(p.name)}`,document.getElementById("personStatus")'],
+    ['${zoneLabel(p.zone)}</span>', '${escapeHtml(screenLabel(zoneLabel(p.zone)))}</span>', 'function renderRoster(){'],
+    ['${displayStatus(p)} ]', '${localizedCrewStatus(displayStatus(p))} ]'],
+    ['Wager five the \'+e.name+" sinks! Snags "+5*quayBoardOdds(e,port)+". / 1 hourglass',
+      '押 5 份废料赌\'+escapeHtml(screenLabel(e.name))+"沉没。可赢 "+5*quayBoardOdds(e,port)+" 份废料。 / 1 沙漏'],
+  ];
+  const legend = 'function armamentariumConditionHtml(){';
+  for (const [en, marker] of [
+    ['fire', '<span class="warn">*</span>'],
+    ['toxic fog', '<span class="contam">!</span>'],
+    ['tar-sludge', '<span class="rust">=</span>'],
+    ['red brine', '<span class="bad">~</span>'],
+    ['verdigris sweat', '<span class="contam">¶</span>'],
+  ]) {
+    anchors.push([marker + ' ' + en + "'", marker + " '+escapeHtml(screenLabel(" + JSON.stringify(en) + '))', legend]);
+  }
+  anchors.push(['"; steam"', 'escapeHtml(screenLabel("steam"))', legend]);
+  for (const [anchor, replacement, scope] of anchors) {
+    const from = scope ? html.indexOf(scope) : 0;
+    const at = from < 0 ? -1 : html.indexOf(anchor, from);
+    if (at < 0 || (scope && at - from > 3600)) throw new Error('找不到界面文本位置：' + anchor);
+    html = html.slice(0, at) + replacement + html.slice(at + anchor.length);
+  }
+  for (const { id } of labels) applied.add(id);
+  return html;
+}
+
+function patchCompanyNames(html, entries, applied) {
+  const names = entries.filter(entry => entry.kind === 'COMPANY');
+  if (!names.length) return html;
+
+  const toScript = value => JSON.stringify(value).replaceAll('<', '\\u003c');
+  const helpers = `
+const companyDisplayNames = new Map(${toScript(names.map(({ en, zh }) => [en, zh]))});
+const legacyCompanyIds = new Map(${toScript(LEGACY_COMPANY_NAMES)});
+function canonicalCompanyId(value) {
+  return legacyCompanyIds.get(value) ?? value;
+}
+function normalizeCompanyCounts(counts) {
+  const normalized = { ...counts };
+  for (const [oldId, id] of legacyCompanyIds) {
+    if (!Object.hasOwn(normalized, oldId)) continue;
+    normalized[id] = (Number(normalized[id]) || 0) + (Number(normalized[oldId]) || 0);
+    delete normalized[oldId];
+  }
+  return normalized;
+}
+function restoreCompanyIds(state) {
+  if (Array.isArray(state.activeCompanies)) {
+    state.activeCompanies = [...new Set(state.activeCompanies.map(canonicalCompanyId))];
+  }
+  if (state.currentTrouble) state.currentTrouble.company = canonicalCompanyId(state.currentTrouble.company);
+  for (const entity of state.entities || []) {
+    if (entity?.company) entity.company = canonicalCompanyId(entity.company);
+  }
+  if (Array.isArray(state.world?.pactSore)) {
+    state.world.pactSore = [...new Set(state.world.pactSore.map(canonicalCompanyId))];
+  }
+  if (state.world?.pactSunk) state.world.pactSunk = normalizeCompanyCounts(state.world.pactSunk);
+}
+`;
+  const anchors = [
+    ['const companyDefs=', helpers + 'const companyDefs='],
+    ['repairFixedPorts(),rc6ChartMarks=[],entities=state.entities||[]', 'repairFixedPorts(),restoreCompanyIds(state),rc6ChartMarks=[],entities=state.entities||[]'],
+    ['grudges:Object.assign({},raw.grudges||{})', 'grudges:normalizeCompanyCounts(raw.grudges)'],
+    ['activeCompanies.map(n=>`<span class="warn">\${n}</span>', 'activeCompanies.map(n=>`<span class="warn">\${escapeHtml(companyDisplayNames.get(n) ?? n)}</span>'],
+  ];
+  if (anchors.some(([anchor]) => !html.includes(anchor))) return html;
+  for (const [anchor, replacement] of anchors) html = html.replace(anchor, () => replacement);
+  for (const { id } of names) applied.add(id);
+  return html;
+}
+
+function patchSavedShipNames(html, entries) {
+  const names = entries.filter(({ id }) => Number(id) >= 3842 && Number(id) <= 3847);
+  if (!names.length) return html;
+
+  // Saved voyages can carry the English labels. Translate them when drawing the HUD.
+  const labels = JSON.stringify(names.map(({ en, zh }) => [en, zh])).replaceAll('<', '\\u003c');
+  const anchors = [
+    ['function compLine(k){', 'const shipHudNames=new Map(' + labels +
+      ');function shipHudName(name){return shipHudNames.get(name)??name}function compLine(k){'],
+    ['<span class="ship-body-label">${escapeHtml(c.name)}</span>', '<span class="ship-body-label">${escapeHtml(shipHudName(c.name))}</span>'],
+    ['${ship[k].name}</button>', '${escapeHtml(shipHudName(ship[k].name))}</button>'],
+    ['<b class="ship-nameplate">${player.name}</b>', '<b class="ship-nameplate">${escapeHtml(shipHudName(player.name))}</b>'],
+  ];
+  if (anchors.some(([anchor]) => !html.includes(anchor))) return html;
+  for (const [anchor, replacement] of anchors) html = html.replace(anchor, () => replacement);
+  return html;
+}
+
+function patchDisplayLabels(html, entries, applied) {
+  const groups = [
+    {
+      kind: 'DISPLAY:fort',
+      map: 'zhFortStates',
+      before: 'function drawUI(){',
+      anchors: [
+        ['forts.map(f=>f.state).join("/")', 'forts.map(f=>zhFortStates.get(f.state)??f.state).join("/")'],
+      ],
+    },
+    {
+      kind: 'DISPLAY:heading',
+      map: 'zhCompassHeadings',
+      before: 'function drawTopSlate(){',
+      anchors: [
+        ['+DIRS[player.dir].name+" · [ "+formatDiegeticStamp(turn)',
+          '+(zhCompassHeadings.get(DIRS[player.dir].name)??DIRS[player.dir].name)+" · [ "+formatDiegeticStamp(turn)'],
+      ],
+    },
+    {
+      kind: 'DISPLAY:winch',
+      map: 'zhWinchStatuses',
+      before: 'function summary(){if(!active)return"";if(notice&&now()<noticeUntil)return notice;const r=current()',
+      anchors: [
+        ['if(notice&&now()<noticeUntil)return notice;const r=current()',
+          'if(notice&&now()<noticeUntil)return zhWinchStatuses.get(notice)??notice;const r=current()'],
+        ['c.fillText(`${st} · ', 'c.fillText(`${zhWinchStatuses.get(st)??st} · '],
+      ],
+    },
+  ];
+  for (const { kind, map, before, anchors } of groups) {
+    const labels = entries.filter(entry => entry.kind === kind);
+    if (!labels.length) continue;
+    const needles = [before, ...anchors.map(([anchor]) => anchor)];
+    if (needles.some(anchor => {
+      const start = html.indexOf(anchor);
+      return start < 0 || html.indexOf(anchor, start + anchor.length) >= 0;
+    })) continue;
+    const values = JSON.stringify(labels.map(({ en, zh }) => [en, zh])).replaceAll('<', '\\u003c');
+    html = html.replace(before, () => `const ${map}=new Map(${values});` + before);
+    for (const [anchor, replacement] of anchors) html = html.replace(anchor, () => replacement);
+    for (const { id } of labels) applied.add(id);
+  }
+  return html;
+}
+
 function patchHtml(html, entries, onProgress) {
   const applied = new Set();
   html = patchLocatedText(html, entries, applied);
@@ -261,6 +516,11 @@ function patchHtml(html, entries, onProgress) {
     done++;
     if (onProgress) onProgress(done, queue.length, applied.size);
   }
+  html = patchCompanyNames(html, entries, applied);
+  html = patchSavedShipNames(html, entries);
+  html = patchDisplayLabels(html, entries, applied);
+  html = patchVoyageWording(html, entries, applied);
+  html = patchScreenWording(html, entries, applied);
   return { html, applied: applied.size, notFound: entries.filter(entry => !applied.has(entry.id)) };
 }
 
@@ -273,7 +533,20 @@ function patchFontCss(css) {
       faces.push(chinese.replace('}', '  unicode-range: ' + CJK + ';\n}'));
     }
   }
-  return css + '\n' + faces.join('\n') + '\n';
+  return css + '\n' + faces.join('\n') + `
+@font-face {
+  font-family: AblahBootCjk;
+  src: url("${BOOT_TEXT_FONT}");
+  unicode-range: ${CJK};
+}
+#bootOverlay #bootText {
+  font-family: AblahBootCjk, RunholdyBoot, serif;
+  font-size: ${BOOT_TEXT_SIZE};
+}
+.zh-hud-resource {
+  white-space: nowrap;
+}
+`;
 }
 
 // ---------- 主流程 ----------

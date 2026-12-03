@@ -1,0 +1,94 @@
+id	kind	en	zh	reason
+68	COMPANY	Sullen Cord	愠索	当前 app.asar 中仍存在完全相同的原文字符串
+71	COMPANY	Men of the Vane	旋羽之人	当前 app.asar 中仍存在完全相同的原文字符串
+73	COMPANY	Dogs Without Shoes	赤足之犬	当前 app.asar 中仍存在完全相同的原文字符串
+75	COMPANY	Fourth Free	第四自由佣兵团	当前 app.asar 中仍存在完全相同的原文字符串
+470	COMPANY	Brass Limb	黄铜肢	当前 app.asar 中仍存在完全相同的原文字符串
+2824	DATA:COOL	HOLD	货舱	当前 app.asar 中仍存在完全相同的原文字符串
+2831	DATA:surface	VOID	虚空	当前 app.asar 中仍存在完全相同的原文字符串
+2913	DATA:kind	FORT	堡垒	当前 app.asar 中仍存在完全相同的原文字符串
+2918	DATA:port	Dastgerd Harbor	王城港	当前 app.asar 中仍存在完全相同的原文字符串
+2923	DATA:DEEP	BRIDGE	舰桥	当前 app.asar 中仍存在完全相同的原文字符串
+2924	DATA:type	BLACKWATER	黑水	当前 app.asar 中仍存在完全相同的原文字符串
+2931	DATA:label	black water	黑水	当前 app.asar 中仍存在完全相同的原文字符串
+2952	DATA:POSITION	PASSING	经过中	当前 app.asar 中仍存在完全相同的原文字符串
+2953	DATA:NEW_CONTACT	STEADYING	稳定中	当前 app.asar 中仍存在完全相同的原文字符串
+2967	DATA:SHADOW	FOLLOWING	跟随中	当前 app.asar 中仍存在完全相同的原文字符串
+2969	DATA:PAUSED	HULL 	船体 	当前 app.asar 中仍存在完全相同的原文字符串
+2970	DATA:room	starboard gun room	右舷炮舱	当前 app.asar 中仍存在完全相同的原文字符串
+2971	DATA:bed	midship machinery bay	舯部轮机舱	当前 app.asar 中仍存在完全相同的原文字符串
+2974	DATA:LOST	HULL BELOW 15%	船体完整度低于 15%	当前 app.asar 中仍存在完全相同的原文字符串
+2975	DATA:EJECTION	SINKING	沉没中	当前 app.asar 中仍存在完全相同的原文字符串
+2977	DATA:FLIGHT	SUBMERGE	下潜	当前 app.asar 中仍存在完全相同的原文字符串
+2979	DATA:PATROL	RAIDER	袭击舰	当前 app.asar 中仍存在完全相同的原文字符串
+2982	DATA:PASS	TACTICAL LEG	战术航段	当前 app.asar 中仍存在完全相同的原文字符串
+3262	DATA:base	a crew hand	一名船员的手	当前 app.asar 中仍存在完全相同的原文字符串
+3278	DATA:tissue_heat_injury	heat injury	热力损伤	当前 app.asar 中仍存在完全相同的原文字符串
+3280	DATA:failure	Ablahshikar's tether whip	阿布拉之猎的系索抽打	当前 app.asar 中仍存在完全相同的原文字符串
+3281	DATA:collision	Ablahshikar's collision load	阿布拉之猎的撞击负荷	当前 app.asar 中仍存在完全相同的原文字符串
+3290	DATA:welded	WELDED	已焊接	当前 app.asar 中仍存在完全相同的原文字符串
+3375	DATA:caught	blow caught	吃了一记重击	当前 app.asar 中仍存在完全相同的原文字符串
+3376	DATA:LOOSE	MISSING	缺失	当前 app.asar 中仍存在完全相同的原文字符串
+3798	DATA:type	SEVER	切断	当前 app.asar 中仍存在完全相同的原文字符串
+3800	DATA:type	ENGORGE	饱胀	当前 app.asar 中仍存在完全相同的原文字符串
+3801	DATA:ALREADY_LINKED	CLAIMED	已认领	当前 app.asar 中仍存在完全相同的原文字符串
+3802	DATA:state	HOOKED	已挂钩	当前 app.asar 中仍存在完全相同的原文字符串
+3837	DATA:label	ZONE	海域	当前 app.asar 中仍存在完全相同的原文字符串
+3841	DATA:label	CARGO	货舱	当前 app.asar 中仍存在完全相同的原文字符串
+3853	DATA:PORT	STAR	右舷	当前 app.asar 中仍存在完全相同的原文字符串
+3858	DATA:GUN	STARBOARD GUN	右舷火炮	当前 app.asar 中仍存在完全相同的原文字符串
+3860	DATA:metaClass	RETURN	返航	当前 app.asar 中仍存在完全相同的原文字符串
+3863	DATA:MAIN	BR	分支	当前 app.asar 中仍存在完全相同的原文字符串
+3866	DATA:DISENGAGING	SECURING	正在稳固系留	当前 app.asar 中仍存在完全相同的原文字符串
+3867	DATA:COMPLETE	WATCH COMPLETE	本更结束	当前 app.asar 中仍存在完全相同的原文字符串
+3871	DATA:ACQUIRING	NO TARGET	无目标	当前 app.asar 中仍存在完全相同的原文字符串
+3873	DATA:status	ABORTED	已中止	当前 app.asar 中仍存在完全相同的原文字符串
+3875	DATA:kind	PART	部件	当前 app.asar 中仍存在完全相同的原文字符串
+3879	DATA:FLOCK	BIO	生物	当前 app.asar 中仍存在完全相同的原文字符串
+3888	DATA:UNKNOWN	VESSEL	船只	当前 app.asar 中仍存在完全相同的原文字符串
+3900	DATA:RESUME	Ⅱ PAUSE	Ⅱ 暂停	当前 app.asar 中仍存在完全相同的原文字符串
+3946	DATA:method	HEAD	头部	当前 app.asar 中仍存在完全相同的原文字符串
+3965	DATA:rig	reckoning lost	航迹迷失	当前 app.asar 中仍存在完全相同的原文字符串
+3967	DATA:heat	senses fled	感官尽失	当前 app.asar 中仍存在完全相同的原文字符串
+3969	DATA:wreck	wreck mass	残骸堆	当前 app.asar 中仍存在完全相同的原文字符串
+4271	DATA:text	released by a competent authority	经主管当局下令释放	当前 app.asar 中仍存在完全相同的原文字符串
+4353	DATA:text	Opened fire	开火	当前 app.asar 中仍存在完全相同的原文字符串
+4354	DATA:text	Ceased fire	停火	当前 app.asar 中仍存在完全相同的原文字符串
+4365	DATA:text	Slight damage by splinters	遭弹片轻微擦伤	当前 app.asar 中仍存在完全相同的原文字符串
+4448	DATA:SERIOUS	MINOR	轻伤	当前 app.asar 中仍存在完全相同的原文字符串
+4469	DATA:REFIT	FRAME WORK	船架整修	当前 app.asar 中仍存在完全相同的原文字符串
+4470	DATA:PART	PARTS	部件	当前 app.asar 中仍存在完全相同的原文字符串
+4471	DATA:part	The 	这	当前 app.asar 中仍存在完全相同的原文字符串
+4473	DATA:GRAFT	WELD	焊接	当前 app.asar 中仍存在完全相同的原文字符串
+4474	DATA:HOURGLASS	HOURGLASSES	沙漏	当前 app.asar 中仍存在完全相同的原文字符串
+4503	DATA:corpse	fresh corpse	新鲜尸体	当前 app.asar 中仍存在完全相同的原文字符串
+4544	DATA:scuttle	flood-cock scuttle	开阀自沉	当前 app.asar 中仍存在完全相同的原文字符串
+4550	DATA:keel	KEEL	龙骨	当前 app.asar 中仍存在完全相同的原文字符串
+4978	DATA:label	FORCED CLEANING	强行清洗	当前 app.asar 中仍存在完全相同的原文字符串
+4979	DATA:label	WORK CONTACT	劳作接触	当前 app.asar 中仍存在完全相同的原文字符串
+4980	DATA:id	PRESSURE	压迫	当前 app.asar 中仍存在完全相同的原文字符串
+4981	DATA:label	TRAUMA PROBING	创伤探查	当前 app.asar 中仍存在完全相同的原文字符串
+4982	DATA:label	RESPIRATORY RESTRAINT	窒息压制	当前 app.asar 中仍存在完全相同的原文字符串
+4983	DATA:id	SUBMERSION	浸没	当前 app.asar 中仍存在完全相同的原文字符串
+4984	DATA:label	POLYP GRAFT	息肉嫁接	当前 app.asar 中仍存在完全相同的原文字符串
+4985	DATA:label	FOUL DOSE	污浊药剂	当前 app.asar 中仍存在完全相同的原文字符串
+4986	DATA:label	GLASS THROAT	玻璃抵喉	当前 app.asar 中仍存在完全相同的原文字符串
+4987	DATA:label	SENSORY INFECTION	感官侵染	当前 app.asar 中仍存在完全相同的原文字符串
+4988	DATA:label	CUT FOR SCRAP	拆解取料	当前 app.asar 中仍存在完全相同的原文字符串
+4989	DATA:view	ROSTER	名册	当前 app.asar 中仍存在完全相同的原文字符串
+4994	DATA:CONFISCATED	RECLAIMED	已收回	当前 app.asar 中仍存在完全相同的原文字符串
+4995	DATA:CONFISCATED	REPLACED	已替换	当前 app.asar 中仍存在完全相同的原文字符串
+4996	DATA:ARRIVAL	CRAVING	渴求	当前 app.asar 中仍存在完全相同的原文字符串
+4998	DATA:toPhase	RESTRAINT	束缚	当前 app.asar 中仍存在完全相同的原文字符串
+4999	DATA:type	CRISIS	危机	当前 app.asar 中仍存在完全相同的原文字符串
+5001	DATA:ARRIVAL	NORMAL	正常	当前 app.asar 中仍存在完全相同的原文字符串
+5010	DATA:VETERAN	You take up the restraint belts, but the veteran’s people stand round the table. The youngest casually swings a crowbar.\n\n“Easy, Captain. You need sleep. Command is terribly exhausting.”	你抄起束缚皮带，那位老兵的手下却围拢在手术台四周。年纪最轻的那个漫不经心地晃着一根撬棍。\n\n“放轻松，船长。您需要睡一觉。发号施令可是件极其耗神的事。”	当前 app.asar 中仍存在完整原文，且属于动态事件文本
+5013	DATA:MASTER	The crew marches into a neat perimeter around the slab. Back in the galley, whatever awful gruel they were brewing scorches the stove.	全船水手在解剖台周围排成一道齐整的人墙。远处的炊事房里，他们原先煮着的那锅不知什么难吃的稀粥正把锅底烧糊。	当前 app.asar 中仍存在完整原文，且属于动态事件文本
+5017	DATA:type	ARRIVAL	抵达	当前 app.asar 中仍存在完全相同的原文字符串
+5026	DATA:RIGGING_SWEEP	chain shot	链弹扫荡	当前 app.asar 中仍存在完全相同的原文字符串
+5028	DATA:cause	 in action	（战斗中）	当前 app.asar 中仍存在完全相同的原文字符串
+5054	DATA:MARK	INVERT THE HOURGLASS	翻转沙漏	当前 app.asar 中仍存在完全相同的原文字符串
+5055	DATA:INVERT	ETCH	蚀刻	当前 app.asar 中仍存在完全相同的原文字符串
+6734	UI	CARGO	货舱	当前 app.asar 中仍存在完全相同的原文字符串
+6829	UI	senses fled	感官尽失	当前 app.asar 中仍存在完全相同的原文字符串
+6831	UI	reckoning lost	读数失准	当前 app.asar 中仍存在完全相同的原文字符串

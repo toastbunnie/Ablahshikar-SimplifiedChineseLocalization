@@ -1,0 +1,204 @@
+id	kind	en	zh	install_report_preview
+348	LITERAL	><p>From this watch you may steer where you please, trade with the harbors, and decide which quarrels merit powder. Scrap makes the voyage alive and may satisfy the city of Dastgerd, who wants twelve scrap by the date on the Watch Slate. Captains unwilling to pay may discover less courteous arrangements.</p><p>The Chainwater is crowded with armed powers pursuing fortunes of their own. A weak rival can end as salvage, while survivors may join the crew. A harbor welcoming Ablahshikar today may fear it tomorrow.</p><p>WASD or the arrows change course, Q/E fire the batteries, G lowers the hook beside wreckage, and Space spends an hourglass.</p><p>A fixed nearby contact unlocks F for the bridge. Q/E still fire from the chart; closing enemies warn before forcing contact. P opens Personnel, where the crew becomes far less anonymous. R opens the Frame Table.</p><p>When in doubt, open the Pilot Book [?]. When still in doubt, make a decision anyway.</p></div><button class=	><p>自此更起，你可随心掌舵驶向四方，与各处港口通商，并自行决断哪场争端值得动用火药。废料维系着航程生机，亦可用于满足王城之索求——依更次石板所示期限，王城索要十二份废料。不愿缴付的船长，或许会领教到不那么客气的规矩。</p><p>链水之上遍布武装势力，各自追逐前程。弱小的对手可沦为打捞残骸，生还者或可收入麾下。今日敞门迎候“阿布拉之猎”的港口，明日或许便会对她心生畏惧。</p><p>WASD 或方向键转向，Q／E 两侧炮列开火，G 于残骸旁下钩，空格键消耗一具沙漏。</p><p>近旁固定目标可按 F 启用舰桥接舷。海图上仍可按 Q／E 开炮；逼近的敌舰在强行接舷前会发出警示。按 P 打开船员名录，船员于此不再只是无名之辈。按 R 打开船架台。</p><p>拿不准时，翻开领航书 [?]。仍拿不准，那就自己拿个主意吧。</p></div><button class=	><p>From this watch you may steer where you please, trade with the harbors, and 
+1080	LITERAL	>Ȳða Begeondan! Ȳða Begeondan! Scrafaþ þæt bān!</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his hneccan þǣm Steorrum.<br>Fæðm be fæðme, se gārsecg dranc.<br>Heafod-fell beflean to bārianne mōd þǣm Steorrum.<br><span style=	>彼岸之涛！彼岸之涛！刮其骨！</span>','彼步入幽暗深处，<br>渊薮之牧者夺其颈以奉众星。<br>一寻复一寻，沧溟痛饮。<br>剥其颅皮，令心智赤裸以对星辰。<br><span style=	>Ȳða Begeondan! Ȳða Begeondan! Scrafaþ þæt bān!</span>','Hē stōp in þā cwīsan þē
+1078	LITERAL	>Ceorfaþ þā tungan! Ceorfaþ þā tungan!</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his fingras þǣm Twi-Mōnan.<br>Fæðm be fæðme, se gārsecg dranc.<br>Fingras gecwysed to wealdanne þā Mōnan.<br><span style=	>断其舌！断其舌！</span>','彼步入幽暗深处，<br>渊薮之牧者夺其指以奉双月。<br>一寻复一寻，沧溟痛饮。<br>碎其十指，以御双月之轮。<br><span style=	>Ceorfaþ þā tungan! Ceorfaþ þā tungan!</span>','Hē stōp in þā cwīsan þēostru,<br
+1077	LITERAL	>Rīfaþ þæt ēage!</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his sprǣce þǣm Drencedan Hālgan.<br>Fæðm be fæðme, se gārsecg dranc.<br>Tunge forcorfen to inseglianne þone Hālgan.<br><span style=	>裂其目！</span>','彼步入幽暗深处，<br>渊薮之牧者夺其言以奉溺圣。<br>一寻复一寻，沧溟痛饮。<br>断其三寸舌，以缄圣者之口。<br><span style=	>Rīfaþ þæt ēage!</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his
+1079	LITERAL	>Nīðer. Nīðer. Nīðer.</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde genam his lioðan þǣm Ȳðum.<br>Fæðm be fæðme, se gārsecg dranc.<br>Lioð-bān āscrafen to rīdanne þā Ȳða.<br><span style=	>沉沦。沉沦。沉沦。</span>','彼步入幽暗深处，<br>渊薮之牧者夺其肢以奉怒涛。<br>一寻复一寻，沧溟痛饮。<br>刮其肢骨，以乘万里之浪。<br><span style=	>Nīðer. Nīðer. Nīðer.</span>','Hē stōp in þā cwīsan þēostru,<br>Grund-hyrde gena
+5010	DATA:VETERAN	You take up the restraint belts, but the veteran’s people stand round the table. The youngest casually swings a crowbar.\n\n“Easy, Captain. You need sleep. Command is terribly exhausting.”	你抄起束缚皮带，那位老兵的手下却围拢在手术台四周。年纪最轻的那个漫不经心地晃着一根撬棍。\n\n“放轻松，船长。您需要睡一觉。发号施令可是件极其耗神的事。”	You take up the restraint belts, but the veteran’s people stand round the table.
+340	LITERAL	>I don't sleep, I don't dream, I whisper the scheme. We burn what we take and we take what we burn. I'll hew what you love and leave you the urn.</blockquote><cite class=	>吾不眠，亦不梦，唯低语计谋。吾等焚尽所掠，亦掠尽所焚。吾必斩断汝所钟爱，独留骨灰瓮予汝。</blockquote><cite class=	>I don't sleep, I don't dream, I whisper the scheme. We burn what we take and we
+1081	LITERAL	>Steorrum Ufan! Steorrum Ufan! Flēaþ þæt hēafod!</span><br>Fæðm be fæðme, se gārsecg dranc.<br>Hrycg-mearh asyndred to grētanne þā Endelīcan Þēostru.<br><span style=	>天上众星！天上众星！剥其首！</span><br>一寻复一寻，沧溟痛饮。<br>裂其脊髓，以迎终末之长夜。<br><span style=	>Steorrum Ufan! Steorrum Ufan! Flēaþ þæt hēafod!</span><br>Fæðm be fæðme, se gār
+1584	LITERAL	Under the grace of stars and tides, your voyage restarts at hourglass ${turn} with what you possessed then. Do try not to ruin it this time, eh?	承蒙星辰与潮汐垂怜，你的航程自第 ${turn} 沙漏重新启程，彼时家当悉数如旧。这一回，可千万别再砸锅了，嗯？	Under the grace of stars and tides, your voyage restarts at hourglass ${turn} wi
+5013	DATA:MASTER	The crew marches into a neat perimeter around the slab. Back in the galley, whatever awful gruel they were brewing scorches the stove.	全船水手在解剖台周围排成一道齐整的人墙。远处的炊事房里，他们原先煮着的那锅不知什么难吃的稀粥正把锅底烧糊。	The crew marches into a neat perimeter around the slab. Back in the galley, what
+1982	LITERAL	>NEW CAPTAIN INHERITS THE WATER</button>'):centerAlert.firstChild&&centerAlert.replaceChildren(),centerAlert.classList.toggle(	>新船长继承此水域</button>'):centerAlert.firstChild&&centerAlert.replaceChildren(),centerAlert.classList.toggle(	>NEW CAPTAIN INHERITS THE WATER</button>'):centerAlert.firstChild&&centerAlert.r
+740	LITERAL	;conditionText=`<span>Integrity <strong>${meta.integrity}<small> / ${meta.maxIntegrity}</small></strong></span>${status!==	;conditionText=`<span>完好度 <strong>${meta.integrity}<small> / ${meta.maxIntegrity}</small></strong></span>${status!==	;conditionText=`<span>Integrity <strong>${meta.integrity}<small> / ${meta.maxInt
+1031	LITERAL	High steam flushes down the quarantine line and strips the copper-green sweat off it in sheets. Purge +${gain}.	高压蒸汽沿隔离线冲刷而下，将铜绿汗整片剥落。净化 +${gain}。	High steam flushes down the quarantine line and strips the copper-green sweat of
+725	LITERAL	>◇</span><h2>No object selected</h2><p>Choose a part on the frame, or select a loose part below.</p><p class=	>◇</span><h2>未选中物件</h2><p>请在船架上择一部件，或于下方挑选散件。</p><p class=	>◇</span><h2>No object selected</h2><p>Choose a part on the frame, or select a l
+413	LITERAL	><span><kbd>↑ ↓ ← →</kbd> Inspect the frame</span><span><kbd>TAB</kbd> Frame / cargo</span></div>\n<div id=	><span><kbd>↑ ↓ ← →</kbd> 检视船架</span><span><kbd>TAB</kbd> 船架／货舱</span></div>\n<div id=	><span><kbd>↑ ↓ ← →</kbd> Inspect the frame</span><span><kbd>TAB</kbd> Frame / c
+1998	LITERAL	>FINISH FROM HELM // HARBOR WORK LOCKED</span><br>':vermilionBlocksDastgerdService()?dock+='<span class=	>请在舵位完成 // 港务作业已锁定</span><br>':vermilionBlocksDastgerdService()?dock+='<span class=	>FINISH FROM HELM // HARBOR WORK LOCKED</span><br>':vermilionBlocksDastgerdServi
+367	LITERAL	><span></span><span></span><span>NAME</span><span>STATE</span><span>ZONE</span></div>\n<div class=	><span></span><span></span><span>姓名</span><span>状态</span><span>舱区</span></div>\n<div class=	><span></span><span></span><span>NAME</span><span>STATE</span><span>ZONE</span><
+726	LITERAL	><kbd>TAB</kbd> Frame / cargo<br><kbd>↑ ↓ ← →</kbd> Move between parts</p></div>');if(part.kind===	><kbd>TAB</kbd> 船架／货舱<br><kbd>↑ ↓ ← →</kbd> 在部件间移动</p></div>');if(part.kind===	><kbd>TAB</kbd> Frame / cargo<br><kbd>↑ ↓ ← →</kbd> Move between parts</p></div>
+1927	LITERAL	>ABLAHSHIKAR MANUAL FEED</button></section></div>`}function renderWarrantSummary(r){if(!r)return	>阿布拉之猎人工投料</button></section></div>`}function renderWarrantSummary(r){if(!r)return'	>ABLAHSHIKAR MANUAL FEED</button></section></div>`}function renderWarrantSummary
+1917	LITERAL	><kbd>O</kbd><span>bait</span></span></div></section><section><b>WATCH</b><br><div class=	><kbd>O</kbd><span>诱饵</span></span></div></section><section><b>更次</b><br><div class=	><kbd>O</kbd><span>bait</span></span></div></section><section><b>WATCH</b><br><d
+735	LITERAL	><kbd>ENTER</kbd><span>Begin ${workWord.toLowerCase()}</span></button><button type=	><kbd>ENTER</kbd><span>开始${workWord.toLowerCase()}</span></button><button type=	><kbd>ENTER</kbd><span>Begin ${workWord.toLowerCase()}</span></button><button ty
+401	LITERAL	><span>[↑/↓] SELECT // [1-9,0] INDEX</span></div></section>\n</main>\n<div class=	><span>[↑/↓] 选择 // [1-9,0] 索引</span></div></section>\n</main>\n<div class=	><span>[↑/↓] SELECT // [1-9,0] INDEX</span></div></section>\n</main>\n<div class
+2047	LITERAL	>A crash mark scars the slate for as long as you stare.</span><br><button class=	>只要你凝视着，石板上便始终留着一道撞痕。</span><br><button class=	>A crash mark scars the slate for as long as you stare.</span><br><button class=
+2041	LITERAL	>${decoys}</span>${legacyLine}${dlegLine}${handLine}<br>Quay Roll: <span class=	>${decoys}</span>${legacyLine}${dlegLine}${handLine}<br>港口名册：<span class=	>${decoys}</span>${legacyLine}${dlegLine}${handLine}<br>Quay Roll: <span class=
+1679	LITERAL	Hooks sank into this ${s.depth} wreck: ${s.hazard} ahead. Choose G, V, or C.	钩索沉入了这处 ${s.depth} 残骸：前方有 ${s.hazard}。请择一执行：G、V 或 C。	Hooks sank into this ${s.depth} wreck: ${s.hazard} ahead. Choose G, V, or C.
+1909	LITERAL	><kbd>W<i>·</i>A<i>·</i>S<i>·</i>D</kbd><span>helm</span></span><span class=	><kbd>W<i>·</i>A<i>·</i>S<i>·</i>D</kbd><span>操舵</span></span><span class=	><kbd>W<i>·</i>A<i>·</i>S<i>·</i>D</kbd><span>helm</span></span><span class=
+2172	LITERAL	[ IMPROVISED RESTRAINT UNAVAILABLE // NO STRUCTURAL ANCHOR POINTS IN RANGE ]	[ 临时束缚不可用 // 射程内无结构锚点 ]	[ IMPROVISED RESTRAINT UNAVAILABLE // NO STRUCTURAL ANCHOR POINTS IN RANGE ]
+732	LITERAL	><h3>${workWord} load</h3><p>${cargoVisual?escapeHtml(cargoVisual.label):	><h3>${workWord} 载荷</h3><p>${cargoVisual?escapeHtml(cargoVisual.label):	><h3>${workWord} load</h3><p>${cargoVisual?escapeHtml(cargoVisual.label):
+1906	LITERAL	>PILOT BOOK [?]</div>'}function renderPilotBookPage(){return`<div class=	>领航书 [?]</div>'}function renderPilotBookPage(){return`<div class=	>PILOT BOOK [?]</div>'}function renderPilotBookPage(){return`<div class=
+1956	LITERAL	Find a fresh <span class="rust">%</span> wreck and press <kbd>G</kbd>.	寻找一具新鲜的 <span class="rust">%</span> 残骸并按下 <kbd>G</kbd>。	Find a fresh <span class="rust">%</span> wreck and press <kbd>G</kbd>.
+2017	LITERAL	<button onclick="etchMooringRegister()">Etch mooring mark</button><br>	<button onclick="etchMooringRegister()">铭刻系泊记录</button><br>	<button onclick="etchMooringRegister()">Etch mooring mark</button><br>
+734	LITERAL	>Use the arrow keys to choose a position on the frame.</p><div class=	>使用方向键在船架上选定位置。</p><div class=	>Use the arrow keys to choose a position on the frame.</p><div class=
+1925	LITERAL	><kbd>Z</kbd><span>deeds</span></span></div></section><section class=	><kbd>Z</kbd><span>契约录</span></span></div></section><section class=	><kbd>Z</kbd><span>deeds</span></span></div></section><section class=
+1965	LITERAL	).innerHTML=`<b>Goal</b><br>${mainGoal}${salvageText}<br><span class=	).innerHTML=`<b>目标</b><br>${mainGoal}${salvageText}<br><span class=	).innerHTML=`<b>Goal</b><br>${mainGoal}${salvageText}<br><span class=
+1994	LITERAL	><span>BRACE BANK</span><span>B // AUTO-BRACE</span></div><div class=	><span>加固储备</span><span>B // 自动加固</span></div><div class=	><span>BRACE BANK</span><span>B // AUTO-BRACE</span></div><div class=
+2075	LITERAL	>%</span> fresh wreck</div>${armamentariumConditionHtml()}<div class=	>%</span> 新鲜残骸</div>${armamentariumConditionHtml()}<div class=	>%</span> fresh wreck</div>${armamentariumConditionHtml()}<div class=
+395	LITERAL	>KNOWN / HISTORY // Significant changes only.</div></div><div class=	>已知／履历 // 仅记重大变动。</div></div><div class=	>KNOWN / HISTORY // Significant changes only.</div></div><div class=
+2596	LITERAL	>ENTRY</span><span>${ENTRY_LABEL[p.entry.source]}</span><span class=	>入伍</span><span>${ENTRY_LABEL[p.entry.source]}</span><span class=	>ENTRY</span><span>${ENTRY_LABEL[p.entry.source]}</span><span class=
+2716	LITERAL	>INVERT THE HOURGLASS</span></button></article></div>\r\n<button id=	>倒转沙漏</span></button></article></div>\r\n<button id=	>INVERT THE HOURGLASS</span></button></article></div>\r\n<button id=
+372	LITERAL	>[C] CARGO</button></div></div>\n</div></section>\n<section class=	>[C] 货舱</button></div></div>\n</div></section>\n<section class=	>[C] CARGO</button></div></div>\n</div></section>\n<section class=
+2170	LITERAL	[ EXTRACTION ABORTED // NO LIVING PERSONNEL RECOVERED FROM WRECK ]	[ 撤离中止 // 未能从残骸中救出任何活人 ]	[ EXTRACTION ABORTED // NO LIVING PERSONNEL RECOVERED FROM WRECK ]
+397	LITERAL	>[→] PAGE</button> </div></div></div></section>\n<section class=	>[→] 下一页</button> </div></div></div></section>\n<section class=	>[→] PAGE</button> </div></div></div></section>\n<section class=
+2065	LITERAL	>V</span> Men of the Vane<br>W Dogs Without Shoes · <span class=	>V</span> 旋羽之人<br>W 赤足之犬 · <span class=	>V</span> Men of the Vane<br>W Dogs Without Shoes · <span class=
+2723	LITERAL	>INVERT</span></span></button></div></section></div>\r\n<img id=	>倒转</span></span></button></div></section></div>\r\n<img id=	>INVERT</span></span></button></div></section></div>\r\n<img id=
+2691	LITERAL	>THE ABLAHSHIKAR</p><h1>MOORING MARKS</h1></div><nav class=	>阿布拉之猎</p><h1>系泊记录</h1></div><nav class=	>THE ABLAHSHIKAR</p><h1>MOORING MARKS</h1></div><nav class=
+1923	LITERAL	><kbd>F</kbd><span>contact glass</span></span><span class=	><kbd>F</kbd><span>接舷窥镜</span></span><span class=	><kbd>F</kbd><span>contact glass</span></span><span class=
+1919	LITERAL	><kbd>I</kbd><span>strike glass</span></span><span class=	><kbd>I</kbd><span>敲击窥镜</span></span><span class=	><kbd>I</kbd><span>strike glass</span></span><span class=
+2034	LITERAL	>${world.kavverMood}</span><span>NESTS</span><span class=	>${world.kavverMood}</span><span>鸟巢</span><span class=	>${world.kavverMood}</span><span>NESTS</span><span class=
+402	LITERAL	>[1-9,0] OPEN // [←/→] PAGE // [C] CARGO</span><span id=	>[1-9,0] 打开 // [←/→] 翻页 // [C] 货舱</span><span id=	>[1-9,0] OPEN // [←/→] PAGE // [C] CARGO</span><span id=
+1762	LITERAL	 autofocus>Leave interrupted work</button> <button type=	 autofocus>离开中断作业</button> <button type=	 autofocus>Leave interrupted work</button> <button type=
+1912	LITERAL	><kbd>G</kbd><span>hook / haul</span></span><span class=	><kbd>G</kbd><span>下钩／起吊</span></span><span class=	><kbd>G</kbd><span>hook / haul</span></span><span class=
+1924	LITERAL	><kbd>R</kbd><span>frame table</span></span><span class=	><kbd>R</kbd><span>船架台</span></span><span class=	><kbd>R</kbd><span>frame table</span></span><span class=
+2036	LITERAL	>${world.fishAlarm}</span><span>NOISE</span><span class=	>${world.fishAlarm}</span><span>噪音</span><span class=	>${world.fishAlarm}</span><span>NOISE</span><span class=
+2701	LITERAL	></span><small>hourglasses</small></dd></div><div class=	></span><small>沙漏</small></dd></div><div class=	></span><small>hourglasses</small></dd></div><div class=
+1920	LITERAL	><kbd>J</kbd><span>cast cargo</span></span><span class=	><kbd>J</kbd><span>抛货</span></span><span class=	><kbd>J</kbd><span>cast cargo</span></span><span class=
+1911	LITERAL	><kbd>E</kbd><span>starboard</span></span><span class=	><kbd>E</kbd><span>右舷</span></span><span class=	><kbd>E</kbd><span>starboard</span></span><span class=
+1913	LITERAL	><kbd>V</kbd><span>send crew</span></span><span class=	><kbd>V</kbd><span>派人</span></span><span class=	><kbd>V</kbd><span>send crew</span></span><span class=
+1914	LITERAL	><kbd>C</kbd><span>cut line</span></span><span class=	><kbd>C</kbd><span>断缆</span></span><span class=	><kbd>C</kbd><span>cut line</span></span><span class=
+1983	LITERAL	><span>FITTED</span></div>${activeRefit?`<span class=	><span>已装</span></div>${activeRefit?`<span class=	><span>FITTED</span></div>${activeRefit?`<span class=
+2037	LITERAL	>${world.noise}</span><span>MARKED</span><span class=	>${world.noise}</span><span>标记</span><span class=	>${world.noise}</span><span>MARKED</span><span class=
+2038	LITERAL	>${world.marked}</span><span>SIGHT</span><span class=	>${world.marked}</span><span>视距</span><span class=	>${world.marked}</span><span>SIGHT</span><span class=
+2057	LITERAL	))}}.innerHTML=`<b>FIELD ARMAMENTARIUM</b><div class=	))}}.innerHTML=`<b>战地军械录</b><div class=	))}}.innerHTML=`<b>FIELD ARMAMENTARIUM</b><div class=
+337	LITERAL	 hidden>Improvise Restraint</button>\n<button class=	 hidden>权宜捆缚</button>\n<button class=	 hidden>Improvise Restraint</button>\n<button class=
+409	LITERAL	><kbd>R</kbd> Return to the helm <span aria-hidden=	><kbd>R</kbd> 返回舵位 <span aria-hidden=	><kbd>R</kbd> Return to the helm <span aria-hidden=
+1921	LITERAL	><kbd>H</kbd><span>tether</span></span><span class=	><kbd>H</kbd><span>系索</span></span><span class=	><kbd>H</kbd><span>tether</span></span><span class=
+2064	LITERAL	>B</span> Brass Limb · S Sullen Cord · <span class=	>B</span> 黄铜肢 · S 愠索 · <span class=	>B</span> Brass Limb · S Sullen Cord · <span class=
+2709	LITERAL	><dt>What remaineth of thy life:</dt> <dd><span id=	><dt>尔所余之寿算：</dt> <dd><span id=	><dt>What remaineth of thy life:</dt> <dd><span id=
+1915	LITERAL	><kbd>B</kbd><span>brace</span></span><span class=	><kbd>B</kbd><span>加固</span></span><span class=	><kbd>B</kbd><span>brace</span></span><span class=
+1918	LITERAL	><kbd>Y</kbd><span>decoy</span></span><span class=	><kbd>Y</kbd><span>假靶</span></span><span class=	><kbd>Y</kbd><span>decoy</span></span><span class=
+1922	LITERAL	><kbd>L</kbd><span>flare</span></span><span class=	><kbd>L</kbd><span>信号弹</span></span><span class=	><kbd>L</kbd><span>flare</span></span><span class=
+2031	LITERAL	><b>Water Mood</b>${harborTemperHtml()}<div class=	><b>水性</b>${harborTemperHtml()}<div class=	><b>Water Mood</b>${harborTemperHtml()}<div class=
+2595	LITERAL	>ORIGIN</span><span>${p.origin}</span><span class=	>出身</span><span>${p.origin}</span><span class=	>ORIGIN</span><span>${p.origin}</span><span class=
+2597	LITERAL	>NATURE</span><span>${p.nature}</span><span class=	>性情</span><span>${p.nature}</span><span class=	>NATURE</span><span>${p.nature}</span><span class=
+2711	LITERAL	></span></dd></div>\r\n<div><dt>Silver</dt><dd id=	></span></dd></div>\r\n<div><dt>银币</dt><dd id=	></span></dd></div>\r\n<div><dt>Silver</dt><dd id=
+341	LITERAL	>Song of the Pure-Blood</cite></figure>\n<div id=	>纯血之歌</cite></figure>\n<div id=	>Song of the Pure-Blood</cite></figure>\n<div id=
+398	LITERAL	>SHIP STORES // ALLOCATION</div></div><div class=	>船用物资 // 配给</div></div><div class=	>SHIP STORES // ALLOCATION</div></div><div class=
+1910	LITERAL	><kbd>Q</kbd><span>port</span></span><span class=	><kbd>Q</kbd><span>左舷</span></span><span class=	><kbd>Q</kbd><span>port</span></span><span class=
+1916	LITERAL	><kbd>T</kbd><span>vent</span></span><span class=	><kbd>T</kbd><span>泄压</span></span><span class=	><kbd>T</kbd><span>vent</span></span><span class=
+758	LITERAL	>No repairs needed.</p>'):actionRows.push(order(	>无需修缮。</p>'):actionRows.push(order(	>No repairs needed.</p>'):actionRows.push(order(
+1634	LITERAL	><b>ABLAHSHIKAR MANUAL FEED</b></div><pre class=	><b>阿布拉之猎人工投料</b></div><pre class=	><b>ABLAHSHIKAR MANUAL FEED</b></div><pre class=
+1988	LITERAL	><span>CARGO</span></div>LOOSE IRON <span class=	><span>货舱</span></div>散铁 <span class=	><span>CARGO</span></div>LOOSE IRON <span class=
+1997	LITERAL	>OPEN-WATER WORK UNDERWAY</span><br><span class=	>外海作业进行中</span><br><span class=	>OPEN-WATER WORK UNDERWAY</span><br><span class=
+349	LITERAL	>[ TAKE COMMAND ]</button></div><div aria-live=	>[ 接掌船舵 ]</button></div><div aria-live=	>[ TAKE COMMAND ]</button></div><div aria-live=
+405	LITERAL	><strong>Frame Table</strong></div><nav class=	><strong>船架台</strong></div><nav class=	><strong>Frame Table</strong></div><nav class=
+2035	LITERAL	>${fish}</span><span>ALARM</span><span class=	>${fish}</span><span>惊警</span><span class=	>${fish}</span><span>ALARM</span><span class=
+329	LITERAL	>SHALL THE TALE CEASE HERE?</div><div class=	>要退出游戏吗？</div><div class=	>SHALL THE TALE CEASE HERE?</div><div class=
+1972	LITERAL	>${player.scrap}</span> · Rope: <span class=	>${player.scrap}</span> · 绳索：<span class=	>${player.scrap}</span> · Rope: <span class=
+1973	LITERAL	>${player.rope}</span> · Flare: <span class=	>${player.rope}</span> · 信号弹：<span class=	>${player.rope}</span> · Flare: <span class=
+2713	LITERAL	><dt>The pull of Yonder</dt><dd><span class=	><dt>彼岸之牵引</dt><dd><span class=	><dt>The pull of Yonder</dt><dd><span class=
+347	LITERAL	>WELCOME TO THE CANDLE SEA</div><div class=	>欢迎来到万烛海</div><div class=	>WELCOME TO THE CANDLE SEA</div><div class=
+1082	LITERAL	>Nīðer. Nīðer. Nīðer.</span>','<span style=	>沉沦。沉沦。沉沦。</span>','<span style=	>Nīðer. Nīðer. Nīðer.</span>','<span style=
+2033	LITERAL	>${kav}</span><span>MOOD</span><span class=	>${kav}</span><span>性情</span><span class=	>${kav}</span><span>MOOD</span><span class=
+387	LITERAL	>CARGO</button></div>\n</div>\n<div class=	>货舱</button></div>\n</div>\n<div class=	>CARGO</button></div>\n</div>\n<div class=
+1764	LITERAL	>Open mooring marks</button> <button type=	>打开系泊记录</button> <button type=	>Open mooring marks</button> <button type=
+408	LITERAL	>Inspect part</button></nav><button type=	>检视部件</button></nav><button type=	>Inspect part</button></nav><button type=
+1763	LITERAL	>Retry harbor work</button> <button type=	>重试港务作业</button> <button type=	>Retry harbor work</button> <button type=
+2695	LITERAL	>ETCH</button></nav></header>\r\n<div id=	>铭刻</button></nav></header>\r\n<div id=	>ETCH</button></nav></header>\r\n<div id=
+1989	LITERAL	}<br>${cargoBench?`ON BENCH <span class=	}<br>${cargoBench?`在工作台 <span class=	}<br>${cargoBench?`ON BENCH <span class=
+2072	LITERAL	>x</span> burning decoy</div><div class=	>x</span> 燃烧假靶</div><div class=	>x</span> burning decoy</div><div class=
+1907	LITERAL	><b>PILOT BOOK [?]</b></div><div class=	><b>领航书 [?]</b></div><div class=	><b>PILOT BOOK [?]</b></div><div class=
+2067	LITERAL	>?</span> heard engine</div><div class=	>?</span> 听见引擎声</div><div class=	>?</span> heard engine</div><div class=
+2026	LITERAL	).innerHTML=`<b>Zone</b>: <span class=	).innerHTML=`<b>海域</b>：<span class=	).innerHTML=`<b>Zone</b>: <span class=
+384	LITERAL	>SOMATIC / CONDITION</div><div class=	>躯体／状况</span><div class=	>SOMATIC / CONDITION</div><div class=
+1760	LITERAL	>Harbor work interrupted</h2><p role=	>港务作业中断</h2><p role=	>Harbor work interrupted</h2><p role=
+1992	LITERAL	}${player.kills?`<span>Sunk <b class=	}${player.kills?`<span>击沉 <b class=	}${player.kills?`<span>Sunk <b class=
+2712	LITERAL	><dt>Open wounds</dt><dd><span class=	><dt>未愈创口</dt><dd><span class=	><dt>Open wounds</dt><dd><span class=
+724	LITERAL	>Object under glass</div><div class=	>窥镜下的物件</div><div class=	>Object under glass</div><div class=
+1908	LITERAL	><section><b>HELM</b><br><div class=	><section><b>操舵</b><br><div class=	><section><b>HELM</b><br><div class=
+2062	LITERAL	>o</span> oil-lighter · <span class=	>o</span> 油驳船 · <span class=	>o</span> oil-lighter · <span class=
+2066	LITERAL	>4</span> Fourth Free · <span class=	>4</span> 第四自由佣兵团 · <span class=	>4</span> Fourth Free · <span class=
+407	LITERAL	>Whole vessel</button><button type=	>全舰概览</button><button type=	>Whole vessel</button><button type=
+1991	LITERAL	><span>SHIP BODY</span><span class=	><span>船体</span><span class=	><span>SHIP BODY</span><span class=
+2061	LITERAL	>m</span> fish barge · <span class=	>m</span> 渔驳船 · <span class=	>m</span> fish barge · <span class=
+335	LITERAL	>\n<b>HELM PLATES</b>\n<div class=	>\n<b>操舵面板</b>\n<div class=	>\n<b>HELM PLATES</b>\n<div class=
+2059	LITERAL	>YOUR HULL</span></div><div class=	>我方船体</span></div><div class=	>YOUR HULL</span></div><div class=
+2722	LITERAL	>CANCEL</span></button><button id=	>取消</span></button><button id=	>CANCEL</span></button><button id=
+2032	LITERAL	><span>KAVVERS</span><span class=	><span>卡弗鸟</span><span class=	><span>KAVVERS</span><span class=
+2040	LITERAL	)}</span><br>Decoys: <span class=	)}</span><br>假靶：<span class=	)}</span><br>Decoys: <span class=
+382	LITERAL	>NERVE RESPONSE</div><div class=	>神经反应</span><div class=	>NERVE RESPONSE</div><div class=
+399	LITERAL	>OBJECT DOSSIER</div><div class=	>物件档案</div><div class=	>OBJECT DOSSIER</div><div class=
+1766	LITERAL	>Quit now</button> <button type=	>立即退出</button> <button type=	>Quit now</button> <button type=
+2063	LITERAL	>s</span> skiff</div><div class=	>s</span> 轻舟</div><div class=	>s</span> skiff</div><div class=
+1231	LITERAL	>FORE-DECK VOX</div><div class=	>前甲板传声</span><div class=	>FORE-DECK VOX</div><div class=
+1968	LITERAL	}</span><br>Phase: <span class=	}</span><br>阶段：<span class=	}</span><br>Phase: <span class=
+2060	LITERAL	>r</span> raider · <span class=	>r</span> 袭击艇 · <span class=	>r</span> raider · <span class=
+2069	LITERAL	>k</span> kavver · <span class=	>k</span> 卡弗鸟 · <span class=	>k</span> kavver · <span class=
+2320	LITERAL	Captain? I... the angle is set.	“船长？我……角度已经校好了。”	Captain? I... the angle is set.
+2700	LITERAL	><dt>DURATION</dt><dd><span id=	><dt>时长</dt><dd><span id=	><dt>DURATION</dt><dd><span id=
+370	LITERAL	>[←] PAGE</button> <button id=	>[←] 上一页</button> <button id=	>[←] PAGE</button> <button id=
+371	LITERAL	>[→] PAGE</button> <button id=	>[→] 下一页</button> <button id=	>[→] PAGE</button> <button id=
+386	LITERAL	>APPENDIX</button> <button id=	>附录</button> <button id=	>APPENDIX</button> <button id=
+389	LITERAL	>INTERVENTION</span><span id=	>处置</span><span id=	>INTERVENTION</span><span id=
+1521	LITERAL	>DEED ETCHED</div><div class=	>契书已铭刻</div><div class=	>DEED ETCHED</div><div class=
+2068	LITERAL	>f</span> fish · <span class=	>f</span> 鱼群 · <span class=	>f</span> fish · <span class=
+2070	LITERAL	>n</span> nest · <span class=	>n</span> 鸟巢 · <span class=	>n</span> nest · <span class=
+2071	LITERAL	>¤</span> bait · <span class=	>¤</span> 诱饵 · <span class=	>¤</span> bait · <span class=
+2073	LITERAL	>≈</span> chop · <span class=	>≈</span> 碎浪 · <span class=	>≈</span> chop · <span class=
+2074	LITERAL	>#</span> reef · <span class=	>#</span> 暗礁 · <span class=	>#</span> reef · <span class=
+2693	LITERAL	>INVERT</button><span class=	>倒转</button><span class=	>INVERT</button><span class=
+3281	DATA:collision	Ablahshikar's collision load	阿布拉之猎的撞击负荷	Ablahshikar's collision load
+383	LITERAL	>PERMANENT</div><div class=	>永久伤痕</span><div class=	>PERMANENT</div><div class=
+2704	LITERAL	><dt>HULL</dt><dd><span id=	><dt>船体</dt><dd><span id=	><dt>HULL</dt><dd><span id=
+363	LITERAL	>PERSONNEL</span><span id=	>船员</span><span id=	>PERSONNEL</span><span id=
+3280	DATA:failure	Ablahshikar's tether whip	阿布拉之猎的系索抽打	Ablahshikar's tether whip
+380	LITERAL	>RATING</div><div class=	>评定</span><div class=	>RATING</div><div class=
+377	LITERAL	>KNOWN</div><div class=	>已知</span><div class=	>KNOWN</div><div class=
+2707	LITERAL	><dt>SCRAP</dt><dd id=	><dt>废料</dt><dd id=	><dt>SCRAP</dt><dd id=
+2717	LITERAL	>RETURN</button><p id=	>返回</button><p id=	>RETURN</button><p id=
+2971	DATA:bed	midship machinery bay	舯部轮机舱	midship machinery bay
+1971	LITERAL	>Scrap: <span class=	>废料：<span class=	>Scrap: <span class=
+2039	LITERAL	>Forts: <span class=	>海堡：<span class=	>Forts: <span class=
+2970	DATA:room	starboard gun room	右舷炮舱	starboard gun room
+4544	DATA:scuttle	flood-cock scuttle	开阀自沉	flood-cock scuttle
+1234	LITERAL	Princess Royal\'s	长公主号	Princess Royal\'s
+2085	LITERAL	TALLEST FRIEND	最高的朋友	TALLEST FRIEND
+2974	DATA:LOST	HULL BELOW 15%	船体完整度低于 15%	HULL BELOW 15%
+3867	DATA:COMPLETE	WATCH COMPLETE	本更结束	WATCH COMPLETE
+3965	DATA:rig	reckoning lost	航迹迷失	reckoning lost
+3858	DATA:GUN	STARBOARD GUN	右舷火炮	STARBOARD GUN
+2084	LITERAL	LOUD FRIENDS	吵闹的朋友	LOUD FRIENDS
+2982	DATA:PASS	TACTICAL LEG	战术航段	TACTICAL LEG
+4503	DATA:corpse	fresh corpse	新鲜尸体	fresh corpse
+3262	DATA:base	a crew hand	一名船员的手	a crew hand
+3375	DATA:caught	blow caught	吃了一记重击	blow caught
+3864	DATA:CONTACT	OBSERVATION	抵近观察	OBSERVATION
+3966	DATA:fuel	tongue tied	舌僵难言	tongue tied
+4474	DATA:HOURGLASS	HOURGLASSES	沙漏	HOURGLASSES
+1961	LITERAL	open water	开阔水域	open water
+3806	DATA:DAMAGED	FUNCTIONAL	运转正常	FUNCTIONAL
+3969	DATA:wreck	wreck mass	残骸堆	wreck mass
+4469	DATA:REFIT	FRAME WORK	船架整修	FRAME WORK
+5028	DATA:cause	 in action	（战斗中）	 in action
+2953	DATA:NEW_CONTACT	STEADYING	稳定中	STEADYING
+3859	DATA:PORT	STARBOARD	右舷	STARBOARD
+4994	DATA:CONFISCATED	RECLAIMED	已收回	RECLAIMED
+2951	DATA:CHARGING	ENGAGING	交战中	ENGAGING
+2977	DATA:FLIGHT	SUBMERGE	下潜	SUBMERGE
+3866	DATA:DISENGAGING	SECURING	正在稳固系留	SECURING
+4995	DATA:CONFISCATED	REPLACED	已替换	REPLACED
+2083	LITERAL	FRIENDS	朋友	FRIENDS
+2952	DATA:POSITION	PASSING	经过中	PASSING
+2975	DATA:EJECTION	SINKING	沉没中	SINKING
+3376	DATA:LOOSE	MISSING	缺失	MISSING
+3801	DATA:ALREADY_LINKED	CLAIMED	已认领	CLAIMED
+3873	DATA:status	ABORTED	已中止	ABORTED
+4991	DATA:HIGH	VISIBLE	可见	VISIBLE
+4996	DATA:ARRIVAL	CRAVING	渴求	CRAVING
+2923	DATA:DEEP	BRIDGE	舰桥	BRIDGE
+2979	DATA:PATROL	RAIDER	袭击舰	RAIDER
+5001	DATA:ARRIVAL	NORMAL	正常	NORMAL
+2915	DATA:SUNK	BASIN	港池	BASIN
+2969	DATA:PAUSED	HULL 	船体 	HULL 
+3854	DATA:BREAK	ORBIT	盘旋轨道	ORBIT
+3874	DATA:RAM	PRIME	撞角	PRIME
+4448	DATA:SERIOUS	MINOR	轻伤	MINOR
+4470	DATA:PART	PARTS	部件	PARTS
+615	LITERAL	Crew	船员	Crew
+2824	DATA:COOL	HOLD	货舱	HOLD
+3853	DATA:PORT	STAR	右舷	STAR
+4471	DATA:part	The 	这	The 
+4473	DATA:GRAFT	WELD	焊接	WELD
+3879	DATA:FLOCK	BIO	生物	BIO
+3863	DATA:MAIN	BR	分支	BR
