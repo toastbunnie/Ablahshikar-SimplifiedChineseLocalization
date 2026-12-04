@@ -346,7 +346,7 @@ id	kind	count	en	zh
 345	LITERAL	1	></canvas><div aria-labelledby=	
 346	LITERAL	1	 hidden id=	
 347	LITERAL	1	>WELCOME TO THE CANDLE SEA</div><div class=	>欢迎来到烛海</div><div class=
-348	LITERAL	1	><p>From this watch you may steer where you please, trade with the harbors, and decide which quarrels merit powder. Scrap makes the voyage alive and may satisfy the city of Dastgerd, who wants twelve scrap by the date on the Watch Slate. Captains unwilling to pay may discover less courteous arrangements.</p><p>The Chainwater is crowded with armed powers pursuing fortunes of their own. A weak rival can end as salvage, while survivors may join the crew. A harbor welcoming Ablahshikar today may fear it tomorrow.</p><p>WASD or the arrows change course, Q/E fire the batteries, G lowers the hook beside wreckage, and Space spends an hourglass.</p><p>A fixed nearby contact unlocks F for the bridge. Q/E still fire from the chart; closing enemies warn before forcing contact. P opens Personnel, where the crew becomes far less anonymous. R opens the Frame Table.</p><p>When in doubt, open the Pilot Book [?]. When still in doubt, make a decision anyway.</p></div><button class=	><p>自此更起，你可随心驶向任何水域，与各处港口通商，至于哪些龃龉值得耗费火药，亦由你自行裁夺。废料维系着航程生机，也可用来满足王城的索求——王城要在更次石板所记的期限前收齐十二份废料。不肯缴付的船长，便会见识到不那么礼貌的章程。</p><p>链水之上遍布武装势力，各自追逐前程。弱小的对手可沦为打捞残骸，生还者或可收入麾下。今日敞门迎候“阿布拉之猎”的港口，明日或许便会对她心生畏惧。</p><p>WASD 或方向键转向，Q／E 两侧炮列开火，G 于残骸旁下钩，空格键消耗一具沙漏。</p><p>近旁固定目标可按 F 启用舰桥接舷。海图上仍可按 Q／E 开炮；逼近的敌舰在强行接舷前会发出警示。按 P 打开船员名录，船员于此不再只是无名之辈。按 R 打开船架台。</p><p>遇事未决，且翻阅领航簿 [?]。若仍无定夺，亦须自行决断。</p></div><button class=
+348	LITERAL	1	><p>From this watch you may steer where you please, trade with the harbors, and decide which quarrels merit powder. Scrap makes the voyage alive and may satisfy the city of Dastgerd, who wants twelve scrap by the date on the Watch Slate. Captains unwilling to pay may discover less courteous arrangements.</p><p>The Chainwater is crowded with armed powers pursuing fortunes of their own. A weak rival can end as salvage, while survivors may join the crew. A harbor welcoming Ablahshikar today may fear it tomorrow.</p><p>WASD or the arrows change course, Q/E fire the batteries, G lowers the hook beside wreckage, and Space spends an hourglass.</p><p>A fixed nearby contact unlocks F for the bridge. Q/E still fire from the chart; closing enemies warn before forcing contact. P opens Personnel, where the crew becomes far less anonymous. R opens the Frame Table.</p><p>When in doubt, open the Pilot Book [?]. When still in doubt, make a decision anyway.</p></div><button class=	><p>自此更起，你可随心驶向任何水域，与各处港口通商，至于哪些龃龉值得耗费火药，亦由你自行裁夺。废料维系着航程生机，也可用来满足王城的索求——王城要在更次石板所记的期限前收齐十二份废料。不肯缴付的船长，便会见识到不那么礼貌的章程。</p><p>链水之上遍布武装势力，各自追逐前程。弱小的对手可沦为打捞残骸，生还者或可收入麾下。今日敞门迎候“阿布拉之猎”的港口，明日或许便会对她心生畏惧。</p><p>WASD 或方向键转向，Q／E 两侧炮列开火，G 于残骸旁下钩，空格键消耗一具沙漏。</p><p>近旁固定目标可按 F 启用舰桥接舷。海图上仍可按 Q／E 开炮；逼近的敌舰在强行接舷前会发出警示。按 P 打开船员名录，船员于此不再只是无名之辈。按 R 打开装配台。</p><p>遇事未决，且翻阅领航簿 [?]。若仍无定夺，亦须自行决断。</p></div><button class=
 349	LITERAL	1	>[ TAKE COMMAND ]</button></div><div aria-live=	>[ 接掌船舵 ]</button></div><div aria-live=
 350	LITERAL	1	></div></div>\n<div hidden=	
 351	LITERAL	4	></div>\n<div aria-live=	
@@ -403,7 +403,7 @@ id	kind	count	en	zh
 402	LITERAL	1	>[1-9,0] OPEN // [←/→] PAGE // [C] CARGO</span><span id=	>[1-9,0] 打开 // [←/→] 翻页 // [C] 货舱</span><span id=
 403	LITERAL	1	></span></div>\n</div></div>\n</div>\n<div aria-hidden=	
 404	LITERAL	1	>\n<header id=	
-405	LITERAL	1	><strong>Frame Table</strong></div><nav class=	><strong>船架台</strong></div><nav class=
+405	LITERAL	1	><strong>Frame Table</strong></div><nav class=	><strong>装配台</strong></div><nav class=
 406	LITERAL	2	><button type=	
 407	LITERAL	1	>Whole vessel</button><button type=	>全舰概览</button><button type=
 408	LITERAL	1	>Inspect part</button></nav><button type=	>检视部件</button></nav><button type=
@@ -522,7 +522,7 @@ id	kind	count	en	zh
 521	LITERAL	1	WELCOME TO THE DASTGERD CHAINWATER	欢迎来到王城链水
 522	LITERAL	1	From this watch you may steer where you please, trade with the harbors, and decide which quarrels merit powder. Scrap makes the voyage alive and may satisfy the city of Dastgerd, who wants twelve scrap by the date on the Watch Slate. Captains unwilling to pay may discover less courteous arrangements.	自此更起，你可随心驶向任何水域，与各处港湾通商，至于哪些龃龉值得耗费火药，亦由你自行裁夺。废料维系着航程生机，也可用来满足王城的索求——王城要在值更板标明的期限前收齐十二份废料。不肯缴付的船长，便会见识到不那么礼貌的章程。
 523	LITERAL	1	The Chainwater is crowded with armed powers pursuing fortunes of their own. A weak rival can end as salvage, while survivors may join the crew. A harbor welcoming Ablahshikar today may fear it tomorrow.	链水上挤满了各怀野心的武装势力。弱小的对手会沦为打捞残骸，幸存者则可能加入你的船班。今日迎候“阿布拉之猎”的港湾，明日便可能对你心生畏惧。
-524	LITERAL	1	WASD or the arrows change course, G lowers the hook beside wreckage, and Space spends an hourglass. P opens Personnel, where the crew becomes far less anonymous. R opens the Frame Table.	按 WASD 或方向键改变航向，在残骸旁按 G 放下吊钩，按空格键消耗一沙漏。按 P 打开船员名册，那些模糊的人影自会显出各自面目；按 R 打开船架图谱。
+524	LITERAL	1	WASD or the arrows change course, G lowers the hook beside wreckage, and Space spends an hourglass. P opens Personnel, where the crew becomes far less anonymous. R opens the Frame Table.	按 WASD 或方向键改变航向，在残骸旁按 G 放下吊钩，按空格键消耗一沙漏。按 P 打开人员名册，那些模糊的人影自会显出各自面目；按 R 打开骨架装配台。
 525	LITERAL	1	When in doubt, open the Pilot Book [?]. When still in doubt, make a decision anyway.	遇事未决，且翻阅领航簿 [?]。若仍无定夺，亦须自行决断。
 526	LITERAL	1	TAKE COMMAND	接掌舵盘
 527	LITERAL	1	),h=terminalVisualHash(typeof turn===	
@@ -1190,7 +1190,7 @@ id	kind	count	en	zh
 1189	LITERAL	2	THE FIRST TO NOTICE	第一个察觉
 1190	LITERAL	2	They're staring somewhere.\n\n“What are you looking at?” you ask.\n\n“Where it will happen.”	他们正死死盯着某处。\n\n“你们在看什么？”你问道。\n\n“看那件事将要发生的地方。”
 1191	LITERAL	2	SOMETHING ELSE CAME ABOARD	另有他物登船
-1192	LITERAL	2	The atmosphere suggests a massive miscalculation. The dread creeping up your spine tells you the manifest is a lie. You counted the heads. You counted the grafted appendages. You haven't bolted any new meat to the Ablahshikar, which means an invisible presence has slipped through and taken up residence on your ship. It won't eat your rations, but it’s squatting right there.	空气里的气氛暗示着一桩巨大的误算。顺着脊梁往上爬的寒意告诉你，船员名册在撒谎。你点过人头，你点过嫁接的肢体，你并未往“阿布拉之猎”上铆接任何新肉块——这意味着某个看不见的存在已经溜了进来，在你船上落了脚。它不会偷吃你的口粮，但它就蹲在那儿。
+1192	LITERAL	2	The atmosphere suggests a massive miscalculation. The dread creeping up your spine tells you the manifest is a lie. You counted the heads. You counted the grafted appendages. You haven't bolted any new meat to the Ablahshikar, which means an invisible presence has slipped through and taken up residence on your ship. It won't eat your rations, but it’s squatting right there.	空气里的气氛暗示着一桩巨大的误算。顺着脊梁往上爬的寒意告诉你，人员名册在撒谎。你点过人头，你点过嫁接的肢体，你并未往“阿布拉之猎”上铆接任何新肉块——这意味着某个看不见的存在已经溜了进来，在你船上落了脚。它不会偷吃你的口粮，但它就蹲在那儿。
 1193	LITERAL	2	“There were [number] of us yesterday.”\n\n“There are [number] now.”\n\n“No, Captain,” they look around the compartment. “There are [number] people.”	“昨天咱们这儿还是 [number] 个人。”\n\n“现在也是 [number] 个。”\n\n“不，船长，”他们环顾舱室。“现在是 [number] 个 *人*。”
 1194	LITERAL	2	SHE REMEMBERS	她仍记得
 1195	LITERAL	2	Water is supposed to kill you. It finds a weakness in the keel, it rushes into the bilge, and you drown in it. Oops, hydrodynamics took a holiday today. You can hear it out there, lapping against the ship frustrated. It wants to crush you, but the Lady said no, so you lot float in a tin can mashed together by a martyr's grace. Best not to think about what she is going to ask for in return.	水原该取你性命。它顺着龙骨的薄弱处钻进来，涌满底舱，把你淹死在里头。哎呀，流体力学今天休假去了。你能听见它在外头懊恼地拍打着船身。它想把你碾碎，可那位女士说了“不”，于是你们这群人便挤在一只靠殉道者恩典勉强捏合的铁皮罐子里随波漂浮。最好别去细想她日后会索要什么回报。
@@ -1922,7 +1922,7 @@ id	kind	count	en	zh
 1921	LITERAL	1	><kbd>H</kbd><span>tether</span></span><span class=	><kbd>H</kbd><span>系索</span></span><span class=
 1922	LITERAL	1	><kbd>L</kbd><span>flare</span></span><span class=	><kbd>L</kbd><span>信号弹</span></span><span class=
 1923	LITERAL	1	><kbd>F</kbd><span>contact glass</span></span><span class=	><kbd>F</kbd><span>接舷窥镜</span></span><span class=
-1924	LITERAL	1	><kbd>R</kbd><span>frame table</span></span><span class=	><kbd>R</kbd><span>船架台</span></span><span class=
+1924	LITERAL	1	><kbd>R</kbd><span>frame table</span></span><span class=	><kbd>R</kbd><span>装配台</span></span><span class=
 1925	LITERAL	1	><kbd>Z</kbd><span>deeds</span></span></div></section><section class=	><kbd>Z</kbd><span>契约录</span></span></div></section><section class=
 1926	LITERAL	1	).innerHTML}<button class=	
 1927	LITERAL	1	>ABLAHSHIKAR MANUAL FEED</button></section></div>`}function renderWarrantSummary(r){if(!r)return	>阿布拉之猎人工投料</button></section></div>`}function renderWarrantSummary(r){if(!r)return'
@@ -1951,7 +1951,7 @@ id	kind	count	en	zh
 1950	LITERAL	1	<span class="good">Firing-vane secured! The fortresses have our back.</span> Now march into Dastgerd while those colossal guns aim at the Governor’s adorable temple, something like that.	<span class="good">发火风向标到手！海堡已站在我们这边。</span>现在大摇大摆驶进王城吧，让那些巨炮瞄准总督可爱的神庙，诸如此类。
 1951	LITERAL	1	<span class="good">Bronze firing-vane aboard.</span> Rouse the sea-forts; Dastgerd swallows it only under guns.	<span class="good">青铜发火风向标已上船。</span>唤醒海堡；王城唯有在炮口之下才会吞下它。
 1952	LITERAL	1	<span class="good">The sea-forts heed our call.</span> Now? Winch that vane out of its <span class="rust">%</span> tomb.	<span class="good">海堡回应了我们的呼唤。</span>现在？将那枚风向标从它的 <span class="rust">%</span> 坟墓里绞上来吧。
-1953	LITERAL	1	A fire-array shard rattles in the hold. Fuse it at the frame table <kbd>R</kbd>: matrix <span class="warn">	一块火阵残片在货舱里作响。按 <kbd>R</kbd> 在船架台上熔接：矩阵 <span class="warn">
+1953	LITERAL	1	A fire-array shard rattles in the hold. Fuse it at the frame table <kbd>R</kbd>: matrix <span class="warn">	一块火阵残片在货舱里作响。按 <kbd>R</kbd> 在装配台上熔接：矩阵 <span class="warn">
 1954	LITERAL	1	Fire-matrix <span class="warn">	
 1955	LITERAL	1	/5</span>. More shards rust away in the sunken wrecks. Maybe five of those will rouse the sea-forts?	
 1956	LITERAL	1	Find a fresh <span class="rust">%</span> wreck and press <kbd>G</kbd>.	寻找一具新鲜的 <span class="rust">%</span> 残骸并按下 <kbd>G</kbd>。
@@ -3235,7 +3235,7 @@ id	kind	count	en	zh
 3234	DATA:name	2	Duo Diving Chamber	双人潜水舱
 3235	DATA:unknown	1	twin-pump diving chamber	双泵潜水舱
 3236	DATA:known	2	A chamber with speaking pipe, hand lamps and twin tread pumps above. Large enough for duo divers and a basket of tools.	一座配备传声管、手提灯与上方双踏泵的潜水舱。空间足够容下两名潜水员外加一篮工具。
-3237	DATA:name	2	Peacock Dentist Drill	孔雀牙医钻
+3237	DATA:name	2	Peacock Dentist Drill	孔雀牙钻
 3238	DATA:unknown	1	peacock-vane foot drill	孔雀羽瓣脚踏钻
 3239	DATA:found	2	Bartered from a court dentist for jars of quince paste.	用几罐榅桲膏从一位宫廷牙医那儿换来的。
 3240	DATA:known	2	A foot-driven drill with peacock-feather vanes and a reservoir for clove tincture.	一台带着孔雀羽瓣与丁香酊剂储槽的脚踏钻机。
@@ -3376,23 +3376,23 @@ id	kind	count	en	zh
 3375	DATA:caught	1	blow caught	吃了一记重击
 3376	DATA:LOOSE	2	MISSING	缺失
 3377	DATA:unknown	1	hot-water complex	热水综合体
-3378	DATA:unknown	1	peacock dentist drill	孔雀牙医钻
+3378	DATA:unknown	1	peacock dentist drill	孔雀牙钻
 3379	DATA:unknown	1	cordage gallery	索具廊
 3380	DATA:unknown	1	taste tube	味觉管
-3381	DATA:name	1	Algal Capillary Heat-Exchanger	藻类毛细换热器
-3382	DATA:unknown	1	algal capillary heat-exchanger	藻类毛细换热器
+3381	DATA:name	1	Algal Capillary Heat-Exchanger	藻类热交换器
+3382	DATA:unknown	1	algal capillary heat-exchanger	藻类热交换器
 3383	DATA:found	1	Bought from a peddler during the captain’s brief career in pears.	船长早年短暂贩卖梨子的营生里，从一名货郎手中买下。
 3384	DATA:known	1	A heat-exchanger packed with algal and capillaries.	一台塞满藻类与毛细管的换热器。
 3385	DATA:name	1	Ephemeris	星历表
 3386	DATA:found	1	Confiscated from a sausage maker convicted of unlawful astronomy.	从一名因私研星象罪成被捕的香肠匠手中没收。
 3387	DATA:known	1	A pewter nocturnal with paired lunar disks calendar ring calibrated against curing temperature as well as celestial motion. Grease improves the bearing unless flies discover it. ITCHING FOR THE COSMOS? HUNGRY FOR SECRETS? BORED OF THE SCRIPTURES? FEAST YOUR EYES! Spin the dials until the heavens align with your darkest fleshy cravings. THE CLIMAX! You are now navigating the deadly reefs by the constellation of the Lecherous Squid!	一具锡镴星夜仪，配有成对月盘与历法环，既按天象运转，也随腌渍温度校准。涂些油脂能叫轴承转得更顺，只要别招来苍蝇。渴望窥探寰宇吗？渴求秘辛吗？厌倦了经文教条吗？大饱眼福吧！拨动圆盘，直到天穹与你最幽暗的肉欲彼此对齐。高潮降临！此刻你正借着“好色乌贼座”的星象穿过致命暗礁！
-3388	DATA:name	1	Salt-Changing Writing Nozzle	变盐书写喷嘴
-3389	DATA:unknown	1	salt-changing writing nozzle	变盐书写喷嘴
+3388	DATA:name	1	Salt-Changing Writing Nozzle	变色墨水喷嘴
+3389	DATA:unknown	1	salt-changing writing nozzle	变色墨水喷嘴
 3390	DATA:known	1	A bladder-fed writing nozzle that changes ink color according to dissolved salt.	一只连着气囊的书写喷嘴，能随溶解盐分的多寡变幻墨色。
 3391	DATA:found	1	Won at a poetry contest judged by a tongueless jurist.	在一场由无舌法学家担任裁判的赛诗会上赢来的。
-3392	DATA:name	1	Porcelain Prosthetic Hand	瓷制义手
-3393	DATA:unknown	1	porcelain prosthetic hand	瓷制义手
-3394	DATA:known	1	A porcelain prosthetic hand fitted with interchangeable writing nibs.	一只可换装各色笔尖的瓷制义手。
+3392	DATA:name	1	Porcelain Prosthetic Hand	瓷质假手
+3393	DATA:unknown	1	porcelain prosthetic hand	瓷质假手
+3394	DATA:known	1	A porcelain prosthetic hand fitted with interchangeable writing nibs.	一只可换装各色笔尖的瓷质假手。
 3395	DATA:unknown	1	galvanic amber jar	电琥珀罐
 3396	DATA:name	1	Magnetotactic Azimuth Disk	趋磁方位盘
 3397	DATA:unknown	1	magnetotactic azimuth disk	趋磁方位盘
@@ -4867,7 +4867,7 @@ id	kind	count	en	zh
 4866	DATA:name	1	Jāburṣā Wayfarer Blanket	贾布尔萨行者毛毯
 4867	DATA:name	1	Under-Wharf Patch Blanket	码头下补丁毯
 4868	DATA:name	1	Ablahshikar Double Blanket	阿布拉之猎双面毯
-4869	DATA:FOUND	1	A wool blanket made in Orvenne. The yarn is loosely spun, and repeated brushing raises a dense layer of fine nap that swallows the palm when stroked. Dry weather makes it wonderfully prone to static. Tiny blue-white sparks skitter through the wool, so touching the wall before reaching for a door latch is considered common sense.	奥尔文出产的羊毛毯。纱线纺得疏松，反复刷洗后表面起了一层细密绒毛，手掌抚过几乎陷进其中。干燥天气里极易起静电，细小的蓝白火花在羊毛间窜来窜去，因此伸手去碰门闩前先摸一下墙壁，在当地算作常识。
+4869	DATA:FOUND	1	A wool blanket made in Orvenne. The yarn is loosely spun, and repeated brushing raises a dense layer of fine nap that swallows the palm when stroked. Dry weather makes it wonderfully prone to static. Tiny blue-white sparks skitter through the wool, so touching the wall before reaching for a door latch is considered common sense.	奥尔文出产的羊毛毯。纱线纺得疏松，反复梳理后表面起了一层细密绒毛，手掌抚过几乎陷进其中。干燥天气里极易起静电，细小的蓝白火花在羊毛间窜来窜去，因此伸手去碰门闩前先摸一下墙壁，在当地算作常识。
 4870	DATA:KNOWN	1	The label bears the name of La Veuve Joyeuse, an old Orvenne household-goods company.	标签上印着“风流寡妇”字号——那是一家历史悠久的奥尔文家居器物商行。
 4871	DATA:HISTORY	1	Local legend says Saint Safwan once took a ferry past the Orvenne coast and dropped his La Veuve Joyeuse into the sea. Soon afterward, a gigantic clam rose from the water, opened its shell, and asked, “Safwan. Did you lose the golden blanket, the silver blanket, or this La Veuve Joyeuse?”\n\nSafwan pointed to the last. “That one. Gold is too heavy, silver is too cold, and mine needs washing.” The clam admired his honesty and stuffed all three blankets into his arms.\n\nSafwan sold the golden blanket to repair the ferry, donated the silver blanket to a small chapel by the harbor, and went on sleeping under his own wool blanket. Orvenne children's versions tend to end at this point.\n\nTwo months later, the chapel discovered that its silver blanket had begun to lose color. The supposed silver thread was actually a secretion, and once damp it smelled strongly enough to drive prayer from the room. The clergy found Safwan and explained the problem. He listened.\n\n“Can we find the clam?”\n\nThe La Veuve Joyeuse trademark depicts Saint Safwan riding it. Some crew members bury a hand in the wool, rub for a while, then touch whoever happens to be nearby.	当地传说，圣萨夫万曾乘渡船经过奥尔文海岸，失手将自己的“风流寡妇”毛毯掉进了海里。没过多久，一只巨蛤浮出水面，张开贝壳问道：“萨夫万，你掉的是这条金毯子、这条银毯子，还是这条风流寡妇？”\n\n萨夫万指着最后一条说道：“那一条。金子太重，银子太凉，而我那条正该洗洗了。”巨蛤赞赏他的诚实，便将三条毯子一并塞进他怀里。\n\n萨夫万卖掉金毯修好了渡船，将银毯捐给港边一座小礼拜堂，自己依旧盖着原本那条羊毛毯过夜。奥尔文孩童口中流传的故事，通常到这儿也就结束了。\n\n两个月后，礼拜堂发觉那条银毯竟开始褪色。所谓的银线原是巨蛤的分泌物，一受潮便散发出刺鼻的腥气，熏得人连祷词都念不下去。神职人员找上萨夫万说明缘由。他静静听完，只问了一句。\n\n“咱们能找着那只巨蛤吗？”\n\n“风流寡妇”的商标上绘着圣萨夫万骑蛤而行的图样。有些船员总爱将一只手埋进羊毛里搓揉片刻，再去摸身边随便哪个倒霉蛋。
 4872	DATA:SHIPBOARD	1	Soft and pleasant in a dry cabin, though occasional static discharges are inevitable.	在干燥的舱室里盖着柔软惬意，只是偶尔难免会迸出几星静电。
@@ -6909,7 +6909,7 @@ id	kind	count	en	zh
 6908	DISPLAY:screen	1	Thermals are blank.	热量计失灵。
 6909	DISPLAY:screen	1	Fish	鱼群
 6910	MANUAL	1	Pay attention while you grip that wheel, as you are the beating heart of the Century Pact now. I highly recommend committing these procedures to memory; all of it comprises the Ablahshikar, and she is a fickle mistress.	握紧舵轮时留神些，如今你便是这百年契约搏动的心脏。劝你将这些规矩牢记在心——“阿布拉之猎”全由这些规矩拼成，而她向来喜怒无常。
-6911	MANUAL	1	Shall we cover the bare essentials? Muscling the ship's wheel-chain requires W, A, S, and D. When diplomacy fails us, Q unleashes the port artillery, whereas E grants the starboard battery permission to speak. Launch the hook with G! Then heave it back the moment it grabs a prize. Ordering a disposable brave soul over the rail for a salvage dive is done with V. Mind you, if that tether ever shudders with a hazard pulse... well, press C to sever the cord instantly. We cannot afford sentiment when the abyss stares back.\n\nDo shore up our failing bulkheads with B, lest we conclude our grand campaign in a spectacular fireball. Need to let out the boiling steam? T does that, but only after you recover the Heretic Mud Boiler. Fancy a bit of hunting? O tosses meat for the abyss. Alternatively, you might ignite a false-flare decoy near the colon-waters by hitting Y. You can give the pressure dial a solid strike with I, or tie off our mooring lines using H. If the gloom starts playing tricks on your mind, L launches an illumination flare soaring into the vault. Overburdened? J dumps your precious cargo over the rail.\n\nFor maintenance, R summons refit schematics. If you ever doubt your ownership, Z presents the vessel's deed plate for a thorough inspection. And Space... Space lets the moments slip forward. Do try to make them count.	先讲最要紧的吧？扳动舵链靠 W、A、S、D。外交手段失灵时，按 Q 轰出左舷火炮，按 E 则准许右舷炮位开口说话。按 G 甩出抓钩！钩住货色便即刻绞回；按 V 便能打发一名随时可弃的勇夫翻过船舷下潜打捞。切记，若是那根系索传来异样的灾厄震颤……立刻按 C 斩断缆绳。深渊回望之际，咱们可担待不起半点妇人之仁。\n\n勤按 B 加固摇摇欲坠的舱壁，免得这趟远航在一团绚烂火球里收场。想排掉沸腾蒸汽？按 T 即可，不过得等你先找回那座异端泥浆锅炉。手痒想狩猎？按 O 往深渊里抛掷肉饵；再不然，也可以在结肠水域近旁按 Y 点燃一盏诱饵假火。按 I 狠敲一下压力表，或者按 H 拴牢系泊缆绳。幽暗开始捉弄你的神智时，按 L 朝穹顶射出一发照明弹。嫌船太沉？按 J 便能将你的宝贝货物悉数抛下海去。\n\n整修船体时，按 R 唤出船架图谱。若是哪天怀疑起自己究竟算不算船主，按 Z 便能翻出船契铜牌仔细查验。至于空格键……空格键能让光阴一格格往前滑落。千万别白白糟蹋了。
+6911	MANUAL	1	Shall we cover the bare essentials? Muscling the ship's wheel-chain requires W, A, S, and D. When diplomacy fails us, Q unleashes the port artillery, whereas E grants the starboard battery permission to speak. Launch the hook with G! Then heave it back the moment it grabs a prize. Ordering a disposable brave soul over the rail for a salvage dive is done with V. Mind you, if that tether ever shudders with a hazard pulse... well, press C to sever the cord instantly. We cannot afford sentiment when the abyss stares back.\n\nDo shore up our failing bulkheads with B, lest we conclude our grand campaign in a spectacular fireball. Need to let out the boiling steam? T does that, but only after you recover the Heretic Mud Boiler. Fancy a bit of hunting? O tosses meat for the abyss. Alternatively, you might ignite a false-flare decoy near the colon-waters by hitting Y. You can give the pressure dial a solid strike with I, or tie off our mooring lines using H. If the gloom starts playing tricks on your mind, L launches an illumination flare soaring into the vault. Overburdened? J dumps your precious cargo over the rail.\n\nFor maintenance, R summons refit schematics. If you ever doubt your ownership, Z presents the vessel's deed plate for a thorough inspection. And Space... Space lets the moments slip forward. Do try to make them count.	先讲最要紧的吧？扳动舵链靠 W、A、S、D。外交手段失灵时，按 Q 轰出左舷火炮，按 E 则准许右舷炮位开口说话。按 G 甩出抓钩！钩住货色便即刻绞回；按 V 便能打发一名随时可弃的勇夫翻过船舷下潜打捞。切记，若是那根系索传来异样的灾厄震颤……立刻按 C 斩断缆绳。深渊回望之际，咱们可担待不起半点妇人之仁。\n\n勤按 B 加固摇摇欲坠的舱壁，免得这趟远航在一团绚烂火球里收场。想排掉沸腾蒸汽？按 T 即可，不过得等你先找回那座异端泥浆锅炉。手痒想狩猎？按 O 往深渊里抛掷肉饵；再不然，也可以在结肠水域近旁按 Y 点燃一盏诱饵假火。按 I 狠敲一下压力表，或者按 H 拴牢系泊缆绳。幽暗开始捉弄你的神智时，按 L 朝穹顶射出一发照明弹。嫌船太沉？按 J 便能将你的宝贝货物悉数抛下海去。\n\n整修船体时，按 R 唤出骨架装配台。若是哪天怀疑起自己究竟算不算船主，按 Z 便能翻出船契铜牌仔细查验。至于空格键……空格键能让光阴一格格往前滑落。千万别白白糟蹋了。
 6912	MANUAL	1	PLATE TORN FROM BULKHEAD	自舱壁撕下的铜板
 6913	MANUAL	1	Ablahshikar throat trial	阿布拉之猎咽喉试炼
 6914	MANUAL	1	Ah, the shattered lamp plate. You can strike a pristine glass all day and get absolutely zero readings. Put two imbeciles on deck with a fouled gauge? Equivalently useless. With two or three men, you will fail to obtain a number thirty-five times out of a hundred. Bring me four or more breathing souls if you expect to comprehend those dials!	啊，那块碎了的灯板。表镜哪怕完好无损，你敲上一整天也读不出半个数字。派两个蠢货上甲板守着蒙垢的仪表？一样白搭。甲板上要是只有两三人，三成半的工夫读不出数来。想看懂这些表盘，至少给我凑齐四个喘气的活人！
