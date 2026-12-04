@@ -5449,7 +5449,7 @@ id	kind	count	en	zh
 5449	LOG	1	Under the grace of stars and tides, your voyage restarts at hourglass {{1}} with what you possessed then. Do try not to ruin it this time, eh?	蒙星辰与潮汐垂顾，你的航程将自第 {{1}} 个沙漏重续，仍携彼时所有之物。此番切莫再亲手倾覆，如何？
 5450	LOG	1	Mooring is Dastgerd only.	唯独王城方可系泊。
 5451	LOG	1	Mooring mark etched at Dastgerd Harbor. The ship exists on scrolls, for now.	系泊印记已铭刻于王城港。姑且算此船暂存于卷帙之上。
-5452	LOG	1	Barrel continuity record rejected. No intact personnel snapshot.	木桶续存记录遭拒。船员名录残缺，无从复原。
+5452	LOG	1	Barrel continuity record rejected. No intact personnel snapshot.	木桶续存记录遭拒。人员名册残缺，无从复原。
 5453	LOG	1	Barrel continuity record rejected. Personnel identity could not be restored.	木桶续存记录遭拒。船员身份未能重立。
 5454	LOG	1	Cinder interdict absent from this quay.	此座泊位并无余烬禁令。
 5455	LOG	1	You want safe mooring? The cinder toll must be formally stamped in Dastgerd wax, or they will surely skin us alive.	想安稳靠泊？余烬税必须盖上王城的火漆印信，否则他们定会活剥了我们的皮。
