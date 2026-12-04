@@ -211,6 +211,10 @@ function renderLocatedText(html, site, text) {
     return wrap(context.charCodeAt(0) === 96 ? escaped.replace(/[\x60]|\$\{/g, match => '\\' + match) : escaped);
   }
   if (format === 'js') return wrap(JSON.stringify(text).replaceAll('<', '\\u003c'));
+  if (format === 'padded-js') {
+    const [prefix, suffix] = context;
+    return wrap(JSON.stringify(prefix + text + suffix).replaceAll('<', '\\u003c'));
+  }
   if (format === 'js-fragment') {
     const [start, end] = site;
     const source = JSON.parse(html.slice(start, end));
@@ -218,22 +222,26 @@ function renderLocatedText(html, site, text) {
     return wrap(JSON.stringify(padded).replaceAll('<', '\\u003c'));
   }
   const tick = String.fromCharCode(96);
-  const parts = text.split(/(\{\{\d+\}\})/g);
-  return tick + parts.map((part, i) => {
+  const [slots, prefix, suffix] = format !== 'template' ? context : [context, '', ''];
+  const parts = (prefix + text + suffix).split(/(\{\{\d+\}\})/g);
+  const delimiter = format === 'template-fragment' ? '' : tick;
+  return delimiter + parts.map((part, i) => {
     if (i % 2 === 0) return wrap(templateText(part));
-    const [start, end] = context[Number(part.slice(2, -2)) - 1];
-    return html.slice(start, end);
-  }).join('') + tick;
+    const [start, end] = slots[Number(part.slice(2, -2)) - 1];
+    const source = html.slice(start, end);
+    return format !== 'template' ? '$' + '{' + source + '}' : source;
+  }).join('') + delimiter;
 }
 
-function patchLocatedText(html, entries, applied) {
+function patchLocatedText(html, entries, applied, hasOriginalLocations) {
   const located = entries.filter(({ id }) => textLocations.entries[id]);
-  if (!located.length || createHash('sha256').update(html).digest('hex') !== textLocations.sourceSha256) return html;
+  if (!located.length || !hasOriginalLocations) return html;
   const edits = [];
   const embedded = new Set();
   for (const { id, zh } of located) {
     const sites = textLocations.entries[id];
-    const expected = sites.find(([, , format, , slots]) => format === 'template' && slots)?.[4].length ?? 0;
+    const template = sites.find(([, , format]) => format === 'template' || format === 'located-template' || format === 'template-fragment');
+    const expected = template && template[2] !== 'template' ? template[4][0].length : template?.[4].length ?? 0;
     const tokens = zh.match(/\{\{\d+\}\}/g) ?? [];
     if (tokens.length !== expected || tokens.some(token => !/^\{\{[1-9]\d*\}\}$/.test(token)) ||
         new Set(tokens).size !== expected || tokens.some(token => Number(token.slice(2, -2)) > expected)) continue;
@@ -321,13 +329,77 @@ function localizeWatchLine(line) {
   return html;
 }
 
+function watchEventRules(entries) {
+  const eventFields = {
+    5479: ['heading'],
+    5502: ['depth', 'hazard'],
+    7811: ['resources'],
+    7812: ['optionalResources'],
+    7914: ['nest'],
+  };
+  return entries.filter(({ id }) => Object.hasOwn(eventFields, id)).flatMap(({ id, en, zh }) =>
+    [...new Set([en, zh])].map(template => {
+      const slots = [];
+      const pattern = template.split(/(\{\{\d+\}\})/).map((fragment, index) => {
+        if (index % 2 === 0) return escapeRegex(fragment).replace(/\s+/g, template === zh ? '\\s*' : '\\s+');
+        const slot = Number(fragment.slice(2, -2));
+        slots.push([slot, eventFields[id][slot - 1]]);
+        return '(.*?)';
+      }).join('');
+      return { pattern: '^' + pattern + '$', slots, translation: zh };
+    })
+  );
+}
+
+function localizeWatchEvent(text) {
+  const depths = {
+    shallow: '浅水', deep: '深水', mud: '淤泥下', abyssal: '深渊', company: '佣兵团',
+    'fuel water': '燃油水域', 'green glass': '绿玻璃水域', 'murder fall': '凶潮',
+    cinder: '余烬水域', red: '赤潮', 'scavenger-water': '食腐者水域', wrong: '异常水域',
+  };
+  const nestMaterials = { 'fish-gut': '鱼肠', rope: '绳索', leather: '皮革', shot: '弹丸', wadding: '炮絮' };
+  const resourceNames = { fuel: '燃料', rope: '绳索', scrap: '废料' };
+
+  for (const { pattern, slots, translation } of watchEventPatterns) {
+    const match = pattern.exec(text);
+    if (!match) continue;
+    const values = new Map(slots.map(([slot, field], index) => {
+      const raw = match[index + 1].trim();
+      const key = raw.toLowerCase();
+      if (field === 'heading') return [slot, watchEventHeadings.get(raw.toUpperCase()) ?? raw];
+      if (field === 'depth') return [slot, Object.hasOwn(depths, key) ? depths[key] : raw];
+      if (field === 'hazard') return [slot, watchEventHazards.get(key) ?? raw];
+      if (field === 'nest') return [slot, Object.hasOwn(nestMaterials, key) ? nestMaterials[key] : raw];
+      const resources = raw.replace(/[.。]$/, '').split(/[,，、]\s*/).map(item =>
+        item.replace(/^(fuel|rope|scrap)\s*(?=\+\s*(?:<\s*)?\d)/i, word => resourceNames[word.trim().toLowerCase()] + ' ')
+      ).join('、');
+      return [slot, field === 'optionalResources' && resources ? resources + '。' : resources];
+    }));
+    return translation.replace(/\{\{(\d+)\}\}/g, (slot, index) => values.get(Number(index)) ?? slot);
+  }
+  return text;
+}
+
+
 function patchScreenWording(html, entries, applied) {
   const labels = entries.filter(({ kind }) => kind === 'DISPLAY:screen');
   if (!labels.length) return html;
+  const warrant = new Map(entries.filter(({id}) => id === '7791' || id === '7792').map(({id, zh}) => [id, escapeDisplayMarkup(zh)]));
   const crewNames = entries.filter(({ id, kind }) => kind === 'DATA:name' && Number(id) >= 4840 && Number(id) <= 4855);
-  const savedLabels = entries.filter(({ id }) => ['597', '1622', '2477', '2478', '2479'].includes(id));
+  const salvageSections = entries.filter(({ id }) => id === '2970' || id === '2971');
+  const savedLabels = entries.filter(({ id }) => ['597', '1622', '2477', '2478', '2479', '4544', '7049'].includes(id));
+  const sectionLabels = JSON.stringify(Object.fromEntries(salvageSections.map(({ en, zh }) => [en, zh])));
   const values = JSON.stringify([...crewNames, ...savedLabels, ...labels].map(({ en, zh }) => [en, zh])).replaceAll('<', '\\u003c');
+  const watchEvents = watchEventRules(entries);
+  const headingLabels = entries.filter(({kind}) => kind === 'DISPLAY:heading');
+  const hazardLabels = entries.filter(({kind, id}) =>
+    kind === 'DATA:hazard' || ['1726', '7817'].includes(id)
+  );
   const helpers = [
+    'const watchEventPatterns=' + JSON.stringify(watchEvents) + '.map(rule=>({...rule,pattern:new RegExp(rule.pattern,"i")}));',
+    'const watchEventHeadings=new Map(' + JSON.stringify(headingLabels.map(({en, zh}) => [en, zh])) + ');',
+    'const watchEventHazards=new Map(' + JSON.stringify(hazardLabels.map(({en, zh}) => [en.toLowerCase(), zh])) + ');',
+    localizeWatchEvent.toString(),
     'const screenLabels=new Map(' + values + ');',
     'function screenLabel(value){return screenLabels.get(value)??value}',
     'function crewDisplayName(value){return screenLabel(value).toUpperCase()}',
@@ -336,6 +408,8 @@ function patchScreenWording(html, entries, applied) {
     'function localizedDamageCause(value){return screenLabel(String(value??"").replace(/^(?:Fourth Free patrol)(?= |[\\u3400-\\u9fff]|$)/,screenLabel).replace(/ (guided impact|gunfire|collision)$/,(_,kind)=>" "+screenLabel(kind)).trim())}',
     'function localizedWarrantCause(value){const match=/^Hull failed after (.+)\\. Flood mark: (.+)\\.$/.exec(value);return match?"船体因"+localizedDamageCause(match[1])+"失效。进水："+match[2]+"。":localizedDamageCause(value)}',
     'function localizedScreenLog(line){return String(line??"").replace(/^(•\\s*)?(.*)$/,(_,prefix="",body)=>{',
+    ' const event=localizeWatchEvent(body.trimEnd());',
+    ' if(event!==body.trimEnd())return prefix+event;',
     ' const repair=/^Vault is full of cobwebs\\. Need (\\d+) iron to rebuild her\\.$/.exec(body);',
     ' if(repair)return prefix+screenLabel("Vault is full of cobwebs. Need {{1}} iron to rebuild her.").replace("{{1}}",repair[1]);',
     ' const fire=/^(.+) (fires(?: and hits)?)\\.$/i.exec(body.trimEnd());',
@@ -350,12 +424,13 @@ function patchScreenWording(html, entries, applied) {
     ['const shown=physicalLogLinesForPanel().filter((line, i, lines) => line !== lines[i-1] || !isVoyageResumeLog(line)).map(localizeWatchLine);',
       'const shown=physicalLogLinesForPanel().filter((line, i, lines) => line !== lines[i-1] || !isVoyageResumeLog(line)).map(localizeWatchLine).map(localizedScreenLog);'],
     ['const raw0=String(localizeWatchLine(logLines[0])||', 'const raw0=String(localizedScreenLog(localizeWatchLine(logLines[0]))||'],
+    ['raw1=String(logLines[1]||', 'raw1=String(localizedScreenLog(localizeWatchLine(logLines[1]))||'],
     ['&gt; ${escapeHtml(l)}</div>', '&gt; ${escapeHtml(screenLabel(l))}</div>', 'function renderFatalLog(){'],
     ['${escapeHtml(cause)}</div>', '${escapeHtml(localizedDamageCause(cause))}</div>', 'function renderFatalLog(){'],
     ['${escapeHtml(cause)}</div>', '${escapeHtml(localizedDamageCause(cause))}</div>', 'function renderWarrantSummary(r){'],
     ['${escapeHtml(r.cause)}</p>', '${escapeHtml(localizedWarrantCause(r.cause))}</p>', 'function renderDeathWarrant(r,open=!1){'],
-    ['[blank mounting racks]', '[安装架空置]', 'function renderDeathWarrant(r,open=!1){'],
-    ['Uninstalled salvage aboard: ', '船上未安装的打捞物：', 'function renderDeathWarrant(r,open=!1){'],
+    ['[blank mounting racks]', (warrant.get('7791') || '[安装架空置]'), 'function renderDeathWarrant(r,open=!1){'],
+    ['Uninstalled salvage aboard: ', (warrant.get('7792') || '船上未安装的打捞物：'), 'function renderDeathWarrant(r,open=!1){'],
     ['${escapeHtml(r.title)}', '${escapeHtml(localizedWarrantTitle(r.title))}', 'function renderDeathWarrant(r,open=!1){'],
     ['${escapeHtml(r.title)}', '${escapeHtml(localizedWarrantTitle(r.title))}', 'function renderWarrantSummary(r){'],
     ['${escapeHtml(deathWarrant.title)}', '${escapeHtml(localizedWarrantTitle(deathWarrant.title))}'],
@@ -366,6 +441,8 @@ function patchScreenWording(html, entries, applied) {
     ['p.name.toUpperCase()}`,document.getElementById("personStatus")', 'crewDisplayName(p.name)}`,document.getElementById("personStatus")'],
     ['${zoneLabel(p.zone)}</span>', '${escapeHtml(screenLabel(zoneLabel(p.zone)))}</span>', 'function renderRoster(){'],
     ['${displayStatus(p)} ]', '${localizedCrewStatus(displayStatus(p))} ]'],
+    ['const stateText=labels[status.reason]||status.reason', 'const stateText=screenLabel(labels[status.reason]||status.reason)', 'function e24Battery('],
+    ['[o.section]||part.sourceEntity', '[o.section]||(' + sectionLabels + ')[o.section]||part.sourceEntity', 'function formatPartFound(part){'],
     ['Wager five the \'+e.name+" sinks! Snags "+5*quayBoardOdds(e,port)+". / 1 hourglass',
       '押 5 份废料赌\'+escapeHtml(screenLabel(e.name))+"沉没。可赢 "+5*quayBoardOdds(e,port)+" 份废料。 / 1 沙漏'],
   ];
@@ -387,6 +464,11 @@ function patchScreenWording(html, entries, applied) {
     html = html.slice(0, at) + replacement + html.slice(at + anchor.length);
   }
   for (const { id } of labels) applied.add(id);
+  for (const id of warrant.keys()) applied.add(id);
+  // The berth wager button is replaced by the render hook above.
+  if (entries.some(({ id }) => id === '7803')) applied.add('7803');
+  for (const { id } of salvageSections) applied.add(id);
+  for (const { id } of savedLabels) if (id === '7049' || id === '4544') applied.add(id);
   return html;
 }
 
@@ -500,12 +582,300 @@ function patchDisplayLabels(html, entries, applied) {
   return html;
 }
 
+// Localize text at the renderer so saved values and command IDs stay stable.
+function patchConfirmedWording(html, entries, applied) {
+  const labels = entries.filter(({kind}) => kind === 'DISPLAY:confirmed');
+  if (!labels.length) return html;
+  const values = JSON.stringify(labels.map(({en,zh}) => [en,zh])).replaceAll('<', '\\u003c');
+  const helpers = [
+    'const confirmedLabels = new Map(' + values + ');',
+    'function confirmedLabel(en){return confirmedLabels.get(en)??en}',
+    'function confirmedFormat(en,...args){return confirmedLabel(en).replace(/\\{\\{(\\d+)\\}\\}/g,(_,index)=>args[index-1])}',
+    '',
+  ].join('\n');
+  const tick = String.fromCharCode(96);
+  const edits = [
+    ['function quayBoardNote(){', helpers + 'function quayBoardNote(){'],
+    ['${cut} of ${total} deeds recorded', '${confirmedFormat("{{1}} of {{2}} deeds recorded",cut,total)}'],
+    ['<span>${k.toUpperCase()}</span><span class="bar">','<span>${confirmedLabel(k.toUpperCase())}</span><span class="bar">'],
+    ['<b>${k.toUpperCase()}</b><br>${markLabel(k,p.marks[k])}', '<b>${confirmedLabel(k.toUpperCase())}</b><br>${confirmedLabel(markLabel(k,p.marks[k]))}'],
+    ['out.push(' + tick + '${l} ${d>0?', 'out.push(' + tick + '${confirmedLabel(l)} ${d>0?'],
+    ['[${String(t).replaceAll("_"," ").replaceAll("-"," ")}]','[${confirmedLabel(String(t).replaceAll("_"," ").replaceAll("-"," "))}]'],
+    ['document.getElementById("zoneStatus").textContent=db.zoneEffects[p.zone]?.stallTurns?' + tick + '${zoneLabel(p.zone)} // STALLED' + tick + ':zoneLabel(p.zone)',
+      'document.getElementById("zoneStatus").textContent=db.zoneEffects[p.zone]?.stallTurns?' + tick + '${confirmedLabel(zoneLabel(p.zone))} // 停滞' + tick + ':confirmedLabel(zoneLabel(p.zone))'],
+    ['escapeHtml(label.toLowerCase())','escapeHtml(confirmedLabel(label.toLowerCase()))'],
+    ['escapeHtml(label.join(" // "))','escapeHtml(confirmedLabel(label.join(" // ")))'],
+    ['<strong>${cost}</strong> scrap</span>','<strong>${cost}</strong> 废料</span>'],
+    ["${hours===1?\"hourglass\":\"hourglasses\"}", "沙漏"],
+    ['KNOWN\\n${known.join("\\n")}', '${confirmedLabel("KNOWN")}\\n${known.join("\\n")}'],
+    ['className="cargoDossierLabel",l.textContent=label', 'className="cargoDossierLabel",l.textContent=confirmedLabel(label)'],
+    ['meta:"[ STOWED ]"', 'meta:confirmedLabel("[ STOWED ]")'],
+    ['return canAssignCrewPost(p)&&out.push("POST"),out.push("ISSUE")',
+      'return canAssignCrewPost(p)&&out.push(confirmedLabel("POST")),out.push(confirmedLabel("ISSUE"))'],
+    ['containmentOptions(p).length&&out.push("CONTAIN")', 'containmentOptions(p).length&&out.push(confirmedLabel("CONTAIN"))'],
+    ['isDetained(p)&&out.push("RELEASE")', 'isDetained(p)&&out.push(confirmedLabel("RELEASE"))'],
+  ];
+  const open = '<span class="muted" data-port-note="berth">';
+  const close = '</span><br>';
+  const wager = 'Take a look at that scrawl! The {{1}}. Bookie gives {{2}} to 1 she meets the bosom in {{3}} glasses. Wharf-scum swear they spotted her {{4}} out {{5}}. Place a wager, eh?';
+  const ticket = 'Our five rides on the {{1}}! Give it {{2}} glasses to founder and line our pockets with {{3}}. Let the void take her!';
+  edits.push(
+    ["return'" + open + "Take a look at that scrawl! The '+e.name+\". Bookie gives \"+quayBoardOdds(e,port)+\" to 1 she meets the bosom in \"+quayBoardPort(port).run+\" glasses. Wharf-scum swear they spotted her \"+(dist(at.x,at.y,e.x,e.y)<=16?\"a short run\":\"well\")+\" out \"+quayBearing(at,e)+\". Place a wager, eh?" + close + '"',
+      'return ' + JSON.stringify(open) + '+confirmedFormat(' + JSON.stringify(wager) + ',escapeHtml(e.name),quayBoardOdds(e,port),quayBoardPort(port).run,confirmedLabel(dist(at.x,at.y,e.x,e.y)<=16?"a short run":"well"),confirmedLabel(quayBearing(at,e)))+' + JSON.stringify(close)],
+    ["return'" + open + "Our five rides on the '+t.name+\"! Give it \"+Math.max(0,t.until-turn)+\" glasses to founder and line our pockets with \"+t.pay+\". Let the void take her!" + close + '"',
+      'return ' + JSON.stringify(open) + '+confirmedFormat(' + JSON.stringify(ticket) + ',escapeHtml(t.name),Math.max(0,t.until-turn),t.pay)+' + JSON.stringify(close)],
+  );
+  edits.push([open + "Slate is bare. Bah, cowards the lot of them." + close, open + "赌板上空空如也。呸，全是一群胆小鬼。" + close]);
+  if (!html.includes(edits[0][0])) return html;
+  for (const [needle, replacement] of edits) html = html.replace(needle, () => replacement);
+  for (const {id} of labels) applied.add(id);
+  for (const id of ["7798","7800","7802","7797","7799","7801"]) {
+    if (entries.some(entry => entry.id === id)) applied.add(id);
+  }
+  return html;
+}
+
+// Preserve the ends of packed assets so legacy replacements can still match
+// adjacent text. Restore their payloads verbatim before writing the archive.
+function compactAssets(html, entries) {
+  const edge = Math.max(4096, ...entries.map(({en}) => en.length + 8));
+  const marker = '\uE000\uE001';
+  if (html.includes(marker)) return {html, restore: value => value};
+  const data = [];
+  const compact = html.replace(/[A-Za-z0-9+/]+/g, run => {
+    if (run.length <= 2 * edge) return run;
+    const index = data.push(run.slice(edge, -edge)) - 1;
+    return run.slice(0, edge) + marker + index + marker + run.slice(-edge);
+  });
+  return {
+    html: compact,
+    restore: value => value.replace(/\uE000\uE001(\d+)\uE000\uE001/g, (_, index) => data[Number(index)]),
+  };
+}
+
+
+function normalizePersonnelCommand(raw) {
+  const command = raw.normalize('NFKC').trim().replace(/\s+/g, ' ').toUpperCase();
+  const issue = /^(?:配发毛毯|配发|发放毛毯)\s+(.+)$/.exec(command);
+  return personnelAliases.get(command) ?? (issue ? 'ISSUE ' + issue[1] : command);
+}
+
+function displayPersonnelCommand(raw) {
+  const [verb, ...selection] = String(raw).split('\n');
+  const key = normalizePersonnelCommand(verb);
+  const label = personnelLabels.get(key) ??
+    (key.startsWith('ISSUE ') ? '配发 ' + verb.trim().slice(verb.trim().indexOf(' ') + 1) : verb);
+  return [label, ...selection].join('\n');
+}
+
+function displayPersonnelOption(value) {
+  const labels = {
+    'TROOP CAGE': '囚笼',
+    ANCHOR: '锚固点',
+    UNKNOWN: '未知',
+    TEMPORARY: '临时',
+    'NOT RELEASABLE': '当前无法释放',
+    'INVALID POST': '无效岗位',
+  };
+  return String(value ?? '').replace(/\b(?:ISSUED|BROUGHT|LAST):/g, word =>
+    ({'ISSUED:': '已配发：', 'BROUGHT:': '带上船者：', 'LAST:': '上次持有者：'})[word]
+  ).split(' // ').map(part => {
+    const words = part.replaceAll('_', ' ');
+    return labels[words] ?? confirmedLabel(screenLabel(words));
+  }).join(' // ');
+}
+
+function displayPersonnelError(message) {
+  const unavailable = 'UNAVAILABLE // ';
+  return message.startsWith(unavailable) ? '不可用 // ' + displayPersonnelOption(message.slice(unavailable.length)) : message;
+}
+
+// Localize display values after loading, including prose already assembled in a save.
+function localizePersonnelText(value) {
+  return String(value ?? '').replace(personnelTermPattern, term =>
+    personnelTerms.get(term.toLowerCase()) ?? term);
+}
+
+function displayPersonnelLabel(value) {
+  const words = String(value ?? '').replaceAll('_', ' ');
+  const label = confirmedLabel(screenLabel(words.toUpperCase()));
+  return label === words.toUpperCase() ? localizePersonnelText(words) : label;
+}
+
+function patchPersonnelCommands(html, original, entries, applied) {
+  const scope = (source, start, end) => {
+    const from = source.indexOf(start);
+    const to = from < 0 ? -1 : source.indexOf(end, from + start.length);
+    if (to < 0) throw new Error('找不到船员指令代码：' + start);
+    return source.slice(from, to);
+  };
+  const edit = (start, end, transform) => {
+    const before = scope(html, start, end);
+    html = html.replace(before, () => transform(before));
+  };
+  const replace = (body, before, after) => {
+    if (!body.includes(before)) throw new Error('找不到船员指令位置：' + before);
+    return body.replace(before, () => after);
+  };
+
+  const commandNames = scope(original, 'function commandNameForAction(', 'function feedOptions(');
+  const knownCommands = scope(original, 'const KNOWN_COMMAND_FORMS=', 'function rememberCommand(');
+  const actionIds = /\bconst all=(\[[^\]]+\])/.exec(
+    scope(original, 'function availableActionIds(', 'function canAssignCrewPost(')
+  )[1];
+  const submit = 'function submitCommand(';
+  const afterSubmit = 'document.getElementById("rosterPrev").onclick';
+  const branch = /\[[^\[\]\r\n]+\]\.includes\(cmd\)/g;
+  const originalBranches = scope(original, submit, afterSubmit).match(branch);
+
+  const aliases = {
+    HEADPAT: ['HEADPAT'],
+    WATER: ['W'],
+    FEED: ['F', 'HAND-FEED', 'HAND FEED'],
+    'EXAMINE ORAL': ['E ORAL', 'ORAL'],
+    'EXAMINE FRACTURE': ['E FRACTURE', 'FRACTURE'],
+    CLEAN: ['CLEANING', 'FORCED CLEANING'],
+    WORK: ['WORK CONTACT', 'CORRECT STANCE'],
+    TRAUMA: ['TRAUMA PROBING'],
+    RESPIRATORY: ['RESPIRATORY RESTRAINT'],
+    SUBMERGE: ['SUBMERSION'],
+    'GRAFT POLYP': ['GRAFT', 'POLYP', 'POLYP GRAFT'],
+    'FOUL DOSE': ['FOUL'],
+    'GLASS THROAT': ['GLASS'],
+    SENSORY: ['SENSORY INFECTION'],
+    'RECLAIM BLANKET': ['RECLAIM'],
+    CONTAIN: ['RESTRAIN'],
+    'DESPERATE BREAKOUT': ['BREAKOUT'],
+    CUT: ['C', 'SCRAP', 'CUT FOR SCRAP'],
+    YES: ['Y'],
+    NO: ['N'],
+    EXAMINE: ['E'],
+    ESC: ['ESCAPE'],
+    'GET THEM OFF THE TABLE': ['OFF', 'GET OFF', 'GET THEM OFF'],
+  };
+  const personnelTerms = entries.filter(({ kind }) => kind === 'DISPLAY:personnel-term');
+  const termPairs = personnelTerms.map(({ en, zh }) => [en.toLowerCase(), zh]);
+  const termAlternatives = termPairs.map(([en]) => en).sort((a, b) => b.length - a.length)
+    .map(escapeRegex).join('|');
+  const termPattern = '(?<![\\p{Script=Latin}\\d])(?:' + termAlternatives + ')(?![\\p{Script=Latin}\\d])';
+  const normalize = [
+    'const personnelTerms = new Map(' + JSON.stringify(termPairs) + ');',
+    'const personnelTermPattern = new RegExp(' + JSON.stringify(termPattern) + ',"giu");',
+    localizePersonnelText.toString(),
+    displayPersonnelLabel.toString(),
+    'const personnelLabels = new Map([' + actionIds + '.map(id=>[commandNameForAction(id),actionLabel(id)]),',
+    '  [["POST",confirmedLabel("POST")],["ISSUE",confirmedLabel("ISSUE")],',
+    '   ["RECLAIM BLANKET","收回毛毯"],["CONTAIN",confirmedLabel("CONTAIN")],',
+    '   ["RELEASE",confirmedLabel("RELEASE")],["DESPERATE BREAKOUT","孤注一掷越狱"],',
+    '   ["YES","是"],["COMMIT","确认"],["NO","否"],["GET THEM OFF THE TABLE","把人抬下手术台"],',
+    '   ["EXAMINE","检视"],["ESC","取消"]]].flat());',
+    'const personnelAliases = new Map([...personnelLabels].map(([command,label])=>[label,command]));',
+    'for(const [alias,command] of [["配发毛毯","ISSUE"],["发放毛毯","ISSUE"],["拆作废料","CUT"],["切断","CUT"]]) personnelAliases.set(alias,command);',
+    'for(const [command,aliases] of Object.entries(' + JSON.stringify(aliases) + ')) {',
+    '  for(const alias of aliases) personnelLabels.set(alias,personnelLabels.get(command));',
+    '}',
+    normalizePersonnelCommand.toString(),
+    displayPersonnelCommand.toString(),
+    displayPersonnelOption.toString(),
+    displayPersonnelError.toString(),
+    'function normalizeCommand(raw){return normalizePersonnelCommand(raw)}',
+    knownCommands,
+  ].join('\n');
+  edit('function normalizeCommand(', 'function rememberCommand(', () => normalize);
+  edit('function commandNameForAction(', 'function feedOptions(', () => commandNames);
+  edit('function feedOptions(', 'function promptOptions(', body => replace(
+    replace(body, 'kind:"口粮"', 'kind:"RATION"'), 'kind:"战利品"', 'kind:"SPOIL"'
+  ));
+  edit(submit, afterSubmit, body => {
+    if (body.match(branch)?.length !== originalBranches.length) throw new Error('船员指令分支数量不符');
+    let index = 0;
+    return replace(body.replace(branch, () => originalBranches[index++]), '${suggestion}？', '${displayPersonnelCommand(suggestion)}？');
+  });
+  edit('function responseText(', 'function addContactHistory(', body => {
+    body = replace(body, '${r.command}', '${displayPersonnelCommand(r.command)}');
+    return replace(body, 'r.scene||"",r.main||"",r.ambient||""',
+      'localizePersonnelText(r.scene),localizePersonnelText(r.main),localizePersonnelText(r.ambient)');
+  });
+  edit('function unavailable(', 'function commandNameForAction(', body =>
+    replace(body, 'UNAVAILABLE // ${msg}', '不可用 // ${displayPersonnelOption(msg)}'));
+  edit('function renderActions(', 'function renderAppendix(', body => {
+    body = replace(body, '.textContent=ui.commandError||""', '.textContent=displayPersonnelError(ui.commandError||"")');
+    body = replace(body, '${ui.commandPrompt.parent}', '${displayPersonnelCommand(ui.commandPrompt.parent)}');
+    body = replace(body, '${o.label}', '${localizePersonnelText(displayPersonnelOption(o.label))}');
+    body = replace(body, '${o.sublabel}', '${displayPersonnelOption(o.sublabel)}');
+    return body;
+  });
+  edit('function finishDisengageLock(', 'function appendixCombatPlace(', body => {
+    body = replace(body, 'cmd!=="Y"&&cmd!=="YES"', 'cmd!=="Y"&&cmd!=="YES"&&cmd!=="COMMIT"');
+    return replace(body, '需要撤离确认 // 输入 Y 或 YES', '需要撤离确认 // 输入「确认」或 Y');
+  });
+  edit('function contactHistoryText(', 'function assembledCurrentResponse(', body => {
+    body = replace(body, '${entry.command}', '${displayPersonnelCommand(entry.command)}');
+    body = replace(body, 'entry.scene||"",entry.main||"",entry.ambient||""',
+      'localizePersonnelText(entry.scene),localizePersonnelText(entry.main),localizePersonnelText(entry.ambient)');
+    body = replace(body, 'cmd.textContent=e.command', 'cmd.textContent=displayPersonnelCommand(e.command)');
+    body = replace(body, 'TURN ${sequence}', '第 ${sequence} 次干预');
+    return replace(body, 'e.scene||"",e.main||"",e.ambient||""',
+      'localizePersonnelText(e.scene),localizePersonnelText(e.main),localizePersonnelText(e.ambient)');
+  });
+  edit('function renderDossier(){const p=selectedPerson();', 'function actionAvailable(', body => {
+    body = replace(body, '${p.origin}', '${escapeHtml(displayPersonnelLabel(p.origin))}');
+    body = replace(body, '${p.nature}', '${escapeHtml(displayPersonnelLabel(p.nature))}');
+    body = replace(body, 'const known=personnelKnownLines(p)', 'const known=personnelKnownLines(p).map(localizePersonnelText)');
+    return replace(body, 'confirmedLabel(String(t).replaceAll("_"," ").replaceAll("-"," "))',
+      'displayPersonnelLabel(String(t).replaceAll("-"," "))');
+  });
+  edit('function appendixCombatPlace(', 'function showView(', body => {
+    body = replace(body, 'zone.toLowerCase().replaceAll("_"," ")', 'displayPersonnelLabel(zone)');
+    body = replace(body, '||!/^[A-Z]+(?:_[A-Z]+)*$/.test(zone)', '');
+    body = replace(body, '"grapeshot"', '"霰弹"');
+    body = replace(body, '"chain shot"', '"链弹"');
+    body = replace(body, '"Wounded"', '"受伤"');
+    body = replace(body, '" by "+cause', '"，致伤原因："+cause');
+    body = replace(body, '"Killed in action"', '"阵亡"');
+    body = body.replaceAll('${e.from}', '${displayPersonnelLabel(e.from)}')
+      .replaceAll('${e.to}', '${displayPersonnelLabel(e.to)}')
+      .replaceAll('${e.zone}', '${displayPersonnelLabel(e.zone)}')
+      .replaceAll('generation ${e.generation}', '第 ${e.generation} 代');
+    body = replace(body, '${e.mark.toUpperCase()} ${markLabel(e.mark,e.to)}',
+      '${displayPersonnelLabel(e.mark)} ${displayPersonnelLabel(markLabel(e.mark,e.to))}');
+    body = replace(body, '${e.tag}', '${displayPersonnelLabel(e.tag)}');
+    body = replace(body, '${e.condition}', '${displayPersonnelLabel(e.condition.replaceAll("-"," "))}');
+    body = replace(body, '${displayPersonnelLabel(e.from)} → CREW', '${displayPersonnelLabel(e.from)} → 船员');
+    return replace(body, 'RELEASED // ', '已解除关押 // ');
+  });
+  edit('function renderAppendix(', 'function cargoSelectableEntries(', body => {
+    body = replace(replace(body, '?"HISTORY":', '?"履历":'), '?"KILLED IN ACTION":', '?"战死":');
+    body = replace(body, 'p?p.name.toUpperCase()', 'p?crewDisplayName(p.name)');
+    body = replace(body, 'known=personnelKnownLines(subject)', 'known=personnelKnownLines(subject).map(localizePersonnelText)');
+    return replace(body, ':e.type,body=formatAppendix(e)',
+      ':displayPersonnelLabel(e.type),body=localizePersonnelText(formatAppendix(e))');
+  });
+  edit('function cargoSelectableEntries(', 'function ensureCargoSelection(', body =>
+    replace(replace(body, '[ ISSUED: ', '[ 已配发：'), '[ STOWED', '[ 已入舱'));
+  edit('function assignCrewPost(', 'function availableCommandLabels(', body => {
+    body = replace(body, 'POST ASSIGNED // ', '已分派岗位 // ');
+    return body.replaceAll('zone.replaceAll("_"," ")', 'displayPersonnelOption(zone)');
+  });
+  edit('addEventListener("keydown",e=>{const input=e.currentTarget;', 'if(selectedPerson()?.pendingTermination', body =>
+    body + 'if(e.isComposing||e.keyCode===229)return;');
+  for (const { id } of personnelTerms) applied.add(id);
+  return html;
+}
+
+
 function patchHtml(html, entries, onProgress) {
+  const hasOriginalLocations = createHash('sha256').update(html).digest('hex') === textLocations.sourceSha256;
+  const original = html;
   const applied = new Set();
-  html = patchLocatedText(html, entries, applied);
+  html = patchLocatedText(html, entries, applied, hasOriginalLocations);
   html = patchPrologue(html, entries, applied);
-  const queue = entries.filter(entry => entry.kind === 'LITERAL' || entry.kind.startsWith('DATA:') ||
-    (entry.kind === 'UI' && !textLocations.entries[entry.id]));
+  const assets = compactAssets(html, entries);
+  html = assets.html;
+  const locationOnly = new Set(textLocations.locationOnly);
+  const queue = entries.filter(entry => !locationOnly.has(entry.id) &&
+    (entry.kind === 'LITERAL' || entry.kind.startsWith('DATA:') ||
+      (entry.kind === 'UI' && Number(entry.id) < (textLocations.locatedOnlyFrom ?? Infinity) && !textLocations.entries[entry.id])));
   let done = 0;
   for (const entry of queue) {
     const replaced = replaceEntry(html, entry);
@@ -521,7 +891,22 @@ function patchHtml(html, entries, onProgress) {
   html = patchDisplayLabels(html, entries, applied);
   html = patchVoyageWording(html, entries, applied);
   html = patchScreenWording(html, entries, applied);
-  return { html, applied: applied.size, notFound: entries.filter(entry => !applied.has(entry.id)) };
+  html = patchConfirmedWording(html, entries, applied);
+  if (hasOriginalLocations) html = patchPersonnelCommands(html, original, entries, applied);
+  const covered = new Set();
+  const internal = hasOriginalLocations ? textLocations.internalOnly ?? {} : {};
+  if (hasOriginalLocations) {
+    for (const [id, owners] of Object.entries(textLocations.coveredBy ?? {})) {
+      if (!applied.has(id) && owners.every(owner => applied.has(owner))) covered.add(id);
+    }
+  }
+  return {
+    html: assets.restore(html),
+    applied: applied.size,
+    covered: entries.filter(entry => covered.has(entry.id)),
+    internal: entries.filter(entry => !applied.has(entry.id) && !covered.has(entry.id) && Object.hasOwn(internal, entry.id)),
+    notFound: entries.filter(entry => !applied.has(entry.id) && !covered.has(entry.id) && !Object.hasOwn(internal, entry.id)),
+  };
 }
 
 function patchFontCss(css) {
@@ -596,7 +981,7 @@ function main() {
     if (tty) process.stdout.write('\r' + line + '   ' + (done === total ? '\n' : ''));
     else console.log(line);
   });
-  console.log(' 已填译文 ' + entries.length + ' 条，成功替换 ' + res.applied + ' 条，未找到 ' + res.notFound.length + ' 条');
+  console.log(' 已填译文 ' + entries.length + ' 条，成功替换 ' + res.applied + ' 条，已由其他译文覆盖 ' + res.covered.length + ' 条，内部标识 ' + res.internal.length + ' 条，待核对 ' + res.notFound.length + ' 条');
 
   console.log('3/4 重新打包...');
   const newData = new Map();
@@ -639,11 +1024,19 @@ function main() {
     '时间：' + new Date().toLocaleString(),
     '已填译文：' + entries.length + ' 条',
     '成功替换：' + res.applied + ' 条',
-    '未找到原文：' + res.notFound.length + ' 条',
+    '已由其他译文覆盖：' + res.covered.length + ' 条',
+    '内部标识：' + res.internal.length + ' 条',
+    '待核对：' + res.notFound.length + ' 条',
     '字体：' + FONT_FILES.map(({ file }) => file).join(', '),
     '原版备份：app.asar.bak',
     '',
-    '--- 未找到原文的条目（id + 英文开头）---',
+    '--- 已由其他译文覆盖的条目（id + 英文开头）---',
+    ...res.covered.map(e => e.id + '\t' + e.en.slice(0, 80)),
+    '',
+    '--- 内部标识（id + 用途）---',
+    ...res.internal.map(e => e.id + '\t' + textLocations.internalOnly[e.id]),
+    '',
+    '--- 待核对条目（id + 英文开头）---',
     ...res.notFound.map(e => e.id + '\t' + e.en.slice(0, 80)),
   ].join('\n');
   fs.writeFileSync(path.join(DIR, 'install-report.txt'), report, 'utf8');
