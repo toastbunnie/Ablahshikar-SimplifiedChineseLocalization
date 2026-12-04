@@ -25,4 +25,4 @@
 
 直接安装可使用 [仓库中的补丁 ZIP](release/Ablahshikar-ZH-Patch.zip)。早期发布见 [GitHub Releases](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases)。
 
-最新版 1.5 下载：[Ablahshikar-ZH-Patch.zip](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases/download/1.5/Ablahshikar-ZH-Patch.zip)
+最新版 1.6 下载：[Ablahshikar-ZH-Patch.zip](https://github.com/toastbunnie/Ablahshikar-SimplifiedChineseLocalization/releases/download/1.6/Ablahshikar-ZH-Patch.zip)
